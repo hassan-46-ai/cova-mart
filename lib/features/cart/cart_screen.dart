@@ -27,6 +27,13 @@ class _CartScreenState extends ConsumerState<CartScreen> {
   final _promo = TextEditingController();
 
   @override
+  void initState() {
+    super.initState();
+    // fresh prices / stock for the items in the cart (one request)
+    WidgetsBinding.instance.addPostFrameCallback((_) => ref.read(cartProvider.notifier).refreshPrices());
+  }
+
+  @override
   void dispose() {
     _promo.dispose();
     super.dispose();
@@ -217,7 +224,7 @@ class _CartTile extends ConsumerWidget {
       onDismissed: (_) {
         final qty = line.qty;
         cart.remove(p.id);
-        showCovaSnack(context, l10n.removedFromCart, actionLabel: l10n.undo, onAction: () => cart.add(p.id, qty: qty));
+        showCovaSnack(context, l10n.removedFromCart, actionLabel: l10n.undo, onAction: () => cart.add(p, qty: qty));
       },
       child: Container(
         margin: const EdgeInsets.only(bottom: 12),
@@ -230,7 +237,7 @@ class _CartTile extends ConsumerWidget {
         child: Row(
           children: [
             GestureDetector(
-              onTap: () => context.push('/product/${p.id}'),
+              onTap: () => context.push('/product/${p.id}', extra: p),
               child: ClipRRect(
                 borderRadius: BorderRadius.circular(14),
                 child: SizedBox(width: 64, height: 64, child: ProductImage(path: p.image, categoryId: p.categoryId, cacheWidth: 200)),
@@ -252,7 +259,7 @@ class _CartTile extends ConsumerWidget {
             QtyStepper(
               compact: true,
               qty: line.qty,
-              onIncrement: () => cart.add(p.id),
+              onIncrement: () => cart.add(p),
               onDecrement: () => cart.decrement(p.id),
             ),
           ],

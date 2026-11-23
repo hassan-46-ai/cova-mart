@@ -84,7 +84,13 @@ class _CheckoutScreenState extends ConsumerState<CheckoutScreen> {
   Future<void> _review() async {
     FocusManager.instance.primaryFocus?.unfocus();
     final l10n = context.l10n;
+    await ref.read(cartProvider.notifier).refreshPrices(); // never charge a stale price
+    if (!mounted) return;
     final summary = ref.read(cartSummaryProvider);
+    if (summary.lines.any((l) => !l.product.inStock)) {
+      showCovaSnack(context, l10n.unavailableInCart);
+      return;
+    }
     final address = ref.read(selectedAddressProvider);
     if (address == null) {
       showCovaSnack(context, l10n.selectAddressFirst);

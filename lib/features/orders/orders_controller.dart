@@ -59,13 +59,20 @@ class OrdersController extends Notifier<List<Order>> {
   }
 
   /// Adds every still-available item of a past order back into the cart.
-  void reorder(Order order) {
-    final catalog = ref.read(catalogProvider);
+  /// Fetches the current products (prices may have changed). Returns how many lines were added.
+  Future<int> reorder(Order order) async {
+    final fresh = await ref.read(productRepositoryProvider).byIds([for (final l in order.lines) l.productId]);
+    final byId = {for (final p in fresh) p.id: p};
     final cart = ref.read(cartProvider.notifier);
+    var added = 0;
     for (final line in order.lines) {
-      final product = catalog.product(line.productId);
-      if (product != null && product.inStock) cart.add(product.id, qty: line.qty);
+      final product = byId[line.productId];
+      if (product != null && product.inStock) {
+        cart.add(product, qty: line.qty);
+        added++;
+      }
     }
+    return added;
   }
 }
 

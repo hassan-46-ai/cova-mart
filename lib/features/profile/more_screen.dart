@@ -161,7 +161,7 @@ class MoreScreen extends ConsumerWidget {
           context: context,
           applicationName: 'Cova Mart',
           applicationVersion: '1.0.0',
-          applicationLegalese: '© Cova Mart',
+          applicationLegalese: '© Cova Mart\nProduct data and images: Open Food Facts contributors (ODbL / CC BY-SA)',
         ),
       ),
       _Tile(icon: Icons.logout_rounded, title: l10n.logout, danger: true, onTap: () => _confirmLogout(context, ref)),

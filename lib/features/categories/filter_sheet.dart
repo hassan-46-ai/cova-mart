@@ -6,27 +6,28 @@ import '../../core/l10n/app_localizations.dart';
 import '../../core/utils/formatters.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/cova_chip.dart';
-import '../../data/models/product.dart';
-import 'product_filter.dart';
+import '../../data/models/product_filter.dart';
 
 /// Bottom sheet to sort & filter [base]. Returns the new filter, or null if dismissed.
 Future<ProductFilter?> showFilterSheet(
   BuildContext context, {
   required ProductFilter initial,
-  required List<Product> base,
+  required double minPrice,
+  required double maxPrice,
 }) {
   return showModalBottomSheet<ProductFilter>(
     context: context,
     isScrollControlled: true,
-    builder: (_) => _FilterSheet(initial: initial, base: base),
+    builder: (_) => _FilterSheet(initial: initial, minPrice: minPrice, maxPrice: maxPrice),
   );
 }
 
 class _FilterSheet extends StatefulWidget {
-  const _FilterSheet({required this.initial, required this.base});
+  const _FilterSheet({required this.initial, required this.minPrice, required this.maxPrice});
 
   final ProductFilter initial;
-  final List<Product> base;
+  final double minPrice;
+  final double maxPrice;
 
   @override
   State<_FilterSheet> createState() => _FilterSheetState();
@@ -34,11 +35,8 @@ class _FilterSheet extends StatefulWidget {
 
 class _FilterSheetState extends State<_FilterSheet> {
   late ProductFilter _draft = widget.initial;
-  late final double _min = widget.base.map((p) => p.price).reduce(math.min).floorToDouble();
-  late final double _max = math.max(
-    widget.base.map((p) => p.price).reduce(math.max).ceilToDouble(),
-    _min + 1,
-  );
+  late final double _min = widget.minPrice.floorToDouble();
+  late final double _max = math.max(widget.maxPrice.ceilToDouble(), _min + 1);
 
   String _sortLabel(SortOption o) {
     final l10n = context.l10n;
@@ -65,7 +63,6 @@ class _FilterSheetState extends State<_FilterSheet> {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final range = _draft.priceRange ?? RangeValues(_min, _max);
-    final count = _draft.apply(widget.base).length;
 
     return SafeArea(
       child: Padding(
@@ -143,8 +140,8 @@ class _FilterSheetState extends State<_FilterSheet> {
               ),
               const SizedBox(height: 16),
               AppButton(
-                label: l10n.showItems(count),
-                onPressed: count == 0 ? null : () => Navigator.of(context).pop(_draft),
+                label: l10n.showResults,
+                onPressed: () => Navigator.of(context).pop(_draft),
               ),
             ],
           ),

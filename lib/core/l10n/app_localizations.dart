@@ -83,11 +83,13 @@ class AppLocalizations {
   String get hotDeals => _t('hotDeals');
   String get coffeeCorner => _t('coffeeCorner');
   String get freshToday => _t('freshToday');
-  String get track => _t('track');
-  String get shop => _t('shop');
-  String get byCategory => _t('byCategory');
-  String get startingFrom => _t('startingFrom');
   String get allProducts => _t('allProducts');
+  String get all => _t('all');
+  String get showResults => _t('showResults');
+  String pageOf(int n, String total) => _f('pageOf', {'n': n, 'total': total});
+  String get retry => _t('retry');
+  String get loadError => _t('loadError');
+  String get unavailableInCart => _t('unavailableInCart');
   String get browseCategories => _t('browseCategories');
   String itemsCount(int n) => _f(n == 1 ? 'itemsCount.one' : 'itemsCount', {'n': n});
   String get filters => _t('filters');
@@ -103,7 +105,6 @@ class AppLocalizations {
   String get anyRating => _t('anyRating');
   String get onlyOffers => _t('onlyOffers');
   String get onOffer => _t('onOffer');
-  String showItems(int n) => _f(n == 1 ? 'showItems.one' : 'showItems', {'n': n});
   String get noResults => _t('noResults');
   String get noResultsFilters => _t('noResultsFilters');
   String get noResultsSearch => _t('noResultsSearch');

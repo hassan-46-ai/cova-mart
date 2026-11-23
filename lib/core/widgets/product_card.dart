@@ -65,19 +65,19 @@ class DiscountBadge extends StatelessWidget {
 }
 
 class FavoriteButton extends ConsumerWidget {
-  const FavoriteButton({super.key, required this.productId, this.size = 34});
+  const FavoriteButton({super.key, required this.product, this.size = 34});
 
-  final String productId;
+  final Product product;
   final double size;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final c = context.colors;
-    final fav = ref.watch(isFavoriteProvider(productId));
+    final fav = ref.watch(isFavoriteProvider(product.id));
     return GestureDetector(
       onTap: () {
         HapticFeedback.lightImpact();
-        ref.read(favoritesProvider.notifier).toggle(productId);
+        ref.read(favoritesProvider.notifier).toggle(product);
       },
       child: Container(
         width: size,
@@ -132,7 +132,7 @@ class QuickAddButton extends ConsumerWidget {
           ? GestureDetector(
               onTap: () {
                 HapticFeedback.mediumImpact();
-                cart.add(product.id);
+                cart.add(product);
               },
               child: Container(
                 width: 36,
@@ -157,7 +157,7 @@ class QuickAddButton extends ConsumerWidget {
                       style: TextStyle(color: c.onFab, fontWeight: FontWeight.w800, fontSize: 13),
                     ),
                   ),
-                  tap(Icons.add_rounded, () => cart.add(product.id)),
+                  tap(Icons.add_rounded, () => cart.add(product)),
                 ],
               ),
             ),
@@ -179,7 +179,7 @@ class ProductCard extends ConsumerWidget {
 
     return Pressable(
       scale: 0.98,
-      onTap: () => context.push('/product/${product.id}'),
+      onTap: () => context.push('/product/${product.id}', extra: product),
       child: Container(
         decoration: BoxDecoration(
           color: c.card,
@@ -206,7 +206,7 @@ class ProductCard extends ConsumerWidget {
                     ),
                   if (product.hasDiscount)
                     PositionedDirectional(top: 10, start: 10, child: DiscountBadge(percent: product.discountPercent)),
-                  PositionedDirectional(top: 8, end: 8, child: FavoriteButton(productId: product.id)),
+                  PositionedDirectional(top: 8, end: 8, child: FavoriteButton(product: product)),
                 ],
               ),
             ),

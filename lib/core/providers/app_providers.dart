@@ -1,21 +1,34 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../../data/models/catalog.dart';
-import '../notifications/notification_service.dart';
+import '../../data/models/category.dart';
 import '../../data/repositories/auth_repository.dart';
+import '../../data/repositories/product_repository.dart';
 import '../../data/services/local_store.dart';
 import '../../data/services/location_service.dart';
 import '../../data/services/nominatim_service.dart';
+import '../notifications/notification_service.dart';
 
 /// Overridden in `main()` with the real instances loaded before `runApp`.
 final sharedPrefsProvider = Provider<SharedPreferences>(
   (ref) => throw UnimplementedError('sharedPrefsProvider must be overridden'),
 );
 
-final catalogProvider = Provider<Catalog>(
-  (ref) => throw UnimplementedError('catalogProvider must be overridden'),
+final productRepositoryProvider = Provider<ProductRepository>(
+  (ref) => throw UnimplementedError('productRepositoryProvider must be overridden'),
 );
+
+final categoriesProvider = Provider<List<Category>>(
+  (ref) => throw UnimplementedError('categoriesProvider must be overridden'),
+);
+
+/// One category by id (null for the special ids deals / all / recommended).
+final categoryProvider = Provider.family<Category?, String>((ref, id) {
+  for (final c in ref.watch(categoriesProvider)) {
+    if (c.id == id) return c;
+  }
+  return null;
+});
 
 final notificationServiceProvider = Provider<NotificationService>(
   (ref) => throw UnimplementedError('notificationServiceProvider must be overridden'),

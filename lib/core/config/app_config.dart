@@ -17,6 +17,13 @@ abstract final class AppConfig {
   static const nominatimHost = 'nominatim.openstreetmap.org';
   static const countryCodes = 'eg';
 
+  /// Product server, e.g. `--dart-define=API_BASE_URL=https://api.yourdomain.com`.
+  /// Empty = run on the small bundled demo catalogue (no server needed).
+  static const apiBaseUrl = String.fromEnvironment('API_BASE_URL');
+
+  /// Products per page in lists (page 1, 2, 3...). Only the current page is kept in memory.
+  static const pageSize = 24;
+
   /// Map starts here when the user has no saved location (Alexandria, Egypt).
   static const defaultCenter = LatLng(31.2001, 29.9187);
 }

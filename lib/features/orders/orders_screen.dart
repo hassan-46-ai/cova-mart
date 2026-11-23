@@ -145,9 +145,15 @@ class _OrderCard extends ConsumerWidget {
                   ),
                 ),
                 TextButton.icon(
-                  onPressed: () {
-                    ref.read(ordersProvider.notifier).reorder(order);
-                    showCovaSnack(context, l10n.itemsAddedToCart, actionLabel: l10n.viewCart, onAction: () => context.push('/cart'));
+                  onPressed: () async {
+                    final added = await ref.read(ordersProvider.notifier).reorder(order);
+                    if (!context.mounted) return;
+                    showCovaSnack(
+                      context,
+                      added > 0 ? l10n.itemsAddedToCart : l10n.loadError,
+                      actionLabel: added > 0 ? l10n.viewCart : null,
+                      onAction: added > 0 ? () => context.push('/cart') : null,
+                    );
                   },
                   icon: const Icon(Icons.replay_rounded, size: 18),
                   label: Text(l10n.reorder),

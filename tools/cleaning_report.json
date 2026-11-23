@@ -1,0 +1,21 @@
+{
+  "original_catalog_products": 400,
+  "talabat_imports_kept": 376,
+  "talabat_imports_removed": 48,
+  "products_off_csv_rows": 531,
+  "products_off_csv_added": 517,
+  "products_off_csv_skipped": 14,
+  "final_products": 1293,
+  "category_counts": {
+    "produce": 65,
+    "dairy": 168,
+    "bakery": 81,
+    "coffee": 63,
+    "drinks": 111,
+    "snacks": 203,
+    "pantry": 228,
+    "frozen": 55,
+    "care": 238,
+    "home": 81
+  }
+}

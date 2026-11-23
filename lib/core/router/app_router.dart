@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../data/models/product.dart';
 import '../../data/services/local_store.dart';
 import '../../features/auth/auth_controller.dart';
 import '../../features/auth/login_screen.dart';
@@ -71,7 +72,7 @@ final routerProvider = Provider<GoRouter>((ref) {
         ],
       ),
       _route('/category/:id', (s) => CategoryProductsScreen(categoryId: s.pathParameters['id']!)),
-      _route('/product/:id', (s) => ProductScreen(productId: s.pathParameters['id']!)),
+      _route('/product/:id', (s) => ProductScreen(productId: s.pathParameters['id']!, initial: s.extra as Product?)),
       _route('/search', (_) => const SearchScreen()),
       _route('/cart', (_) => const CartScreen()),
       _route('/checkout', (_) => const CheckoutScreen()),

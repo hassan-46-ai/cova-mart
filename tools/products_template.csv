@@ -1,0 +1,4 @@
+sku,category,sub,name_en,name_ar,price,old_price,unit,barcode,brand,image,in_stock,rating,reviews
+SKU-0001,dairy,milk,Full Cream Milk,حليب كامل الدسم,42,,1 L,,,milk_1l.jpg,1,,
+SKU-0002,pantry,rice,Basmati Rice,أرز بسمتي,65,72,1 kg,,,https://example.com/rice.jpg,1,,
+SKU-0003,snacks,choc,Dark Chocolate,شوكولاتة داكنة,45,,80 g,6001234567890,,,1,,

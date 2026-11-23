@@ -10,6 +10,7 @@ import '../../core/widgets/category_art.dart';
 import '../../core/widgets/entrance.dart';
 import '../../core/widgets/pressable.dart';
 import '../../core/widgets/round_icon_button.dart';
+import '../catalog/catalog_providers.dart';
 
 /// Picture grid of all categories (plus "Hot deals" and "All products").
 class CategoriesScreen extends ConsumerWidget {
@@ -20,12 +21,13 @@ class CategoriesScreen extends ConsumerWidget {
     final l10n = context.l10n;
     final c = context.colors;
     final lang = context.lang;
-    final catalog = ref.watch(catalogProvider);
+    final categories = ref.watch(visibleCategoriesProvider);
+    final counts = ref.watch(categoryCountsProvider).valueOrNull ?? const <String, int>{};
 
     final tiles = <_TileData>[
-      _TileData('deals', l10n.hotDeals, catalog.products.where((p) => p.hasDiscount).length),
-      for (final cat in catalog.categories) _TileData(cat.id, cat.name(lang), catalog.inCategory(cat.id).length),
-      _TileData('all', l10n.allProducts, catalog.products.length),
+      if (counts['deals'] != 0) _TileData('deals', l10n.hotDeals, counts['deals']),
+      for (final cat in categories) _TileData(cat.id, cat.name(lang), counts[cat.id]),
+      _TileData('all', l10n.allProducts, counts['all']),
     ];
 
     return Scaffold(
@@ -91,10 +93,10 @@ class CategoriesScreen extends ConsumerWidget {
               child: GridView.builder(
                 padding: const EdgeInsets.fromLTRB(20, 18, 20, 24),
                 gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                  crossAxisCount: 3,
+                  crossAxisCount: 4,
                   mainAxisSpacing: 18,
                   crossAxisSpacing: 12,
-                  childAspectRatio: 0.6,
+                  childAspectRatio: 0.54,
                 ),
                 itemCount: tiles.length,
                 itemBuilder: (context, i) => _CategoryTile(data: tiles[i]).entrance(index: i),
@@ -112,7 +114,7 @@ class _TileData {
 
   final String id;
   final String label;
-  final int count;
+  final int? count;
 }
 
 class _CategoryTile extends StatelessWidget {
@@ -148,7 +150,7 @@ class _CategoryTile extends StatelessWidget {
             style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, height: 1.25),
           ),
           const SizedBox(height: 2),
-          Text(context.l10n.itemsCount(data.count), style: TextStyle(color: c.muted, fontSize: 11.5)),
+          Text(data.count == null ? ' ' : context.l10n.itemsCount(data.count!), style: TextStyle(color: c.muted, fontSize: 11.5)),
         ],
       ),
     );

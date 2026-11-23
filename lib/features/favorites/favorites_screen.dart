@@ -3,7 +3,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../core/l10n/app_localizations.dart';
-import '../../core/providers/app_providers.dart';
 import '../../core/widgets/cova_header.dart';
 import '../../core/widgets/empty_state.dart';
 import '../../core/widgets/product_card.dart';
@@ -16,9 +15,8 @@ class FavoritesScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
-    final catalog = ref.watch(catalogProvider);
-    final ids = ref.watch(favoritesProvider);
-    final liked = [for (final id in ids) if (catalog.product(id) != null) catalog.product(id)!];
+    // newest first
+    final liked = ref.watch(favoritesProvider).values.toList().reversed.toList();
 
     return Scaffold(
       body: Column(

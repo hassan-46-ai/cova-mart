@@ -1,13 +1,16 @@
+final _diacritics = RegExp('[\u064B-\u065F\u0670\u0640]');
+final _alefForms = RegExp('[أإآ]');
+
 /// Normalises Arabic/English text so search ignores diacritics, hamza forms
 /// and ta-marbuta / alef-maqsura differences.
 String normalizeSearch(String input) {
-  var t = input.toLowerCase().trim();
-  t = t.replaceAll(RegExp('[\u064B-\u065F\u0670\u0640]'), '');
-  t = t
-      .replaceAll(RegExp('[أإآ]'), 'ا')
+  return input
+      .toLowerCase()
+      .trim()
+      .replaceAll(_diacritics, '')
+      .replaceAll(_alefForms, 'ا')
       .replaceAll('ى', 'ي')
       .replaceAll('ة', 'ه');
-  return t;
 }
 
 /// First letter of a name, for avatars.

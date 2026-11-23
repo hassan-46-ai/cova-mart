@@ -24,6 +24,7 @@ dependencies:
   crypto: ^3.0.6
   flutter_local_notifications: ^18.0.1
   timezone: ^0.10.0
+  cached_network_image: ^3.4.1
 
 dev_dependencies:
   flutter_test:
@@ -36,7 +37,6 @@ flutter:
   assets:
     - assets/images/
     - assets/data/
-    - assets/products/
     - assets/categories/
 
 flutter_launcher_icons:

@@ -11,11 +11,13 @@ import '../../core/widgets/category_art.dart';
 import '../../core/widgets/cova_header.dart';
 import '../../core/widgets/entrance.dart';
 import '../../core/widgets/pressable.dart';
-import '../../core/widgets/product_card.dart';
+import '../../core/widgets/async_product_rail.dart';
 import '../../core/widgets/round_icon_button.dart';
 import '../../core/widgets/section_header.dart';
 import '../../data/models/category.dart';
+import '../../data/models/product_query.dart';
 import '../auth/auth_controller.dart';
+import '../catalog/catalog_providers.dart';
 import '../map/addresses_controller.dart';
 
 class HomeScreen extends ConsumerWidget {
@@ -24,70 +26,64 @@ class HomeScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
-    final catalog = ref.watch(catalogProvider);
-    final coffee = catalog.inCategory('coffee').where((p) => p.inStock).take(10).toList();
-    final produce = catalog.inCategory('produce').where((p) => p.inStock).take(10).toList();
+    final categories = ref.watch(visibleCategoriesProvider);
 
     Widget gap(double h) => SliverToBoxAdapter(child: SizedBox(height: h));
 
     return Scaffold(
-      body: CustomScrollView(
-        slivers: [
-          const SliverToBoxAdapter(child: _HomeHeader()),
-          gap(20),
-          const SliverToBoxAdapter(child: _PromoCarousel()),
-          gap(26),
-          SliverToBoxAdapter(
-            child: SectionHeader(
-              title: l10n.categories,
-              actionLabel: l10n.seeAll,
-              onAction: () => context.go('/categories'),
+      body: RefreshIndicator(
+        edgeOffset: 80,
+        onRefresh: () async {
+          ref.invalidate(productsRailProvider); // reload every row
+          ref.invalidate(categoryCountsProvider);
+        },
+        child: CustomScrollView(
+          slivers: [
+            const SliverToBoxAdapter(child: _HomeHeader()),
+            gap(20),
+            const SliverToBoxAdapter(child: _PromoCarousel()),
+            gap(26),
+            SliverToBoxAdapter(
+              child: SectionHeader(
+                title: l10n.categories,
+                actionLabel: l10n.seeAll,
+                onAction: () => context.go('/categories'),
+              ),
             ),
-          ),
-          gap(14),
-          SliverToBoxAdapter(child: _CategoryRow(categories: catalog.categories)),
-          gap(26),
-          SliverToBoxAdapter(
-            child: SectionHeader(
-              title: l10n.recommended,
-              actionLabel: l10n.seeAll,
-              onAction: () => context.push('/category/recommended'),
+            gap(14),
+            SliverToBoxAdapter(child: _CategoryRow(categories: categories)),
+            gap(26),
+            SliverToBoxAdapter(
+              child: AsyncProductRail(
+                title: l10n.recommended,
+                query: ProductQuery.recommended,
+                onSeeAll: () => context.push('/category/recommended'),
+              ),
             ),
-          ),
-          gap(12),
-          SliverToBoxAdapter(child: ProductRail(products: catalog.recommended())),
-          gap(26),
-          SliverToBoxAdapter(
-            child: SectionHeader(
-              title: l10n.hotDeals,
-              actionLabel: l10n.seeAll,
-              onAction: () => context.push('/category/deals'),
+            SliverToBoxAdapter(
+              child: AsyncProductRail(
+                title: l10n.hotDeals,
+                query: ProductQuery.deals,
+                onSeeAll: () => context.push('/category/deals'),
+              ),
             ),
-          ),
-          gap(12),
-          SliverToBoxAdapter(child: ProductRail(products: catalog.deals())),
-          gap(26),
-          SliverToBoxAdapter(
-            child: SectionHeader(
-              title: l10n.coffeeCorner,
-              actionLabel: l10n.seeAll,
-              onAction: () => context.push('/category/coffee'),
+            SliverToBoxAdapter(
+              child: AsyncProductRail(
+                title: l10n.coffeeCorner,
+                query: const ProductQuery(category: 'coffee'),
+                onSeeAll: () => context.push('/category/coffee'),
+              ),
             ),
-          ),
-          gap(12),
-          SliverToBoxAdapter(child: ProductRail(products: coffee)),
-          gap(26),
-          SliverToBoxAdapter(
-            child: SectionHeader(
-              title: l10n.freshToday,
-              actionLabel: l10n.seeAll,
-              onAction: () => context.push('/category/produce'),
+            SliverToBoxAdapter(
+              child: AsyncProductRail(
+                title: l10n.freshToday,
+                query: const ProductQuery(category: 'produce'),
+                onSeeAll: () => context.push('/category/produce'),
+              ),
             ),
-          ),
-          gap(12),
-          SliverToBoxAdapter(child: ProductRail(products: produce)),
-          gap(28),
-        ],
+            gap(28),
+          ],
+        ),
       ),
     );
   }

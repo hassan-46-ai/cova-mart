@@ -1,0 +1,5653 @@
+{
+  "0010700519528": {
+    "en": "Jolly Rancher Fruit chews candy",
+    "ar": "Jolly Rancher Fruit chews candy",
+    "quantity": "58 g",
+    "product": {
+      "brands": "Jolly Rancher",
+      "categories": "Candies, Chews, Sugary",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:confectioneries",
+        "en:candies",
+        "en:Chews",
+        "en:Sugary"
+      ],
+      "code": "0010700519528",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/001/070/051/9528/front_en.31.400.jpg",
+      "product_name": "Fruit chews candy",
+      "product_name_en": "Fruit chews candy",
+      "quantity": "58 g"
+    }
+  },
+  "0011110017314": {
+    "en": "Kroger Nice 'n Cheesy Original",
+    "ar": "Kroger Nice 'n Cheesy Original",
+    "quantity": "907 g",
+    "product": {
+      "brands": "Kroger",
+      "categories": "Cheeses",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses"
+      ],
+      "code": "0011110017314",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/001/111/001/7314/front_en.16.400.jpg",
+      "product_name": "Nice 'n Cheesy Original",
+      "product_name_en": "Nice 'n Cheesy Original",
+      "quantity": "907 g"
+    }
+  },
+  "0032894020642": {
+    "en": "CALIFORNIA GARDEN WHITE SOLID TUNA IN WATER & SALT WITH BRINE",
+    "ar": "White Solid Tuna in water and salt",
+    "quantity": "185g",
+    "product": {
+      "brands": "CALIFORNIA GARDEN",
+      "code": "0032894020642",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/003/289/402/0642/front_fr.10.400.jpg",
+      "product_name": "White Solid Tuna in water and salt",
+      "product_name_en": "WHITE SOLID TUNA IN WATER & SALT WITH BRINE",
+      "quantity": "185g"
+    }
+  },
+  "0032894021656": {
+    "en": "Americana Quality Chick Peas",
+    "ar": "Americana Quality Chick Peas",
+    "quantity": "400 g",
+    "product": {
+      "brands": "Americana Quality",
+      "categories": "Cooked chick peas",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:legumes-and-their-products",
+        "en:legumes",
+        "en:seeds",
+        "en:legume-seeds",
+        "en:pulses",
+        "en:prepared-vegetables",
+        "en:chickpeas",
+        "en:cooked-vegetables",
+        "en:cooked-chick-peas"
+      ],
+      "code": "0032894021656",
+      "ecoscore_tags": [
+        "a"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/003/289/402/1656/front_en.3.400.jpg",
+      "product_name": "Chick Peas",
+      "product_name_en": "Chick Peas",
+      "quantity": "400 g"
+    }
+  },
+  "0062287612109": {
+    "en": "Renee's Gourmet Greek Feta Cheese",
+    "ar": "Renee's Gourmet Greek Feta Cheese",
+    "quantity": "",
+    "product": {
+      "brands": "Renee's Gourmet",
+      "categories": "Salad dressings",
+      "categories_tags": [
+        "en:condiments",
+        "en:sauces",
+        "en:salad-dressings"
+      ],
+      "code": "0062287612109",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/006/228/761/2109/front_en.3.400.jpg",
+      "product_name": "Greek Feta Cheese",
+      "product_name_en": "Greek Feta Cheese"
+    }
+  },
+  "0070221008680": {
+    "en": "Mondelez group Chwin Gum",
+    "ar": "Mondelez group Chwin Gum",
+    "quantity": "14",
+    "product": {
+      "brands": "Mondelez group",
+      "categories": "Chewing gums",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:confectioneries",
+        "en:chewing-gums"
+      ],
+      "code": "0070221008680",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/007/022/100/8680/front_en.13.400.jpg",
+      "product_name": "Chwin Gum",
+      "product_name_en": "Chwin Gum",
+      "quantity": "14"
+    }
+  },
+  "0089686171372": {
+    "en": "Indome",
+    "ar": "Indome",
+    "quantity": "",
+    "product": {
+      "brands": "",
+      "categories": "Instant noodles",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:dried-products",
+        "en:pastas",
+        "en:dried-products-to-be-rehydrated",
+        "en:noodles",
+        "en:instant-noodles"
+      ],
+      "code": "0089686171372",
+      "ecoscore_tags": [
+        "b"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/008/968/617/1372/front_en.6.400.jpg",
+      "product_name": "Indome",
+      "product_name_ar": "",
+      "product_name_en": "",
+      "quantity": ""
+    }
+  },
+  "00989091": {
+    "en": "Marks & Spencer Fruit & NUT MIX",
+    "ar": "Marks & Spencer Fruit & NUT MIX",
+    "quantity": "",
+    "product": {
+      "brands": "Marks & Spencer",
+      "categories": "Fruits, Mixed dried fruits, Mixed nuts",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:fruit-based-foods-and-beverages",
+        "en:fruits-and-vegetables-based-foods",
+        "en:fruit-based-foods",
+        "en:dried-products",
+        "en:fruits",
+        "en:nuts-and-their-products",
+        "en:dried-plant-based-foods",
+        "en:nuts",
+        "en:dried-fruits",
+        "en:mixed-dried-fruits",
+        "en:mixed-nuts"
+      ],
+      "code": "00989091",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/000/000/098/9091/front_ar.4.400.jpg",
+      "product_name": "Fruit & NUT MIX",
+      "product_name_ar": "Fruit & NUT MIX"
+    }
+  },
+  "06407179": {
+    "en": "LU Prince goût chocolat",
+    "ar": "LU Prince goût chocolat",
+    "quantity": "300 g",
+    "product": {
+      "brands": "LU",
+      "categories": "Chocolate biscuits, Filled biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits",
+        "en:chocolate-biscuits",
+        "en:filled-biscuits"
+      ],
+      "code": "06407179",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/000/000/640/7179/front_fr.3.400.jpg",
+      "product_name": "Prince goût chocolat",
+      "quantity": "300 g"
+    }
+  },
+  "0684417815671": {
+    "en": "Lean Premium Protein Strawberry Shortcake",
+    "ar": "Lean Premium Protein Strawberry Shortcake",
+    "quantity": "",
+    "product": {
+      "code": "0684417815671",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/068/441/781/5671/front_fr.3.400.jpg",
+      "product_name": "Lean Premium Protein Strawberry Shortcake"
+    }
+  },
+  "0725765711090": {
+    "en": "Verde Sugar Free Digestive",
+    "ar": "Verde Sugar Free Digestive",
+    "quantity": "180g",
+    "product": {
+      "brands": "Verde",
+      "categories": "Biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits"
+      ],
+      "code": "0725765711090",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/072/576/571/1090/front_en.4.400.jpg",
+      "product_name": "Verde Sugar Free Digestive",
+      "product_name_en": "Verde Sugar Free Digestive",
+      "quantity": "180g"
+    }
+  },
+  "0733603091785": {
+    "en": "Hunter's Gourmet هنترز شيبس كيتل بالفلفل الحار 40جرام",
+    "ar": "Hunter's Gourmet هنترز شيبس كيتل بالفلفل الحار 40جرام",
+    "quantity": "",
+    "product": {
+      "brands": "Hunter's Gourmet",
+      "categories": "Potato crisps",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:snacks",
+        "en:cereals-and-potatoes",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:potatoes-and-their-products",
+        "en:crisps",
+        "en:salty-snacks-made-from-potato",
+        "en:potato-crisps"
+      ],
+      "code": "0733603091785",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/073/360/309/1785/front_en.3.400.jpg",
+      "product_name": "هنترز شيبس كيتل بالفلفل الحار 40جرام",
+      "product_name_en": "هنترز شيبس كيتل بالفلفل الحار 40جرام"
+    }
+  },
+  "0733603098371": {
+    "en": "HUNTER'S Gourmet هنترز بطاطس بالملح و الفلفل الاسود 40جرام",
+    "ar": "HUNTER'S Gourmet هنترز بطاطس بالملح و الفلفل الاسود 40جرام",
+    "quantity": "",
+    "product": {
+      "brands": "HUNTER'S Gourmet",
+      "categories": "Potato crisps",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:snacks",
+        "en:cereals-and-potatoes",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:potatoes-and-their-products",
+        "en:crisps",
+        "en:salty-snacks-made-from-potato",
+        "en:potato-crisps"
+      ],
+      "code": "0733603098371",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/073/360/309/8371/front_en.3.400.jpg",
+      "product_name": "هنترز بطاطس بالملح و الفلفل الاسود 40جرام",
+      "product_name_en": "هنترز بطاطس بالملح و الفلفل الاسود 40جرام"
+    }
+  },
+  "2313350002500": {
+    "en": "chocolate corn flakes chocolate corn flakes",
+    "ar": "chocolate corn flakes chocolate corn flakes",
+    "quantity": "",
+    "product": {
+      "code": "2313350002500",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/231/335/000/2500/front_en.3.400.jpg",
+      "product_name": "chocolate corn flakes \nchocolate corn flakes",
+      "product_name_en": "chocolate corn flakes \nchocolate corn flakes"
+    }
+  },
+  "3161711001971": {
+    "en": "BG SAS, Caprice des Dieux Fromage de France",
+    "ar": "BG SAS, Caprice des Dieux Fromage de France",
+    "quantity": "300g",
+    "product": {
+      "brands": "BG SAS, Caprice des Dieux",
+      "categories": "Cow cheeses, Soft cheeses with bloomy rind, French cheeses, Pasteurized cheeses, Soft cheese with a natural rind",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses",
+        "en:soft-cheeses",
+        "en:cow-cheeses",
+        "en:soft-cheeses-with-bloomy-rind",
+        "en:pasteurised-products",
+        "en:french-cheeses",
+        "en:pasteurized-cheeses",
+        "en:soft-cheese-with-a-natural-rind"
+      ],
+      "code": "3161711001971",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/316/171/100/1971/front_en.152.400.jpg",
+      "product_name": "Fromage de France",
+      "product_name_en": "Fromage de France",
+      "quantity": "300g"
+    }
+  },
+  "3228021060460": {
+    "en": "Président President cheese creamy and milky taste",
+    "ar": "Président President cheese creamy and milky taste",
+    "quantity": "480 gm",
+    "product": {
+      "brands": "Président",
+      "categories": "Cheeses",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses"
+      ],
+      "code": "3228021060460",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/322/802/106/0460/front_fr.3.400.jpg",
+      "product_name": "President cheese creamy and milky taste",
+      "quantity": "480 gm"
+    }
+  },
+  "3228022070062": {
+    "en": "Istanboil cheese",
+    "ar": "Istanboil cheese",
+    "quantity": "",
+    "product": {
+      "categories": "Cheeses",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses"
+      ],
+      "code": "3228022070062",
+      "ecoscore_tags": [
+        "d"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/322/802/207/0062/front_en.6.400.jpg",
+      "product_name": "Istanboil cheese",
+      "product_name_en": "Istanboil cheese"
+    }
+  },
+  "5206542010698": {
+    "en": "Green Mojito",
+    "ar": "Green Mojito",
+    "quantity": "",
+    "product": {
+      "brands": "Green",
+      "categories": "Sodas, Diet beverages, Sweetened beverages",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:non-alcoholic-beverages",
+        "en:carbonated-drinks",
+        "en:soft-drinks",
+        "en:artificially-sweetened-beverages",
+        "en:sodas",
+        "en:diet-beverages",
+        "en:sweetened-beverages"
+      ],
+      "code": "5206542010698",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/520/654/201/0698/front_fr.3.400.jpg",
+      "product_name": "Mojito",
+      "quantity": ""
+    }
+  },
+  "6111232004545": {
+    "en": "Choco Man",
+    "ar": "Choco Man",
+    "quantity": "",
+    "product": {
+      "code": "6111232004545",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/611/123/200/4545/front_ar.4.400.jpg",
+      "product_name": "Choco Man",
+      "product_name_ar": "Choco Man"
+    }
+  },
+  "6111266963207": {
+    "en": "Jaouda كيفير",
+    "ar": "Jaouda كيفير",
+    "quantity": "320g",
+    "product": {
+      "brands": "Jaouda",
+      "categories": "Yogurts, Kefir",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:dairies",
+        "en:fermented-foods",
+        "en:desserts",
+        "en:fermented-milk-products",
+        "en:dairy-desserts",
+        "en:dairy-drinks",
+        "en:fermented-dairy-desserts",
+        "en:fermented-drinks",
+        "en:fermented-milk-drinks",
+        "en:yogurts",
+        "en:soured-milks",
+        "en:kefir"
+      ],
+      "code": "6111266963207",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/611/126/696/3207/front_en.42.400.jpg",
+      "product_name": "كيفير",
+      "product_name_ar": "كيفير",
+      "quantity": "320g"
+    }
+  },
+  "6214961209257": {
+    "en": "Liliom dubai pistachio chocolate",
+    "ar": "Pistachio Chocolate",
+    "quantity": "",
+    "product": {
+      "brands": "Liliom",
+      "code": "6214961209257",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/621/496/120/9257/front_it.4.400.jpg",
+      "product_name": "Pistachio Chocolate",
+      "product_name_en": "Liliom dubai pistachio chocolate"
+    }
+  },
+  "6221007005964": {
+    "en": "Nescafe Gold",
+    "ar": "Nescafe Gold",
+    "quantity": "",
+    "product": {
+      "categories": "Beverages, Instant beverages, Coffees",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:plant-based-foods",
+        "en:beverage-preparations",
+        "en:instant-beverages",
+        "en:coffees"
+      ],
+      "code": "6221007005964",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/100/700/5964/front_fr.3.400.jpg",
+      "product_name": "Nescafe Gold"
+    }
+  },
+  "6221007013952": {
+    "en": "Nescafé",
+    "ar": "Nescafé",
+    "quantity": "50 g",
+    "product": {
+      "brands": "Nescafé",
+      "categories": "Coffees, Instant coffees",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:beverage-preparations",
+        "en:coffees",
+        "en:instant-beverages",
+        "en:instant-coffees"
+      ],
+      "code": "6221007013952",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/100/701/3952/front_en.7.400.jpg",
+      "product_name": "Nescafé",
+      "product_name_en": "Nescafé",
+      "quantity": "50 g"
+    }
+  },
+  "6221007026266": {
+    "en": "Nestlé Mega vanilla",
+    "ar": "Nestlé Mega vanilla",
+    "quantity": "",
+    "product": {
+      "brands": "Nestlé",
+      "categories": "Ice creams, Bars",
+      "categories_tags": [
+        "en:desserts",
+        "en:frozen-foods",
+        "en:snacks",
+        "en:frozen-desserts",
+        "en:sweet-snacks",
+        "en:ice-creams-and-sorbets",
+        "en:ice-creams",
+        "en:bars"
+      ],
+      "code": "6221007026266",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/100/702/6266/front_en.13.400.jpg",
+      "product_name": "Mega vanilla",
+      "product_name_en": "Mega vanilla"
+    }
+  },
+  "6221007028024": {
+    "en": "ت نسكفيي ‏3×1",
+    "ar": "nescafe",
+    "quantity": "12",
+    "product": {
+      "brands": "ت",
+      "categories": "Coffees, Instant coffees",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:beverage-preparations",
+        "en:coffees",
+        "en:instant-beverages",
+        "en:instant-coffees"
+      ],
+      "code": "6221007028024",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/100/702/8024/front_xx.6.400.jpg",
+      "product_name": "nescafe",
+      "product_name_en": "نسكفيي ‏3×1",
+      "quantity": "12"
+    }
+  },
+  "6221007028901": {
+    "en": "Oreo Kit kat ice cream",
+    "ar": "Oreo Kit kat ice cream",
+    "quantity": "",
+    "product": {
+      "brands": "Oreo",
+      "code": "6221007028901",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/100/702/8901/front_en.7.400.jpg",
+      "product_name": "Kit kat ice cream",
+      "product_name_en": "Kit kat ice cream"
+    }
+  },
+  "6221007029519": {
+    "en": "Nestlé Fitness Toasties",
+    "ar": "Nestlé Fitness Toasties",
+    "quantity": "36g",
+    "product": {
+      "brands": "Nestlé",
+      "categories": "Salty snacks",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks"
+      ],
+      "code": "6221007029519",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/100/702/9519/front_en.15.400.jpg",
+      "product_name": "Fitness Toasties",
+      "product_name_en": "Fitness Toasties",
+      "quantity": "36g"
+    }
+  },
+  "6221007031710": {
+    "en": "Nestle fitness Fitness biscuits",
+    "ar": "Nestle fitness Fitness biscuits",
+    "quantity": "",
+    "product": {
+      "brands": "Nestle fitness",
+      "categories": "Breakfast biscuit",
+      "categories_tags": [
+        "en:breakfasts",
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits",
+        "en:dry-biscuits",
+        "en:breakfast-biscuit"
+      ],
+      "code": "6221007031710",
+      "ecoscore_tags": [
+        "c"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/100/703/1710/front_en.13.400.jpg",
+      "product_name": "Fitness biscuits",
+      "product_name_en": "Fitness biscuits",
+      "quantity": ""
+    }
+  },
+  "6221007042198": {
+    "en": "Nestlé Fitness Oat Biscuits with Chocolate Flavored Bits",
+    "ar": "Nestlé Fitness Oat Biscuits with Chocolate Flavored Bits",
+    "quantity": "",
+    "product": {
+      "brands": "Nestlé Fitness",
+      "code": "6221007042198",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/100/704/2198/front_en.8.400.jpg",
+      "product_name": "Oat Biscuits with Chocolate Flavored Bits",
+      "product_name_en": "Oat Biscuits with Chocolate Flavored Bits"
+    }
+  },
+  "6221012000275": {
+    "en": "Kelloggs coco pops fills chocolate cream",
+    "ar": "Kelloggs coco pops fills chocolate cream",
+    "quantity": "",
+    "product": {
+      "brands": "",
+      "code": "6221012000275",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/101/200/0275/front_en.10.400.jpg",
+      "product_name": "Kelloggs coco pops fills chocolate cream",
+      "product_name_en": "Kelloggs coco pops fills chocolate cream"
+    }
+  },
+  "6221012003047": {
+    "en": "Coco pops, Kellog's Breakfast cereals - crunchy chocolate flavour wheat cereal flakes",
+    "ar": "Coco pops, Kellog's Breakfast cereals - crunchy chocolate flavour wheat cereal flakes",
+    "quantity": "480g",
+    "product": {
+      "brands": "Coco pops, Kellog's",
+      "categories": "Breakfast cereals",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:breakfasts",
+        "en:cereals-and-potatoes",
+        "en:cereals-and-their-products",
+        "en:breakfast-cereals"
+      ],
+      "code": "6221012003047",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/101/200/3047/front_en.26.400.jpg",
+      "product_name": "Breakfast cereals - crunchy chocolate flavour wheat cereal flakes",
+      "product_name_en": "Breakfast cereals - crunchy chocolate flavour wheat cereal flakes",
+      "quantity": "480g"
+    }
+  },
+  "6221012030043": {
+    "en": "Choco Rice",
+    "ar": "Choco Rice",
+    "quantity": "",
+    "product": {
+      "code": "6221012030043",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/101/203/0043/front_fr.3.400.jpg",
+      "product_name": "Choco Rice"
+    }
+  },
+  "6221012030241": {
+    "en": "Temmy's Choco Scoops",
+    "ar": "Temmy's Choco Scoops",
+    "quantity": "",
+    "product": {
+      "code": "6221012030241",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/101/203/0241/front_fr.3.400.jpg",
+      "product_name": "Temmy's Choco Scoops"
+    }
+  },
+  "6221012040097": {
+    "en": "Temmy’s Sweet flakes",
+    "ar": "Temmy’s Sweet flakes",
+    "quantity": "40g",
+    "product": {
+      "brands": "Temmy’s",
+      "categories": "Cereal flakes",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:breakfasts",
+        "en:cereals-and-potatoes",
+        "en:cereals-and-their-products",
+        "en:breakfast-cereals",
+        "en:flakes",
+        "en:cereal-flakes"
+      ],
+      "code": "6221012040097",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/101/204/0097/front_fr.3.400.jpg",
+      "product_name": "Sweet flakes",
+      "quantity": "40g"
+    }
+  },
+  "6221012251103": {
+    "en": "Temmy’s Nutrifit",
+    "ar": "bran flakes",
+    "quantity": "250g",
+    "product": {
+      "brands": "Temmy’s",
+      "categories": "Extruded cereals",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:breakfasts",
+        "en:cereals-and-potatoes",
+        "en:cereals-and-their-products",
+        "en:breakfast-cereals",
+        "en:extruded-cereals"
+      ],
+      "code": "6221012251103",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/101/225/1103/front_en.19.400.jpg",
+      "product_name": "Nutrifit",
+      "product_name_ar": "bran flakes",
+      "product_name_en": "Nutrifit",
+      "quantity": "250g"
+    }
+  },
+  "6221012251240": {
+    "en": "Choco scoops",
+    "ar": "Choco scoops",
+    "quantity": "",
+    "product": {
+      "categories": "Breakfast cereals",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:breakfasts",
+        "en:cereals-and-potatoes",
+        "en:cereals-and-their-products",
+        "en:breakfast-cereals"
+      ],
+      "code": "6221012251240",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/101/225/1240/front_fr.3.400.jpg",
+      "product_name": "Choco scoops"
+    }
+  },
+  "6221012365015": {
+    "en": "Honey pops",
+    "ar": "Honey pops",
+    "quantity": "375 g",
+    "product": {
+      "code": "6221012365015",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/101/236/5015/front_fr.3.400.jpg",
+      "product_name": "Honey pops",
+      "quantity": "375 g"
+    }
+  },
+  "6221012370255": {
+    "en": "Swisslion Choco pillow",
+    "ar": "Swisslion Choco pillow",
+    "quantity": "",
+    "product": {
+      "brands": "Swisslion",
+      "code": "6221012370255",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/101/237/0255/front_en.5.400.jpg",
+      "product_name": "Choco pillow",
+      "product_name_en": "Choco pillow"
+    }
+  },
+  "6221012787015": {
+    "en": "Kellogg's Noodles beef flavor",
+    "ar": "Kellogg's Noodles beef flavor",
+    "quantity": "70g",
+    "product": {
+      "brands": "Kellogg's",
+      "categories": "Cereals and their products, Soups, Noodles",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:cereals-and-potatoes",
+        "en:cereals-and-their-products",
+        "en:meals",
+        "en:pastas-and-dumplings",
+        "en:pastas",
+        "en:soups",
+        "en:noodles"
+      ],
+      "code": "6221012787015",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/101/278/7015/front_en.28.400.jpg",
+      "product_name": "Noodles beef flavor",
+      "product_name_en": "Noodles beef flavor",
+      "quantity": "70g"
+    }
+  },
+  "6221024270017": {
+    "en": "HERO Strawberry Jam",
+    "ar": "HERO Strawberry Jam",
+    "quantity": "350g",
+    "product": {
+      "brands": "HERO",
+      "categories": "Strawberry jams",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:breakfasts",
+        "en:fruit-based-foods-and-beverages",
+        "en:fruits-and-vegetables-based-foods",
+        "en:spreads",
+        "en:fruit-based-foods",
+        "en:plant-based-spreads",
+        "en:sweet-spreads",
+        "en:fruit-and-vegetable-preserves",
+        "en:fruit-preserves",
+        "en:jams",
+        "en:fruit-jams",
+        "en:berry-jams",
+        "en:strawberry-jams"
+      ],
+      "code": "6221024270017",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/102/427/0017/front_en.28.400.jpg",
+      "product_name": "Strawberry Jam",
+      "product_name_en": "Strawberry Jam",
+      "quantity": "350g"
+    }
+  },
+  "6221024991714": {
+    "en": "Vitrac Apricot",
+    "ar": "ڤيتراك مربى مشمش",
+    "quantity": "450",
+    "product": {
+      "brands": "Vitrac",
+      "categories": "Jams",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:breakfasts",
+        "en:spreads",
+        "en:plant-based-spreads",
+        "en:sweet-spreads",
+        "en:fruit-and-vegetable-preserves",
+        "en:jams"
+      ],
+      "code": "6221024991714",
+      "ecoscore_tags": [
+        "b"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/102/499/1714/front_en.15.400.jpg",
+      "product_name": "Vitrac Apricot",
+      "product_name_ar": "ڤيتراك مربى مشمش",
+      "product_name_en": "Vitrac Apricot",
+      "quantity": "450"
+    }
+  },
+  "6221024992513": {
+    "en": "Hero Peanut Butter",
+    "ar": "Hero Peanut Butter",
+    "quantity": "",
+    "product": {
+      "brands": "Hero",
+      "categories": "Peanut butters",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:legumes-and-their-products",
+        "en:spreads",
+        "en:plant-based-spreads",
+        "en:oilseed-purees",
+        "en:legume-butters",
+        "en:peanut-butters"
+      ],
+      "code": "6221024992513",
+      "ecoscore_tags": [
+        "d"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/102/499/2513/front_fr.3.400.jpg",
+      "product_name": "Peanut Butter"
+    }
+  },
+  "6221024992612": {
+    "en": "Hero Spring Blossom Honey",
+    "ar": "Hero Spring Blossom Honey",
+    "quantity": "500 g",
+    "product": {
+      "brands": "Hero",
+      "categories": "Honeys",
+      "categories_tags": [
+        "en:breakfasts",
+        "en:spreads",
+        "en:sweet-spreads",
+        "en:bee-products",
+        "en:farming-products",
+        "en:sweeteners",
+        "en:honeys"
+      ],
+      "code": "6221024992612",
+      "ecoscore_tags": [
+        "b"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/102/499/2612/front_fr.3.400.jpg",
+      "product_name": "Spring Blossom Honey",
+      "quantity": "500 g"
+    }
+  },
+  "6221029670157": {
+    "en": "Halawany Jam strawberry",
+    "ar": "Halawany Jam strawberry",
+    "quantity": "",
+    "product": {
+      "brands": "Halawany",
+      "code": "6221029670157",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/102/967/0157/front_en.4.400.jpg",
+      "product_name": "Jam strawberry",
+      "product_name_en": "Jam strawberry"
+    }
+  },
+  "6221031002113": {
+    "en": "chipsy salt and vinegar chips",
+    "ar": "chipsy salt and vinegar chips",
+    "quantity": "",
+    "product": {
+      "brands": "chipsy",
+      "categories": "Potato crisps, Chips",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:snacks",
+        "en:cereals-and-potatoes",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:potatoes-and-their-products",
+        "en:crisps",
+        "en:salty-snacks-made-from-potato",
+        "en:potato-crisps",
+        "en:Chips"
+      ],
+      "code": "6221031002113",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/100/2113/front_en.6.400.jpg",
+      "product_name": "salt and vinegar chips",
+      "product_name_en": "salt and vinegar chips"
+    }
+  },
+  "6221031003738": {
+    "en": "Crunchy Potato chips",
+    "ar": "كرانشي شرائح بطاطس مقلية بطعم السجق الحار",
+    "quantity": "",
+    "product": {
+      "brands": "Crunchy",
+      "categories": "ar:شيبسي",
+      "categories_tags": [
+        "ar:شيبسي"
+      ],
+      "code": "6221031003738",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/100/3738/front_ar.6.400.jpg",
+      "product_name": "كرانشي شرائح بطاطس مقلية بطعم السجق الحار",
+      "product_name_ar": "كرانشي شرائح بطاطس مقلية بطعم السجق الحار",
+      "product_name_en": "Potato chips"
+    }
+  },
+  "6221031490132": {
+    "en": "Pepsi Chips",
+    "ar": "Pepsi Chips",
+    "quantity": "",
+    "product": {
+      "brands": "Pepsi",
+      "categories": "Crisps",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:crisps"
+      ],
+      "code": "6221031490132",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/149/0132/front_fr.3.400.jpg",
+      "product_name": "Chips"
+    }
+  },
+  "6221031490309": {
+    "en": "Doritos Chips",
+    "ar": "Doritos Chips",
+    "quantity": "",
+    "product": {
+      "brands": "Doritos",
+      "code": "6221031490309",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/149/0309/front_en.18.400.jpg",
+      "product_name": "Chips",
+      "product_name_en": "Chips"
+    }
+  },
+  "6221031490330": {
+    "en": "Doritos sweet chili pepper",
+    "ar": "Doritos sweet chili pepper",
+    "quantity": "35 g",
+    "product": {
+      "brands": "Doritos",
+      "categories": "Corn chips",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:crisps",
+        "en:corn-chips"
+      ],
+      "code": "6221031490330",
+      "ecoscore_tags": [
+        "b"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/149/0330/front_en.5.400.jpg",
+      "product_name": "Doritos sweet chili pepper",
+      "product_name_ar": "",
+      "product_name_en": "Doritos sweet chili pepper",
+      "quantity": "35 g"
+    }
+  },
+  "6221031490354": {
+    "en": "Cheetos Puffs Dangerously Cheesy",
+    "ar": "شيتوس بافس",
+    "quantity": "",
+    "product": {
+      "brands": "Cheetos",
+      "categories": "Crackers (Appetizers)",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:biscuits-and-crackers",
+        "en:crackers-appetizers"
+      ],
+      "code": "6221031490354",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/149/0354/front_en.42.400.jpg",
+      "product_name": "Cheetos Puffs Dangerously Cheesy",
+      "product_name_ar": "شيتوس بافس",
+      "product_name_en": "Cheetos Puffs Dangerously Cheesy",
+      "quantity": ""
+    }
+  },
+  "6221031490675": {
+    "en": "Lay's Chips Chilli & Lemon",
+    "ar": "Lay's Chips Chilli & Lemon",
+    "quantity": "",
+    "product": {
+      "brands": "Lay's",
+      "categories": "Crisps",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:crisps"
+      ],
+      "code": "6221031490675",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/149/0675/front_en.3.400.jpg",
+      "product_name": "Chips Chilli & Lemon",
+      "product_name_en": "Chips Chilli & Lemon"
+    }
+  },
+  "6221031491467": {
+    "en": "Cheetos crunchy Cheetos",
+    "ar": "Cheetos crunchy Cheetos",
+    "quantity": "",
+    "product": {
+      "brands": "Cheetos crunchy",
+      "categories": "Appetizers",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers"
+      ],
+      "code": "6221031491467",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/149/1467/front_en.4.400.jpg",
+      "product_name": "Cheetos",
+      "product_name_en": "Cheetos"
+    }
+  },
+  "6221031491474": {
+    "en": "Cheetos Flamin' Hot",
+    "ar": "Cheetos Flamin' Hot",
+    "quantity": "",
+    "product": {
+      "brands": "Cheetos",
+      "categories": "Corn chips",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:crisps",
+        "en:corn-chips"
+      ],
+      "code": "6221031491474",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/149/1474/front_ar.9.400.jpg",
+      "product_name": "Cheetos Flamin' Hot",
+      "product_name_ar": "Cheetos Flamin' Hot",
+      "quantity": ""
+    }
+  },
+  "6221031492051": {
+    "en": "Doritos Nacho Cheese",
+    "ar": "Doritos Nacho Cheese",
+    "quantity": "",
+    "product": {
+      "brands": "Doritos",
+      "categories": "Corn chips",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:crisps",
+        "en:corn-chips"
+      ],
+      "code": "6221031492051",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/149/2051/front_en.21.400.jpg",
+      "product_name": "Doritos Nacho Cheese"
+    }
+  },
+  "6221031492464": {
+    "en": "Doritos",
+    "ar": "Doritos",
+    "quantity": "",
+    "product": {
+      "brands": "T",
+      "categories": "Crisps",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:crisps"
+      ],
+      "code": "6221031492464",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/149/2464/front_en.3.400.jpg",
+      "product_name": "Doritos",
+      "product_name_en": "Doritos"
+    }
+  },
+  "6221031494192": {
+    "en": "Lay's",
+    "ar": "Lay's",
+    "quantity": "",
+    "product": {
+      "brands": "Lay's",
+      "categories": "Potato crisps",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:snacks",
+        "en:cereals-and-potatoes",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:potatoes-and-their-products",
+        "en:crisps",
+        "en:salty-snacks-made-from-potato",
+        "en:potato-crisps"
+      ],
+      "code": "6221031494192",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/149/4192/front_en.4.400.jpg",
+      "product_name": "Lay's",
+      "product_name_en": "Lay's"
+    }
+  },
+  "6221031495625": {
+    "en": "Chibsy Crunchy",
+    "ar": "Chibsy Crunchy",
+    "quantity": "1",
+    "product": {
+      "brands": "Chibsy",
+      "categories": "Crisps",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:crisps"
+      ],
+      "code": "6221031495625",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/149/5625/front_en.3.400.jpg",
+      "product_name": "Crunchy",
+      "product_name_en": "Crunchy",
+      "quantity": "1"
+    }
+  },
+  "6221031497933": {
+    "en": "Lay's Chips Lays Saveur chili et citron",
+    "ar": "Lay's Chips Lays Saveur chili et citron",
+    "quantity": "",
+    "product": {
+      "brands": "Lay's",
+      "categories": "Flavoured potato crisps",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:snacks",
+        "en:cereals-and-potatoes",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:potatoes-and-their-products",
+        "en:crisps",
+        "en:salty-snacks-made-from-potato",
+        "en:potato-crisps",
+        "en:flavoured-potato-crisps"
+      ],
+      "code": "6221031497933",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/149/7933/front_en.39.400.jpg",
+      "product_name": "Chips Lays Saveur chili et citron",
+      "product_name_en": "Chips Lays Saveur chili et citron",
+      "quantity": ""
+    }
+  },
+  "6221033001275": {
+    "en": "Heinz Mustard",
+    "ar": "Heinz Mustard",
+    "quantity": "125g",
+    "product": {
+      "brands": "Heinz",
+      "categories": "Mustards",
+      "categories_tags": [
+        "en:condiments",
+        "en:sauces",
+        "en:mustards"
+      ],
+      "code": "6221033001275",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/300/1275/front_en.7.400.jpg",
+      "product_name": "Mustard",
+      "product_name_en": "Mustard",
+      "quantity": "125g"
+    }
+  },
+  "6221033101289": {
+    "en": "Heinz Ketchup",
+    "ar": "Heinz Ketchup",
+    "quantity": "285g",
+    "product": {
+      "brands": "Heinz",
+      "categories": "Ketchup",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:fruits-and-vegetables-based-foods",
+        "en:vegetable-based-foods-and-beverages",
+        "en:condiments",
+        "en:vegetables-based-foods",
+        "en:tomatoes-and-their-products",
+        "en:sauces",
+        "en:tomato-sauces",
+        "en:ketchup"
+      ],
+      "code": "6221033101289",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/310/1289/front_fr.5.400.jpg",
+      "product_name": "Ketchup",
+      "quantity": "285g"
+    }
+  },
+  "6221033101319": {
+    "en": "Heinz Tomato ketchup",
+    "ar": "Heinz Tomato ketchup",
+    "quantity": "340 g",
+    "product": {
+      "brands": "Heinz",
+      "categories": "Tomato Ketchup",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:fruits-and-vegetables-based-foods",
+        "en:vegetable-based-foods-and-beverages",
+        "en:condiments",
+        "en:vegetables-based-foods",
+        "en:tomatoes-and-their-products",
+        "en:sauces",
+        "en:tomato-sauces",
+        "en:ketchup",
+        "en:tomato-ketchup"
+      ],
+      "code": "6221033101319",
+      "ecoscore_tags": [
+        "b"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/310/1319/front_en.4.400.jpg",
+      "product_name": "Tomato ketchup",
+      "product_name_en": "Tomato ketchup",
+      "quantity": "340 g"
+    }
+  },
+  "6221033111318": {
+    "en": "Heinz Tomato Paste",
+    "ar": "Heinz Tomato Paste",
+    "quantity": "360g",
+    "product": {
+      "brands": "Heinz",
+      "categories": "Tomato pastes",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:fruits-and-vegetables-based-foods",
+        "en:vegetable-based-foods-and-beverages",
+        "en:canned-foods",
+        "en:vegetables-based-foods",
+        "en:canned-plant-based-foods",
+        "en:tomatoes-and-their-products",
+        "en:canned-tomato-products",
+        "en:tomato-pastes"
+      ],
+      "code": "6221033111318",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/311/1318/front_en.20.400.jpg",
+      "product_name": "Heinz Tomato Paste",
+      "product_name_en": "Heinz Tomato Paste",
+      "quantity": "360g"
+    }
+  },
+  "6221033173217": {
+    "en": "Heinz Mustard",
+    "ar": "نبني",
+    "quantity": "",
+    "product": {
+      "brands": "Heinz",
+      "categories": "Yellow mustards",
+      "categories_tags": [
+        "en:condiments",
+        "en:sauces",
+        "en:mustards",
+        "en:yellow-mustards"
+      ],
+      "code": "6221033173217",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/317/3217/front_fr.24.400.jpg",
+      "product_name": "HEINZ yellow mustard",
+      "product_name_ar": "نبني",
+      "product_name_en": "Mustard"
+    }
+  },
+  "6221033177239": {
+    "en": "Heinz Mayonnaise",
+    "ar": "Heinz Mayonnaise",
+    "quantity": "285g",
+    "product": {
+      "brands": "Heinz",
+      "categories": "Mayonnaises",
+      "categories_tags": [
+        "en:condiments",
+        "en:sauces",
+        "en:mayonnaises"
+      ],
+      "code": "6221033177239",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/317/7239/front_en.4.400.jpg",
+      "product_name": "Mayonnaise",
+      "product_name_en": "Mayonnaise",
+      "quantity": "285g"
+    }
+  },
+  "6221033177512": {
+    "en": "Heinz Mayonnaise",
+    "ar": "Heinz Mayonnaise",
+    "quantity": "",
+    "product": {
+      "brands": "Heinz",
+      "code": "6221033177512",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/317/7512/front_fr.3.400.jpg",
+      "product_name": "Mayonnaise"
+    }
+  },
+  "6221034090759": {
+    "en": "خير زمان Eggs",
+    "ar": "بيض",
+    "quantity": "30",
+    "product": {
+      "brands": "خير زمان",
+      "categories": "Chicken eggs, Fresh eggs",
+      "categories_tags": [
+        "en:eggs-and-their-products",
+        "en:farming-products",
+        "en:eggs",
+        "en:chicken-eggs",
+        "en:fresh-eggs"
+      ],
+      "code": "6221034090759",
+      "ecoscore_tags": [
+        "d"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/103/409/0759/front_en.8.400.jpg",
+      "product_name": "بيض",
+      "product_name_ar": "بيض",
+      "product_name_en": "Eggs",
+      "quantity": "30"
+    }
+  },
+  "6221048900150": {
+    "en": "Knorr Faine Foods",
+    "ar": "Knorr Faine Foods",
+    "quantity": "310 g",
+    "product": {
+      "brands": "Knorr",
+      "categories": "Tomato pastes, Tomato purées, Groceries",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:fruits-and-vegetables-based-foods",
+        "en:vegetable-based-foods-and-beverages",
+        "en:canned-foods",
+        "en:condiments",
+        "en:vegetables-based-foods",
+        "en:canned-plant-based-foods",
+        "en:tomatoes-and-their-products",
+        "en:canned-tomato-products",
+        "en:sauces",
+        "en:concentrated-tomato-products",
+        "en:tomato-sauces",
+        "en:tomato-pastes",
+        "en:tomato-purees",
+        "en:Groceries"
+      ],
+      "code": "6221048900150",
+      "ecoscore_tags": [
+        "c"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/104/890/0150/front_en.7.400.jpg",
+      "product_name": "Faine Foods",
+      "product_name_en": "Faine Foods",
+      "quantity": "310 g"
+    }
+  },
+  "6221073000016": {
+    "en": "Corona Drinking Chocolate Powder",
+    "ar": "Corona Drinking Chocolate Powder",
+    "quantity": "60g",
+    "product": {
+      "brands": "Corona",
+      "categories": "Instant beverages, Cocoa and chocolate powders",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverage-preparations",
+        "en:cocoa-and-its-products",
+        "en:instant-beverages",
+        "en:cocoa-and-chocolate-powders"
+      ],
+      "code": "6221073000016",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/107/300/0016/front_en.13.400.jpg",
+      "product_name": "Drinking Chocolate Powder",
+      "product_name_ar": "",
+      "product_name_en": "Drinking Chocolate Powder",
+      "quantity": "60g"
+    }
+  },
+  "6221073008012": {
+    "en": "Bimbo Oat biscuits",
+    "ar": "Bimbo Oat biscuits",
+    "quantity": "",
+    "product": {
+      "brands": "Bimbo",
+      "categories": "Biscuits, Food",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits",
+        "en:Food"
+      ],
+      "code": "6221073008012",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/107/300/8012/front_en.5.400.jpg",
+      "product_name": "Oat biscuits",
+      "product_name_en": "Oat biscuits"
+    }
+  },
+  "6221073010343": {
+    "en": "Corona Crispy chocolate",
+    "ar": "شوكولاته مقرمشة",
+    "quantity": "1",
+    "product": {
+      "brands": "Corona",
+      "categories": "Chocolates",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:cocoa-and-its-products",
+        "en:chocolates"
+      ],
+      "code": "6221073010343",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/107/301/0343/front_en.3.400.jpg",
+      "product_name": "Crispy chocolate",
+      "product_name_ar": "شوكولاته مقرمشة",
+      "product_name_en": "Crispy chocolate",
+      "quantity": "1"
+    }
+  },
+  "6221073011180": {
+    "en": "Corona Milk chocolate stevia no sugar added",
+    "ar": "Corona Milk chocolate stevia no sugar added",
+    "quantity": "250 gm",
+    "product": {
+      "brands": "Corona",
+      "categories": "Candy chocolate bars, Milk chocolates with sweeteners",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:cocoa-and-its-products",
+        "en:confectioneries",
+        "en:chocolate-candies",
+        "en:chocolates",
+        "en:bars",
+        "en:candy-chocolate-bars",
+        "en:chocolates-with-sweeteners",
+        "en:milk-chocolates",
+        "en:milk-chocolates-with-sweeteners"
+      ],
+      "code": "6221073011180",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/107/301/1180/front_en.4.400.jpg",
+      "product_name": "Milk chocolate stevia no sugar added",
+      "product_name_en": "Milk chocolate stevia no sugar added",
+      "quantity": "250 gm"
+    }
+  },
+  "6221073011739": {
+    "en": "Corona lite chocolate king size",
+    "ar": "Corona lite chocolate king size",
+    "quantity": "",
+    "product": {
+      "code": "6221073011739",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/107/301/1739/front_fr.3.400.jpg",
+      "product_name": "Corona lite chocolate king size"
+    }
+  },
+  "6221073011760": {
+    "en": "Corona Dark chocolate",
+    "ar": "Corona Dark chocolate",
+    "quantity": "",
+    "product": {
+      "brands": "Corona",
+      "categories": "Dark chocolates, dark-chocolate-bar",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:cocoa-and-its-products",
+        "en:chocolates",
+        "en:dark-chocolates",
+        "en:dark-chocolate-bar"
+      ],
+      "code": "6221073011760",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/107/301/1760/front_en.13.400.jpg",
+      "product_name": "Dark chocolate",
+      "product_name_en": "Dark chocolate"
+    }
+  },
+  "6221073012101": {
+    "en": "Corona Cooking chocolate dark",
+    "ar": "Corona Cooking chocolate dark",
+    "quantity": "",
+    "product": {
+      "brands": "Corona",
+      "code": "6221073012101",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/107/301/2101/front_en.3.400.jpg",
+      "product_name": "Cooking chocolate dark",
+      "product_name_en": "Cooking chocolate dark"
+    }
+  },
+  "6221078021184": {
+    "en": "Bee honey",
+    "ar": "Bee honey",
+    "quantity": "",
+    "product": {
+      "categories": "Honeys",
+      "categories_tags": [
+        "en:breakfasts",
+        "en:spreads",
+        "en:sweet-spreads",
+        "en:bee-products",
+        "en:farming-products",
+        "en:sweeteners",
+        "en:honeys"
+      ],
+      "code": "6221078021184",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/107/802/1184/front_fr.3.400.jpg",
+      "product_name": "Bee honey"
+    }
+  },
+  "6221078111199": {
+    "en": "Imtenan spring flower honey",
+    "ar": "إمتنان عسل نحل",
+    "quantity": "250",
+    "product": {
+      "brands": "IMTENAN",
+      "categories": "Honeys",
+      "categories_tags": [
+        "en:breakfasts",
+        "en:spreads",
+        "en:sweet-spreads",
+        "en:bee-products",
+        "en:farming-products",
+        "en:sweeteners",
+        "en:honeys"
+      ],
+      "code": "6221078111199",
+      "ecoscore_tags": [
+        "a"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/107/811/1199/front_en.25.400.jpg",
+      "product_name": "Imtenan spring flower honey",
+      "product_name_ar": "إمتنان عسل نحل",
+      "product_name_en": "Imtenan spring flower honey",
+      "quantity": "250"
+    }
+  },
+  "6221078144296": {
+    "en": "imtenan health shop cargo brown rice",
+    "ar": "imtenan health shop cargo brown rice",
+    "quantity": "750g",
+    "product": {
+      "brands": "imtenan health shop",
+      "categories": "Rices",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:cereals-and-potatoes",
+        "en:seeds",
+        "en:cereals-and-their-products",
+        "en:cereal-grains",
+        "en:rices"
+      ],
+      "code": "6221078144296",
+      "ecoscore_tags": [
+        "f"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/107/814/4296/front_ar.14.400.jpg",
+      "product_name": "cargo brown rice",
+      "product_name_ar": "cargo brown rice",
+      "quantity": "750g"
+    }
+  },
+  "6221134010671": {
+    "en": "Wrigley Twix wafer rolls",
+    "ar": "توكس صبعين",
+    "quantity": "22.5g",
+    "product": {
+      "brands": "Wrigley",
+      "categories": "Chocolate candies",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:cocoa-and-its-products",
+        "en:confectioneries",
+        "en:chocolate-candies"
+      ],
+      "code": "6221134010671",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/113/401/0671/front_en.59.400.jpg",
+      "product_name": "Twix wafer rolls",
+      "product_name_ar": "توكس صبعين",
+      "product_name_en": "Twix wafer rolls",
+      "quantity": "22.5g"
+    }
+  },
+  "6221134010718": {
+    "en": "Galaxy جالاكسي فلوت 2 صباع بالفانيليا",
+    "ar": "Galaxy جالاكسي فلوت 2 صباع بالفانيليا",
+    "quantity": "22.5g",
+    "product": {
+      "brands": "Galaxy",
+      "categories": "Candy chocolate bars",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:cocoa-and-its-products",
+        "en:confectioneries",
+        "en:chocolate-candies",
+        "en:bars",
+        "en:candy-chocolate-bars"
+      ],
+      "code": "6221134010718",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/113/401/0718/front_en.44.400.jpg",
+      "product_name": "جالاكسي فلوت 2 صباع بالفانيليا",
+      "product_name_en": "جالاكسي فلوت 2 صباع بالفانيليا",
+      "quantity": "22.5g"
+    }
+  },
+  "6221333001920": {
+    "en": "دوريتس فلفل حلو",
+    "ar": "دوريتوس",
+    "quantity": "",
+    "product": {
+      "categories": "Appetizers",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers"
+      ],
+      "code": "6221333001920",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/133/300/1920/front_en.11.400.jpg",
+      "product_name": "دوريتس فلفل حلو",
+      "product_name_ar": "دوريتوس",
+      "product_name_en": "دوريتس فلفل حلو"
+    }
+  },
+  "6221333001937": {
+    "en": "دوريتوس جبن الناتشو",
+    "ar": "دوريتوس جبن الناتشو",
+    "quantity": "",
+    "product": {
+      "brands": "دوريتوس",
+      "categories": "Crisps",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:crisps"
+      ],
+      "code": "6221333001937",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/133/300/1937/front_ar.5.400.jpg",
+      "product_name": "جبن الناتشو",
+      "product_name_ar": "جبن الناتشو"
+    }
+  },
+  "6222000508575": {
+    "en": "Corn oil",
+    "ar": "Corn oil",
+    "quantity": "2.2l",
+    "product": {
+      "code": "6222000508575",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/200/050/8575/front_en.3.400.jpg",
+      "product_name": "Corn oil",
+      "product_name_en": "Corn oil",
+      "quantity": "2.2l"
+    }
+  },
+  "6222002300153": {
+    "en": "السركه شاي العروسه",
+    "ar": "السركه شاي العروسه",
+    "quantity": "1",
+    "product": {
+      "brands": "السركه",
+      "categories": "Teas",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:hot-beverages",
+        "en:plant-based-beverages",
+        "en:teas"
+      ],
+      "code": "6222002300153",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/200/230/0153/front_ar.3.400.jpg",
+      "product_name": "شاي العروسه",
+      "product_name_ar": "شاي العروسه",
+      "quantity": "1"
+    }
+  },
+  "6222014300127": {
+    "en": "Juhayna Heavy Whipping Cream",
+    "ar": "Juhayna Heavy Whipping Cream",
+    "quantity": "",
+    "product": {
+      "brands": "Juhayna",
+      "categories": "Creams",
+      "categories_tags": [
+        "en:dairies",
+        "en:creams"
+      ],
+      "code": "6222014300127",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/430/0127/front_en.15.400.jpg",
+      "product_name": "Heavy Whipping Cream",
+      "product_name_en": "Heavy Whipping Cream"
+    }
+  },
+  "6222014301476": {
+    "en": "Juhayna Turkish Labneh",
+    "ar": "Juhayna Turkish labneh",
+    "quantity": "",
+    "product": {
+      "brands": "Juhayna",
+      "categories": "Cream cheeses",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses",
+        "en:cream-cheeses"
+      ],
+      "code": "6222014301476",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/430/1476/front_en.7.400.jpg",
+      "product_name": "Turkish Labneh",
+      "product_name_ar": "Juhayna Turkish labneh",
+      "product_name_en": "Turkish Labneh"
+    }
+  },
+  "6222014310805": {
+    "en": "Juhayna Milk 0 percent fat",
+    "ar": "Juhayna Milk 0 percent fat",
+    "quantity": "1 l",
+    "product": {
+      "brands": "Juhayna",
+      "categories": "Milk fatless",
+      "categories_tags": [
+        "en:Milk fatless"
+      ],
+      "code": "6222014310805",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/431/0805/front_en.4.400.jpg",
+      "product_name": "Milk 0 percent fat",
+      "product_name_en": "Milk 0 percent fat",
+      "quantity": "1 l"
+    }
+  },
+  "6222014310898": {
+    "en": "Juhayna mix Strawberry milk",
+    "ar": "Mix juhayna",
+    "quantity": "200ml",
+    "product": {
+      "code": "6222014310898",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/431/0898/front_fr.10.400.jpg",
+      "product_name": "Juhayna mix Strawberry milk",
+      "product_name_ar": "Mix juhayna",
+      "quantity": "200ml"
+    }
+  },
+  "6222014312519": {
+    "en": "Juhayna Oat Milk",
+    "ar": "Juhayna Oat Milk",
+    "quantity": "1l",
+    "product": {
+      "brands": "Juhayna",
+      "categories": "Oat-based drinks",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:plant-based-foods",
+        "en:cereals-and-potatoes",
+        "en:cereals-and-their-products",
+        "en:dairy-substitutes",
+        "en:plant-based-beverages",
+        "en:milk-substitutes",
+        "en:oats-and-their-products",
+        "en:plant-based-milk-alternatives",
+        "en:cereal-based-drinks",
+        "en:oat-based-drinks"
+      ],
+      "code": "6222014312519",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/431/2519/front_en.5.400.jpg",
+      "product_name": "Oat Milk",
+      "product_name_en": "Oat Milk",
+      "quantity": "1l"
+    }
+  },
+  "6222014330537": {
+    "en": "Juhayna Orange Drink",
+    "ar": "Juhayna Orange Drink",
+    "quantity": "235",
+    "product": {
+      "brands": "Juhayna",
+      "categories": "Orange juices from concentrate",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:fruit-based-foods-and-beverages",
+        "en:plant-based-beverages",
+        "en:fruit-based-beverages",
+        "en:juices-and-nectars",
+        "en:fruit-juices",
+        "en:fruit-juices-from-concentrate",
+        "en:orange-juices",
+        "en:orange-juices-from-concentrate"
+      ],
+      "code": "6222014330537",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/433/0537/front_en.16.400.jpg",
+      "product_name": "Orange Drink",
+      "product_name_en": "Orange Drink",
+      "quantity": "235"
+    }
+  },
+  "6222014330674": {
+    "en": "Juhayna coctail",
+    "ar": "Juhayna coctail",
+    "quantity": "235ml",
+    "product": {
+      "brands": "Juhayna",
+      "categories": "Fruit juices from concentrate",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:fruit-based-foods-and-beverages",
+        "en:plant-based-beverages",
+        "en:fruit-based-beverages",
+        "en:juices-and-nectars",
+        "en:fruit-juices",
+        "en:fruit-juices-from-concentrate"
+      ],
+      "code": "6222014330674",
+      "ecoscore_tags": [
+        "e"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/433/0674/front_en.5.400.jpg",
+      "product_name": "Juhayna coctail",
+      "product_name_ar": "Juhayna coctail",
+      "quantity": "235ml"
+    }
+  },
+  "6222014332760": {
+    "en": "Pure Orange Carrot Juice",
+    "ar": "Pure Orange Carrot Juice",
+    "quantity": "",
+    "product": {
+      "brands": "",
+      "categories": "Fruit juices",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:fruit-based-foods-and-beverages",
+        "en:plant-based-beverages",
+        "en:fruit-based-beverages",
+        "en:juices-and-nectars",
+        "en:fruit-juices"
+      ],
+      "code": "6222014332760",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/433/2760/front_en.8.400.jpg",
+      "product_name": "Pure Orange Carrot Juice",
+      "product_name_en": "Pure Orange Carrot Juice",
+      "quantity": ""
+    }
+  },
+  "6222014332807": {
+    "en": "Juhayna Pure 100% Natural Juice",
+    "ar": "Pure natural juice pineapple",
+    "quantity": "235 ml",
+    "product": {
+      "brands": "Juhayna",
+      "categories": "Pineapple juices",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:fruit-based-foods-and-beverages",
+        "en:plant-based-beverages",
+        "en:fruit-based-beverages",
+        "en:juices-and-nectars",
+        "en:fruit-juices",
+        "en:pineapple-juices"
+      ],
+      "code": "6222014332807",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/433/2807/front_ar.24.400.jpg",
+      "product_name": "Pure natural juice pineapple",
+      "product_name_ar": "Pure natural juice pineapple",
+      "product_name_en": "Pure 100% Natural Juice",
+      "quantity": "235 ml"
+    }
+  },
+  "6222014335518": {
+    "en": "Pure orange juice",
+    "ar": "Pure orange juice",
+    "quantity": "",
+    "product": {
+      "code": "6222014335518",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/433/5518/front_fr.3.400.jpg",
+      "product_name": "Pure orange juice"
+    }
+  },
+  "6222014335563": {
+    "en": "Pure Mango Peach juice",
+    "ar": "Pure Mango Peach juice",
+    "quantity": "",
+    "product": {
+      "code": "6222014335563",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/433/5563/front_fr.3.400.jpg",
+      "product_name": "Pure Mango Peach juice"
+    }
+  },
+  "6222014336171": {
+    "en": "Juhayna Cocktails Premium Quality",
+    "ar": "Juhayna Cocktails Premium Quality",
+    "quantity": "1 L",
+    "product": {
+      "brands": "Juhayna",
+      "categories": "Multifruit juices, Cocktail, Juice",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:fruit-based-foods-and-beverages",
+        "en:plant-based-beverages",
+        "en:fruit-based-beverages",
+        "en:juices-and-nectars",
+        "en:fruit-juices",
+        "en:multifruit-juices",
+        "en:Cocktail",
+        "en:Juice"
+      ],
+      "code": "6222014336171",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/433/6171/front_en.19.400.jpg",
+      "product_name": "Cocktails Premium Quality",
+      "product_name_en": "Cocktails Premium Quality",
+      "quantity": "1 L"
+    }
+  },
+  "6222014336188": {
+    "en": "Juhayna Apple Juice 1 Liter",
+    "ar": "Juhayna Apple Juice 1 Liter",
+    "quantity": "",
+    "product": {
+      "categories": "Apple juices",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:fruit-based-foods-and-beverages",
+        "en:plant-based-beverages",
+        "en:fruit-based-beverages",
+        "en:juices-and-nectars",
+        "en:fruit-juices",
+        "en:unsweetened-beverages",
+        "en:apple-juices"
+      ],
+      "code": "6222014336188",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/433/6188/front_fr.3.400.jpg",
+      "product_name": "Juhayna Apple Juice 1 Liter"
+    }
+  },
+  "6222014351396": {
+    "en": "juhayna Zabado",
+    "ar": "juhayna Zabado",
+    "quantity": "440gm",
+    "product": {
+      "brands": "juhayna",
+      "categories": "Yogurt drinks, Drinking yogurt",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:dairies",
+        "en:fermented-foods",
+        "en:desserts",
+        "en:fermented-milk-products",
+        "en:dairy-desserts",
+        "en:dairy-drinks",
+        "en:fermented-dairy-desserts",
+        "en:fermented-drinks",
+        "en:fermented-milk-drinks",
+        "en:yogurts",
+        "en:yogurt-drinks",
+        "en:Drinking yogurt"
+      ],
+      "code": "6222014351396",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/435/1396/front_en.4.400.jpg",
+      "product_name": "Zabado",
+      "product_name_ar": "Zabado",
+      "product_name_en": "",
+      "quantity": "440gm"
+    }
+  },
+  "6222014351877": {
+    "en": "Juhayna skimmed yoghurt",
+    "ar": "Juhayna skimmed yoghurt",
+    "quantity": "",
+    "product": {
+      "code": "6222014351877",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/435/1877/front_en.3.400.jpg",
+      "product_name": "Juhayna skimmed yoghurt",
+      "product_name_en": "Juhayna skimmed yoghurt"
+    }
+  },
+  "6222014352065": {
+    "en": "Juhayna Greek Yogurt 0.2% Fat",
+    "ar": "Juhayna Greek Yogurt 0.2% Fat",
+    "quantity": "",
+    "product": {
+      "brands": "Juhayna",
+      "code": "6222014352065",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/435/2065/front_en.5.400.jpg",
+      "product_name": "Greek Yogurt 0.2% Fat",
+      "product_name_en": "Greek Yogurt 0.2% Fat"
+    }
+  },
+  "6222014352195": {
+    "en": "Juhayna Greek Yogurt 2% Fat",
+    "ar": "Juhayna Greek Yogurt 2% Fat",
+    "quantity": "",
+    "product": {
+      "brands": "Juhayna",
+      "categories": "Yogurts",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:desserts",
+        "en:dairy-desserts",
+        "en:fermented-dairy-desserts",
+        "en:yogurts"
+      ],
+      "code": "6222014352195",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/435/2195/front_en.5.400.jpg",
+      "product_name": "Greek Yogurt 2% Fat",
+      "product_name_en": "Greek Yogurt 2% Fat"
+    }
+  },
+  "6222014352416": {
+    "en": "جهينة رايب",
+    "ar": "جهينة رايب",
+    "quantity": "",
+    "product": {
+      "categories": "Fruit juices",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:fruit-based-foods-and-beverages",
+        "en:plant-based-beverages",
+        "en:fruit-based-beverages",
+        "en:juices-and-nectars",
+        "en:fruit-juices"
+      ],
+      "code": "6222014352416",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/435/2416/front_en.5.400.jpg",
+      "product_name": "جهينة رايب",
+      "product_name_en": "جهينة رايب"
+    }
+  },
+  "6222014353116": {
+    "en": "Juhayna Greek Mixed Berries Yoghurt",
+    "ar": "Juhayna Greek Mixed Berries Yoghurt",
+    "quantity": "",
+    "product": {
+      "brands": "Juhayna",
+      "categories": "Greek-style yogurts",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:desserts",
+        "en:dairy-desserts",
+        "en:fermented-dairy-desserts",
+        "en:yogurts",
+        "en:greek-style-yogurts"
+      ],
+      "code": "6222014353116",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/201/435/3116/front_en.3.400.jpg",
+      "product_name": "Greek Mixed Berries Yoghurt",
+      "product_name_en": "Greek Mixed Berries Yoghurt"
+    }
+  },
+  "6222020800444": {
+    "en": "KitKat ice cream",
+    "ar": "KitKat ice cream",
+    "quantity": "",
+    "product": {
+      "brands": "KitKat",
+      "categories": "Frozen desserts",
+      "categories_tags": [
+        "en:desserts",
+        "en:frozen-foods",
+        "en:frozen-desserts"
+      ],
+      "code": "6222020800444",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/202/080/0444/front_en.4.400.jpg",
+      "product_name": "KitKat ice cream",
+      "product_name_en": "KitKat ice cream"
+    }
+  },
+  "6222020804961": {
+    "en": "Mega Ics cream",
+    "ar": "Mega Ics cream",
+    "quantity": "",
+    "product": {
+      "brands": "Mega",
+      "code": "6222020804961",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/202/080/4961/front_en.4.400.jpg",
+      "product_name": "Ics cream",
+      "product_name_en": "Ics cream"
+    }
+  },
+  "6222023702868": {
+    "en": "organic nation Chocolate Spread",
+    "ar": "organic nation Chocolate Spread",
+    "quantity": "",
+    "product": {
+      "brands": "organic nation",
+      "code": "6222023702868",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/202/370/2868/front_en.4.400.jpg",
+      "product_name": "Chocolate Spread",
+      "product_name_en": "Chocolate Spread"
+    }
+  },
+  "6222024104524": {
+    "en": "Ulker Date Biscuits",
+    "ar": "Ulker Date Biscuits",
+    "quantity": "",
+    "product": {
+      "brands": "Ulker",
+      "categories": "Biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits"
+      ],
+      "code": "6222024104524",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/202/410/4524/front_fr.3.400.jpg",
+      "product_name": "Date Biscuits"
+    }
+  },
+  "6222024104920": {
+    "en": "McVities Hobnobs",
+    "ar": "McVities Hobnobs",
+    "quantity": "",
+    "product": {
+      "brands": "McVities",
+      "categories": "Biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits"
+      ],
+      "code": "6222024104920",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/202/410/4920/front_en.11.400.jpg",
+      "product_name": "Hobnobs",
+      "product_name_en": "Hobnobs"
+    }
+  },
+  "6222027800188": {
+    "en": "Hommos americana",
+    "ar": "Hommos americana",
+    "quantity": "",
+    "product": {
+      "brands": "Americana",
+      "categories": "Hummus",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:spreads",
+        "en:condiments",
+        "en:plant-based-spreads",
+        "en:salted-spreads",
+        "en:sauces",
+        "en:dips",
+        "en:hummus"
+      ],
+      "code": "6222027800188",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/202/780/0188/front_en.3.400.jpg",
+      "product_name": "Hommos americana",
+      "product_name_en": "Hommos americana"
+    }
+  },
+  "6222035227533": {
+    "en": "balance شيبسي سيتوس جبنه حلوه",
+    "ar": "balance شيبسي سيتوس جبنه حلوه",
+    "quantity": "",
+    "product": {
+      "brands": "balance",
+      "categories": "Cheeses",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses"
+      ],
+      "code": "6222035227533",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/203/522/7533/front_en.7.400.jpg",
+      "product_name": "شيبسي سيتوس جبنه حلوه",
+      "product_name_en": "شيبسي سيتوس جبنه حلوه"
+    }
+  },
+  "6222035227786": {
+    "en": "Balance Sour Cream & Onions Protein Crackers",
+    "ar": "Balance Sour Cream & Onions Protein Crackers",
+    "quantity": "",
+    "product": {
+      "brands": "Balance",
+      "categories": "Appetizers",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers"
+      ],
+      "code": "6222035227786",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/203/522/7786/front_en.4.400.jpg",
+      "product_name": "Sour Cream & Onions Protein Crackers",
+      "product_name_en": "Sour Cream & Onions Protein Crackers"
+    }
+  },
+  "6222035228264": {
+    "en": "Big Chips Sour Cream & Onion",
+    "ar": "Big Chips Sour Cream & Onion",
+    "quantity": "",
+    "product": {
+      "brands": "Big Chips",
+      "categories": "Potato crisps",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:snacks",
+        "en:cereals-and-potatoes",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:potatoes-and-their-products",
+        "en:crisps",
+        "en:salty-snacks-made-from-potato",
+        "en:potato-crisps"
+      ],
+      "code": "6222035228264",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/203/522/8264/front_en.3.400.jpg",
+      "product_name": "Big Chips Sour Cream & Onion",
+      "product_name_en": "Big Chips Sour Cream & Onion"
+    }
+  },
+  "6222035231226": {
+    "en": "Big Chips Kebab Flavor",
+    "ar": "Big Chips Kebab Flavor",
+    "quantity": "",
+    "product": {
+      "brands": "Big Chips",
+      "code": "6222035231226",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/203/523/1226/front_en.5.400.jpg",
+      "product_name": "Big Chips Kebab Flavor",
+      "product_name_en": "Big Chips Kebab Flavor"
+    }
+  },
+  "6222035232421": {
+    "en": "Tiger Chips",
+    "ar": "تايجر",
+    "quantity": "58-68 g",
+    "product": {
+      "brands": "Tiger",
+      "categories": "Chips, Fried-potato-chips",
+      "categories_tags": [
+        "en:Chips",
+        "en:Fried-potato-chips"
+      ],
+      "code": "6222035232421",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/203/523/2421/front_en.6.400.jpg",
+      "product_name": "Tiger Chips",
+      "product_name_ar": "تايجر",
+      "product_name_en": "Tiger Chips",
+      "quantity": "58-68 g"
+    }
+  },
+  "6222035233756": {
+    "en": "jaguar puffcorn sweet corn",
+    "ar": "jaguar puffcorn sweet corn",
+    "quantity": "",
+    "product": {
+      "brands": "jaguar",
+      "categories": "Corn chips",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:crisps",
+        "en:corn-chips"
+      ],
+      "code": "6222035233756",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/203/523/3756/front_en.3.400.jpg",
+      "product_name": "puffcorn sweet corn",
+      "product_name_en": "puffcorn sweet corn"
+    }
+  },
+  "6222035235293": {
+    "en": "EGYPT FOODS sweet cheese",
+    "ar": "EGYPT FOODS sweet cheese",
+    "quantity": "",
+    "product": {
+      "brands": "EGYPT FOODS",
+      "categories": "Cheeses",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses"
+      ],
+      "code": "6222035235293",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/203/523/5293/front_en.5.400.jpg",
+      "product_name": "sweet cheese",
+      "product_name_en": "sweet cheese"
+    }
+  },
+  "6222035238324": {
+    "en": "Big Chips",
+    "ar": "Big Chips",
+    "quantity": "104-114 g",
+    "product": {
+      "brands": "Big chips",
+      "categories": "Crisps, Fried-potato-chips",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:crisps",
+        "en:Fried-potato-chips"
+      ],
+      "code": "6222035238324",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/203/523/8324/front_en.35.400.jpg",
+      "product_name": "Big Chips",
+      "product_name_ar": "",
+      "product_name_en": "Big Chips",
+      "quantity": "104-114 g"
+    }
+  },
+  "6222035239079": {
+    "en": "Torta Delights Chocolate Cake Bar",
+    "ar": "Torta Delights Chocolate Cake Bar",
+    "quantity": "",
+    "product": {
+      "brands": "Torta",
+      "code": "6222035239079",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/203/523/9079/front_fr.10.400.jpg",
+      "product_name": "Delights Chocolate Cake Bar",
+      "product_name_en": "Delights Chocolate Cake Bar"
+    }
+  },
+  "6222035247920": {
+    "en": "balance protein crackers",
+    "ar": "balance protein crackers",
+    "quantity": "",
+    "product": {
+      "brands": "balance",
+      "code": "6222035247920",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/203/524/7920/front_en.13.400.jpg",
+      "product_name": "protein crackers",
+      "product_name_en": "protein crackers"
+    }
+  },
+  "6223000038512": {
+    "en": "Faragello Mango Premium Drink",
+    "ar": "Faragello Mango Premium Drink",
+    "quantity": "200 ml",
+    "product": {
+      "brands": "Faragello",
+      "categories": "Mango nectars",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:fruit-based-foods-and-beverages",
+        "en:plant-based-beverages",
+        "en:fruit-based-beverages",
+        "en:juices-and-nectars",
+        "en:fruit-nectars",
+        "en:mango-nectars"
+      ],
+      "code": "6223000038512",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/003/8512/front_en.4.400.jpg",
+      "product_name": "Mango Premium Drink",
+      "product_name_en": "Mango Premium Drink",
+      "quantity": "200 ml"
+    }
+  },
+  "6223000055168": {
+    "en": "مربى التين",
+    "ar": "مربى التين",
+    "quantity": "391 جرام",
+    "product": {
+      "brands": "مربى التين",
+      "categories": "Figs jams",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:breakfasts",
+        "en:fruit-based-foods-and-beverages",
+        "en:fruits-and-vegetables-based-foods",
+        "en:spreads",
+        "en:fruit-based-foods",
+        "en:plant-based-spreads",
+        "en:sweet-spreads",
+        "en:fruit-and-vegetable-preserves",
+        "en:fruit-preserves",
+        "en:jams",
+        "en:fruit-jams",
+        "en:figs-jams"
+      ],
+      "code": "6223000055168",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/005/5168/front_ar.4.400.jpg",
+      "product_name": "مربى التين",
+      "product_name_ar": "مربى التين",
+      "quantity": "391 جرام"
+    }
+  },
+  "6223000055618": {
+    "en": "El Rashidi El Mizan Confectionery (S.A.E) Halawa",
+    "ar": "El Rashidi El Mizan Confectionery (S.A.E) Halawa",
+    "quantity": "",
+    "product": {
+      "brands": "El Rashidi El Mizan Confectionery (S.A.E)",
+      "categories": "Sesame halva",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:confectioneries",
+        "en:halva",
+        "en:sesame-halva"
+      ],
+      "code": "6223000055618",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/005/5618/front_en.9.400.jpg",
+      "product_name": "Halawa",
+      "product_name_en": "Halawa"
+    }
+  },
+  "6223000057704": {
+    "en": "Elrashidi El Mizan Plain Halawa",
+    "ar": "Halawa",
+    "quantity": "",
+    "product": {
+      "brands": "Elrashidi El Mizan",
+      "code": "6223000057704",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/005/7704/front_fr.3.400.jpg",
+      "product_name": "Halawa",
+      "product_name_en": "Plain Halawa"
+    }
+  },
+  "6223000080030": {
+    "en": "Pure malt lager",
+    "ar": "Pure malt lager",
+    "quantity": "",
+    "product": {
+      "code": "6223000080030",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/008/0030/front_fr.3.400.jpg",
+      "product_name": "Pure malt lager"
+    }
+  },
+  "6223000080467": {
+    "en": "Amstel Malt Natural Lemon",
+    "ar": "Amstel Malt Natural Lemon",
+    "quantity": "",
+    "product": {
+      "code": "6223000080467",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/008/0467/front_fr.3.400.jpg",
+      "product_name": "Amstel Malt Natural Lemon"
+    }
+  },
+  "6223000082201": {
+    "en": "Fayrouz pineapple carbonated beverage",
+    "ar": "Fayrouz pineapple carbonated beverage",
+    "quantity": "330ml",
+    "product": {
+      "brands": "Fayrouz",
+      "categories": "Waters, Softdrink",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:waters",
+        "en:Softdrink"
+      ],
+      "code": "6223000082201",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/008/2201/front_en.6.400.jpg",
+      "product_name": "Fayrouz pineapple carbonated beverage",
+      "product_name_en": "Fayrouz pineapple carbonated beverage",
+      "quantity": "330ml"
+    }
+  },
+  "6223000228012": {
+    "en": "Class A Stroopwafel milk honey",
+    "ar": "stroop wafel",
+    "quantity": "30g",
+    "product": {
+      "brands": "Class A",
+      "categories": "Stuffed wafers",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits",
+        "en:wafers",
+        "en:stuffed-wafers"
+      ],
+      "code": "6223000228012",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/022/8012/front_en.4.400.jpg",
+      "product_name": "Stroopwafel milk honey",
+      "product_name_ar": "stroop wafel",
+      "product_name_en": "Stroopwafel milk honey",
+      "quantity": "30g"
+    }
+  },
+  "6223000228326": {
+    "en": "HEALTHY MILL Butter Crunchy Waffle",
+    "ar": "HEALTHY MILL Butter Crunchy Waffle",
+    "quantity": "",
+    "product": {
+      "brands": "HEALTHY MILL",
+      "code": "6223000228326",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/022/8326/front_en.3.400.jpg",
+      "product_name": "Butter Crunchy Waffle",
+      "product_name_en": "Butter Crunchy Waffle"
+    }
+  },
+  "6223000228531": {
+    "en": "Healthy Mill Chocolate Crunchy Waffle",
+    "ar": "Healthy Mill Chocolate Crunchy Waffle",
+    "quantity": "",
+    "product": {
+      "brands": "Healthy Mill",
+      "code": "6223000228531",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/022/8531/front_en.5.400.jpg",
+      "product_name": "Chocolate Crunchy Waffle",
+      "product_name_en": "Chocolate Crunchy Waffle"
+    }
+  },
+  "6223000270202": {
+    "en": "Misr Café Instant coffee",
+    "ar": "Misr Café Instant coffee",
+    "quantity": "100gm",
+    "product": {
+      "brands": "Misr Café",
+      "categories": "Coffees, Instant coffees",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:beverage-preparations",
+        "en:instant-beverages",
+        "en:coffees",
+        "en:instant-coffees"
+      ],
+      "code": "6223000270202",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/027/0202/front_en.4.400.jpg",
+      "product_name": "Instant coffee",
+      "product_name_en": "Instant coffee",
+      "quantity": "100gm"
+    }
+  },
+  "6223000350003": {
+    "en": "Juhayna milk 🥛",
+    "ar": "Juhayna milk 🥛",
+    "quantity": "",
+    "product": {
+      "code": "6223000350003",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/035/0003/front_en.6.400.jpg",
+      "product_name": "Juhayna milk 🥛",
+      "product_name_en": "Juhayna milk 🥛"
+    }
+  },
+  "6223000350010": {
+    "en": "Juhayna Full Fat Milk",
+    "ar": "Juhayna Full Fat Milk",
+    "quantity": "200ml",
+    "product": {
+      "brands": "Juhayna",
+      "categories": "Dairy drinks, Whole milks",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:dairies",
+        "en:dairy-drinks",
+        "en:milks-liquid-and-powder",
+        "en:milks",
+        "en:whole-milks"
+      ],
+      "code": "6223000350010",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/035/0010/front_en.6.400.jpg",
+      "product_name": "Full Fat Milk",
+      "product_name_en": "Full Fat Milk",
+      "quantity": "200ml"
+    }
+  },
+  "6223000350065": {
+    "en": "Juhayna full cream milk",
+    "ar": "Juhayna full cream milk",
+    "quantity": "1L",
+    "product": {
+      "brands": "Juhayna",
+      "categories": "Whole milks",
+      "categories_tags": [
+        "en:dairies",
+        "en:milks-liquid-and-powder",
+        "en:milks",
+        "en:whole-milks"
+      ],
+      "code": "6223000350065",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/035/0065/front_en.14.400.jpg",
+      "product_name": "Juhayna full cream milk",
+      "product_name_ar": "",
+      "product_name_en": "Juhayna full cream milk",
+      "quantity": "1L"
+    }
+  },
+  "6223000350201": {
+    "en": "جهينه حليب خالي الدسم ٠,٥%",
+    "ar": "جهينه حليب خالي الدسم ٠,٥%",
+    "quantity": "200 ml",
+    "product": {
+      "brands": "جهينه",
+      "categories": "Skimmed milks",
+      "categories_tags": [
+        "en:dairies",
+        "en:milks-liquid-and-powder",
+        "en:milks",
+        "en:skimmed-milks"
+      ],
+      "code": "6223000350201",
+      "ecoscore_tags": [
+        "c"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/035/0201/front_ar.18.400.jpg",
+      "product_name": "جهينه حليب خالي الدسم ٠,٥%",
+      "product_name_ar": "جهينه حليب خالي الدسم ٠,٥%",
+      "quantity": "200 ml"
+    }
+  },
+  "6223000352656": {
+    "en": "Juhayna Zabadou",
+    "ar": "Juhayna Zabadou",
+    "quantity": "440 g",
+    "product": {
+      "brands": "Juhayna",
+      "categories": "Yogurt drinks",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:dairies",
+        "en:fermented-foods",
+        "en:desserts",
+        "en:fermented-milk-products",
+        "en:dairy-desserts",
+        "en:dairy-drinks",
+        "en:fermented-dairy-desserts",
+        "en:fermented-drinks",
+        "en:fermented-milk-drinks",
+        "en:yogurts",
+        "en:yogurt-drinks"
+      ],
+      "code": "6223000352656",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/035/2656/front_en.21.400.jpg",
+      "product_name": "Zabadou",
+      "product_name_en": "Zabadou",
+      "quantity": "440 g"
+    }
+  },
+  "6223000430026": {
+    "en": "Rich Bake Brown Whole Wheat Toast",
+    "ar": "Whole wheat toast bread",
+    "quantity": "",
+    "product": {
+      "brands": "Rich Bake",
+      "categories": "Home-made toasted breads, whole wheat toast",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:cereals-and-potatoes",
+        "en:cereals-and-their-products",
+        "en:breads",
+        "en:toasts",
+        "en:home-made-toasted-breads",
+        "en:whole wheat toast"
+      ],
+      "code": "6223000430026",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/043/0026/front_fr.3.400.jpg",
+      "product_name": "Whole wheat toast bread",
+      "product_name_en": "Brown Whole Wheat Toast"
+    }
+  },
+  "6223000430040": {
+    "en": "Rich Bake Bread",
+    "ar": "Rich Bake Bread",
+    "quantity": "",
+    "product": {
+      "brands": "Rich Bake",
+      "code": "6223000430040",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/043/0040/front_en.12.400.jpg",
+      "product_name": "Bread",
+      "product_name_en": "Bread"
+    }
+  },
+  "6223000491294": {
+    "en": "إيديتا molto",
+    "ar": "Molto XXL Chocolate & Hazelnut",
+    "quantity": "قطعة",
+    "product": {
+      "brands": "إيديتا",
+      "categories": "Croissant filled with chocolate",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:sweet-pastries-and-pies",
+        "en:viennoiseries",
+        "en:filled-croissants",
+        "en:croissant-filled-with-chocolate"
+      ],
+      "code": "6223000491294",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/049/1294/front_ar.4.400.jpg",
+      "product_name": "Molto XXL Chocolate & Hazelnut",
+      "product_name_ar": "Molto XXL Chocolate & Hazelnut",
+      "product_name_en": "molto",
+      "quantity": "قطعة"
+    }
+  },
+  "6223000492161": {
+    "en": "TODO Chocolate Brownie Cake",
+    "ar": "TODO Chocolate Brownie Cake",
+    "quantity": "55g",
+    "product": {
+      "brands": "TODO",
+      "categories": "Brownies",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:cakes",
+        "en:chocolate-cakes",
+        "en:brownies"
+      ],
+      "code": "6223000492161",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/049/2161/front_en.16.400.jpg",
+      "product_name": "Chocolate Brownie Cake",
+      "product_name_en": "Chocolate Brownie Cake",
+      "quantity": "55g"
+    }
+  },
+  "6223000495124": {
+    "en": "MOLTO MAGNUM",
+    "ar": "MOLTO MAGNUM",
+    "quantity": "100",
+    "product": {
+      "brands": "MOLTO",
+      "categories": "Ice creams",
+      "categories_tags": [
+        "en:desserts",
+        "en:frozen-foods",
+        "en:frozen-desserts",
+        "en:ice-creams-and-sorbets",
+        "en:ice-creams"
+      ],
+      "code": "6223000495124",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/049/5124/front_en.8.400.jpg",
+      "product_name": "MAGNUM",
+      "product_name_en": "MAGNUM",
+      "quantity": "100"
+    }
+  },
+  "6223000496343": {
+    "en": "Molto mini magnum chocolate",
+    "ar": "Molto mini magnum chocolate",
+    "quantity": "",
+    "product": {
+      "code": "6223000496343",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/049/6343/front_en.6.400.jpg",
+      "product_name": "Molto mini magnum chocolate",
+      "product_name_en": "Molto mini magnum chocolate"
+    }
+  },
+  "6223000498309": {
+    "en": "Edita Fresca Waffer Biscuits Covered With Chocolate",
+    "ar": "Edita Fresca Waffer Biscuits Covered With Chocolate",
+    "quantity": "35 g",
+    "product": {
+      "brands": "Edita",
+      "categories": "Wafers",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits",
+        "en:wafers"
+      ],
+      "code": "6223000498309",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/049/8309/front_en.18.400.jpg",
+      "product_name": "Fresca Waffer Biscuits Covered With Chocolate",
+      "product_name_en": "Fresca Waffer Biscuits Covered With Chocolate",
+      "quantity": "35 g"
+    }
+  },
+  "6223000551530": {
+    "en": "Edita Hohos jumbo",
+    "ar": "Edita Hohos jumbo",
+    "quantity": "40 g",
+    "product": {
+      "brands": "Edita",
+      "categories": "Cakes",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:cakes"
+      ],
+      "code": "6223000551530",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/055/1530/front_en.3.400.jpg",
+      "product_name": "Hohos jumbo",
+      "product_name_en": "Hohos jumbo",
+      "quantity": "40 g"
+    }
+  },
+  "6223000552643": {
+    "en": "هوهوز Hohos mix - Cake - Cake - Cake",
+    "ar": "هوهوز Hohos mix - Cake - Cake - Cake",
+    "quantity": "",
+    "product": {
+      "brands": "هوهوز",
+      "code": "6223000552643",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/055/2643/front_en.4.400.jpg",
+      "product_name": "Hohos  mix - Cake - Cake - Cake",
+      "product_name_en": "Hohos  mix - Cake - Cake - Cake"
+    }
+  },
+  "6223000553855": {
+    "en": "Molto XXL- Chocolate And Hazelnut",
+    "ar": "Molto XXL- Chocolate And Hazelnut",
+    "quantity": "",
+    "product": {
+      "brands": "Molto",
+      "code": "6223000553855",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/055/3855/front_en.3.400.jpg",
+      "product_name": "Molto XXL- Chocolate And Hazelnut",
+      "product_name_en": "Molto XXL- Chocolate And Hazelnut"
+    }
+  },
+  "6223000556184": {
+    "en": "Molto KING",
+    "ar": "Molto KING",
+    "quantity": "",
+    "product": {
+      "brands": "Molto",
+      "categories": "Chocolates with hazelnuts",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:cocoa-and-its-products",
+        "en:chocolates",
+        "en:chocolates-with-hazelnuts"
+      ],
+      "code": "6223000556184",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/055/6184/front_en.3.400.jpg",
+      "product_name": "KING",
+      "product_name_en": "KING"
+    }
+  },
+  "6223000556481": {
+    "en": "HoHos Rolled Cake With Cocoa Cream Filling",
+    "ar": "HoHos Rolled Cake With Cocoa Cream Filling",
+    "quantity": "",
+    "product": {
+      "brands": "HoHos",
+      "code": "6223000556481",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/055/6481/front_en.7.400.jpg",
+      "product_name": "Rolled Cake With Cocoa Cream Filling",
+      "product_name_en": "Rolled Cake With Cocoa Cream Filling"
+    }
+  },
+  "6223000557624": {
+    "en": "Freska Wafer Fingers Vegan",
+    "ar": "Freska Wafer Fingers Vegan",
+    "quantity": "",
+    "product": {
+      "brands": "Freska",
+      "categories": "Stuffed wafers",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits",
+        "en:wafers",
+        "en:stuffed-wafers"
+      ],
+      "code": "6223000557624",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/055/7624/front_en.3.400.jpg",
+      "product_name": "Wafer Fingers Vegan",
+      "product_name_en": "Wafer Fingers Vegan"
+    }
+  },
+  "6223000680384": {
+    "en": "Plain rice cakes",
+    "ar": "Plain rice cakes",
+    "quantity": "",
+    "product": {
+      "categories": "Puffed rice cakes",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:cereals-and-potatoes",
+        "en:cereals-and-their-products",
+        "en:puffed-cereal-cakes",
+        "en:puffed-rice-cakes"
+      ],
+      "code": "6223000680384",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/068/0384/front_fr.3.400.jpg",
+      "product_name": "Plain rice cakes"
+    }
+  },
+  "6223000680391": {
+    "en": "King M Oat rice cakes",
+    "ar": "King M Oat rice cakes",
+    "quantity": "",
+    "product": {
+      "brands": "King M",
+      "categories": "Puffed rice cakes",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:cereals-and-potatoes",
+        "en:cereals-and-their-products",
+        "en:puffed-cereal-cakes",
+        "en:puffed-rice-cakes"
+      ],
+      "code": "6223000680391",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/068/0391/front_en.5.400.jpg",
+      "product_name": "Oat rice cakes",
+      "product_name_en": "Oat rice cakes"
+    }
+  },
+  "6223000716021": {
+    "en": "hayat مياه معدنية حياة",
+    "ar": "hayat مياه معدنية حياة",
+    "quantity": "1 l",
+    "product": {
+      "brands": "hayat",
+      "categories": "Waters",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:waters"
+      ],
+      "code": "6223000716021",
+      "ecoscore_tags": [
+        "not-applicable"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/071/6021/front_en.3.400.jpg",
+      "product_name": "مياه معدنية حياة",
+      "product_name_en": "مياه معدنية حياة",
+      "quantity": "1 l"
+    }
+  },
+  "6223000717431": {
+    "en": "SUNSHINE Tuna",
+    "ar": "SUNSHINE Tuna",
+    "quantity": "185 جرام",
+    "product": {
+      "brands": "SUNSHINE",
+      "categories": "hdh, طعام",
+      "categories_tags": [
+        "en:hdh",
+        "en:طعام"
+      ],
+      "code": "6223000717431",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/071/7431/front_ar.12.400.jpg",
+      "product_name": "Tuna",
+      "product_name_en": "Tuna",
+      "quantity": "185 جرام"
+    }
+  },
+  "6223000756218": {
+    "en": "جبنة فيتا",
+    "ar": "جبنة فيتا",
+    "quantity": "",
+    "product": {
+      "categories": "Cheeses",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses"
+      ],
+      "code": "6223000756218",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/075/6218/front_fr.3.400.jpg",
+      "product_name": "جبنة فيتا"
+    }
+  },
+  "6223000756645": {
+    "en": "Fromage",
+    "ar": "Fromage",
+    "quantity": "",
+    "product": {
+      "categories": "Cheeses",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses"
+      ],
+      "code": "6223000756645",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/075/6645/front_en.12.400.jpg",
+      "product_name": "Fromage",
+      "product_name_en": "Fromage"
+    }
+  },
+  "6223000756652": {
+    "en": "Domty Plus Feta Cheese Vegetable Fat",
+    "ar": "Cheese",
+    "quantity": "",
+    "product": {
+      "brands": "Domty Plus",
+      "code": "6223000756652",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/075/6652/front_fr.10.400.jpg",
+      "product_name": "Cheese",
+      "product_name_en": "Feta Cheese Vegetable Fat"
+    }
+  },
+  "6223000758571": {
+    "en": "Domty Creamy Cheese Sandwich with Roumy Cheese",
+    "ar": "Domty Creamy Cheese Sandwich with Roumy Cheese",
+    "quantity": "",
+    "product": {
+      "brands": "Domty",
+      "categories": "Breads",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:cereals-and-potatoes",
+        "en:cereals-and-their-products",
+        "en:breads"
+      ],
+      "code": "6223000758571",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/075/8571/front_en.8.400.jpg",
+      "product_name": "Creamy Cheese Sandwich with Roumy Cheese",
+      "product_name_en": "Creamy Cheese Sandwich with Roumy Cheese"
+    }
+  },
+  "6223000760215": {
+    "en": "El Bawadi Halawa",
+    "ar": "El Bawadi Halawa",
+    "quantity": "",
+    "product": {
+      "brands": "El Bawadi",
+      "code": "6223000760215",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/076/0215/front_ar.7.400.jpg",
+      "product_name": "Halawa",
+      "product_name_en": "Halawa"
+    }
+  },
+  "6223000760369": {
+    "en": "El Bawadi Halawa choco hazelnut spread",
+    "ar": "El Bawadi Halawa choco hazelnut spread",
+    "quantity": "",
+    "product": {
+      "brands": "El Bawadi",
+      "categories": "Sweet spreads",
+      "categories_tags": [
+        "en:breakfasts",
+        "en:spreads",
+        "en:sweet-spreads"
+      ],
+      "code": "6223000760369",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/076/0369/front_en.7.400.jpg",
+      "product_name": "Halawa choco hazelnut spread",
+      "product_name_ar": "",
+      "product_name_en": "Halawa choco hazelnut spread",
+      "quantity": ""
+    }
+  },
+  "6223000760413": {
+    "en": "El Bawadi Plain Halva",
+    "ar": "El Bawadi Plain Halva",
+    "quantity": "",
+    "product": {
+      "code": "6223000760413",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/076/0413/front_fr.3.400.jpg",
+      "product_name": "El Bawadi Plain Halva"
+    }
+  },
+  "6223000762042": {
+    "en": "El Bawadi Molasses",
+    "ar": "El Bawadi MOLASSES",
+    "quantity": "",
+    "product": {
+      "categories": "Simple syrups",
+      "categories_tags": [
+        "en:sweeteners",
+        "en:syrups",
+        "en:simple-syrups"
+      ],
+      "code": "6223000762042",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/076/2042/front_en.3.400.jpg",
+      "product_name": "El Bawadi MOLASSES",
+      "product_name_ar": "El Bawadi MOLASSES",
+      "product_name_en": "El Bawadi Molasses"
+    }
+  },
+  "6223001030089": {
+    "en": "Cook’s Strawberry Jelly",
+    "ar": "Cook’s Strawberry Jelly",
+    "quantity": "",
+    "product": {
+      "code": "6223001030089",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/103/0089/front_fr.3.400.jpg",
+      "product_name": "Cook’s Strawberry Jelly"
+    }
+  },
+  "6223001030508": {
+    "en": "Tag elmelouk Salt",
+    "ar": "Tag elmelouk Salt",
+    "quantity": "700 g",
+    "product": {
+      "brands": "Tag elmelouk",
+      "categories": "Salts, Refined white salt",
+      "categories_tags": [
+        "en:condiments",
+        "en:salts",
+        "en:Refined white salt"
+      ],
+      "code": "6223001030508",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/103/0508/front_en.17.400.jpg",
+      "product_name": "Salt",
+      "product_name_ar": "",
+      "product_name_en": "Salt",
+      "quantity": "700 g"
+    }
+  },
+  "6223001057123": {
+    "en": "Omnia Confiture Fraise",
+    "ar": "Omnia Confiture Fraise",
+    "quantity": "800 g",
+    "product": {
+      "brands": "Omnia",
+      "categories": "Strawberry jams",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:breakfasts",
+        "en:fruit-based-foods-and-beverages",
+        "en:fruits-and-vegetables-based-foods",
+        "en:spreads",
+        "en:fruit-based-foods",
+        "en:plant-based-spreads",
+        "en:sweet-spreads",
+        "en:fruit-and-vegetable-preserves",
+        "en:fruit-preserves",
+        "en:jams",
+        "en:fruit-jams",
+        "en:berry-jams",
+        "en:strawberry-jams"
+      ],
+      "code": "6223001057123",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/105/7123/front_fr.3.400.jpg",
+      "product_name": "Confiture Fraise",
+      "quantity": "800 g"
+    }
+  },
+  "6223001360049": {
+    "en": "Aquafina Natural Water",
+    "ar": "Aquafina Natural Water",
+    "quantity": "600ml",
+    "product": {
+      "brands": "Aquafina",
+      "categories": "Spring waters",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:waters",
+        "en:spring-waters"
+      ],
+      "code": "6223001360049",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/136/0049/front_fr.3.400.jpg",
+      "product_name": "Aquafina Natural Water",
+      "product_name_en": "Aquafina Natural Water",
+      "quantity": "600ml"
+    }
+  },
+  "6223001360056": {
+    "en": "Aquafina Natural Water",
+    "ar": "Aquafina Natural Water",
+    "quantity": "1.5L",
+    "product": {
+      "categories": "Waters, Unsweetened beverages",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:waters",
+        "en:unsweetened-beverages"
+      ],
+      "code": "6223001360056",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/136/0056/front_fr.3.400.jpg",
+      "product_name": "Aquafina Natural Water",
+      "quantity": "1.5L"
+    }
+  },
+  "6223001360063": {
+    "en": "Pepsi",
+    "ar": "Pepsi",
+    "quantity": "١٥",
+    "product": {
+      "brands": "Pepsi",
+      "categories": "Cakes, Colas",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:snacks",
+        "en:non-alcoholic-beverages",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:soft-drinks",
+        "en:carbonated-drinks",
+        "en:flavoured-soft-drinks",
+        "en:cakes",
+        "en:sodas",
+        "en:colas"
+      ],
+      "code": "6223001360063",
+      "ecoscore_tags": [
+        "not-applicable"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/136/0063/front_en.16.400.jpg",
+      "product_name": "Pepsi",
+      "product_name_en": "Pepsi",
+      "quantity": "١٥"
+    }
+  },
+  "6223001360506": {
+    "en": "Mirinda, PepsiCo orange",
+    "ar": "Mirinda, PepsiCo orange",
+    "quantity": "330ml",
+    "product": {
+      "brands": "Mirinda, PepsiCo",
+      "categories": "Sodas, Sweetened beverages",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:non-alcoholic-beverages",
+        "en:carbonated-drinks",
+        "en:soft-drinks",
+        "en:sodas",
+        "en:sweetened-beverages"
+      ],
+      "code": "6223001360506",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/136/0506/front_en.16.400.jpg",
+      "product_name": "orange",
+      "product_name_en": "orange",
+      "quantity": "330ml"
+    }
+  },
+  "6223001360766": {
+    "en": "Pepsi",
+    "ar": "Pepsi",
+    "quantity": "",
+    "product": {
+      "brands": "Pepsi",
+      "categories": "Artificially sweetened beverages, Colas",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:non-alcoholic-beverages",
+        "en:carbonated-drinks",
+        "en:soft-drinks",
+        "en:artificially-sweetened-beverages",
+        "en:sodas",
+        "en:colas"
+      ],
+      "code": "6223001360766",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/136/0766/front_uz.15.400.jpg",
+      "product_name": "Pepsi",
+      "quantity": ""
+    }
+  },
+  "6223001361046": {
+    "en": "Mountain Dew",
+    "ar": "Mountain Dew",
+    "quantity": "",
+    "product": {
+      "brands": "",
+      "categories": "Sodas",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:non-alcoholic-beverages",
+        "en:carbonated-drinks",
+        "en:soft-drinks",
+        "en:sodas"
+      ],
+      "code": "6223001361046",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/136/1046/front_fr.3.400.jpg",
+      "product_name": "Mountain Dew",
+      "quantity": ""
+    }
+  },
+  "6223001366041": {
+    "en": "Pepsi, PepsiCo Pepsi cola",
+    "ar": "Pepsi, PepsiCo Pepsi cola",
+    "quantity": "2.43 liter",
+    "product": {
+      "brands": "Pepsi, PepsiCo",
+      "categories": "Colas",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:carbonated-drinks",
+        "en:sodas",
+        "en:colas"
+      ],
+      "code": "6223001366041",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/136/6041/front_en.3.400.jpg",
+      "product_name": "Pepsi cola",
+      "product_name_en": "Pepsi cola",
+      "quantity": "2.43 liter"
+    }
+  },
+  "6223001366256": {
+    "en": "Pepsi Extra Fizz",
+    "ar": "Pepsi Extra Fizz",
+    "quantity": "1 L",
+    "product": {
+      "brands": "Pepsi",
+      "categories": "Sodas",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:non-alcoholic-beverages",
+        "en:carbonated-drinks",
+        "en:soft-drinks",
+        "en:sodas"
+      ],
+      "code": "6223001366256",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/136/6256/front_en.3.400.jpg",
+      "product_name": "Pepsi Extra Fizz",
+      "product_name_en": "Pepsi Extra Fizz",
+      "quantity": "1 L"
+    }
+  },
+  "6223001367130": {
+    "en": "7up",
+    "ar": "7up",
+    "quantity": "",
+    "product": {
+      "brands": "7UP",
+      "categories": "Sodas",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:non-alcoholic-beverages",
+        "en:soft-drinks",
+        "en:carbonated-drinks",
+        "en:flavoured-soft-drinks",
+        "en:sodas"
+      ],
+      "code": "6223001367130",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/136/7130/front_en.3.400.jpg",
+      "product_name": "7up",
+      "product_name_en": "7up"
+    }
+  },
+  "6223001874294": {
+    "en": "Almarai Full Cream Milk",
+    "ar": "Almarai Full Cream Milk",
+    "quantity": "",
+    "product": {
+      "brands": "Almarai",
+      "categories": "Whole milks",
+      "categories_tags": [
+        "en:dairies",
+        "en:milks-liquid-and-powder",
+        "en:milks",
+        "en:whole-milks"
+      ],
+      "code": "6223001874294",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/187/4294/front_en.9.400.jpg",
+      "product_name": "Full Cream Milk",
+      "product_name_en": "Full Cream Milk"
+    }
+  },
+  "6223001874317": {
+    "en": "Milk Almarai",
+    "ar": "Milk Almarai",
+    "quantity": "1 L",
+    "product": {
+      "brands": "Almarai",
+      "categories": "Cow milks",
+      "categories_tags": [
+        "en:dairies",
+        "en:milks-liquid-and-powder",
+        "en:milks",
+        "en:cow-milks"
+      ],
+      "code": "6223001874317",
+      "ecoscore_tags": [
+        "c"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/187/4317/front_en.5.400.jpg",
+      "product_name": "Milk Almarai",
+      "product_name_en": "Milk Almarai",
+      "quantity": "1 L"
+    }
+  },
+  "6223001875000": {
+    "en": "Almarai berries yogurt",
+    "ar": "Almarai berries yogurt",
+    "quantity": "",
+    "product": {
+      "code": "6223001875000",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/187/5000/front_en.3.400.jpg",
+      "product_name": "Almarai berries yogurt",
+      "product_name_en": "Almarai berries yogurt"
+    }
+  },
+  "6223001877165": {
+    "en": "Almarai Treats Chocolate Milk",
+    "ar": "Chocolate milk",
+    "quantity": "",
+    "product": {
+      "brands": "Almarai",
+      "categories": "Chocolate milks, Milk chocolates",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:dairies",
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:cocoa-and-its-products",
+        "en:dairy-drinks",
+        "en:chocolates",
+        "en:flavoured-milks",
+        "en:chocolate-milks",
+        "en:milk-chocolates"
+      ],
+      "code": "6223001877165",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/187/7165/front_fr.3.400.jpg",
+      "product_name": "Chocolate milk",
+      "product_name_en": "Treats Chocolate Milk"
+    }
+  },
+  "6223001878001": {
+    "en": "Almarai Milk",
+    "ar": "Almarai Milk",
+    "quantity": "",
+    "product": {
+      "brands": "Almarai",
+      "categories": "Milks",
+      "categories_tags": [
+        "en:dairies",
+        "en:milks-liquid-and-powder",
+        "en:milks"
+      ],
+      "code": "6223001878001",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/187/8001/front_en.5.400.jpg",
+      "product_name": "Milk",
+      "product_name_ar": "Milk",
+      "product_name_en": "Milk"
+    }
+  },
+  "6223001878018": {
+    "en": "المراعي كامل الدسم",
+    "ar": "المراعي كامل الدسم",
+    "quantity": "1.5 L",
+    "product": {
+      "brands": "المراعي",
+      "categories": "Milks",
+      "categories_tags": [
+        "en:dairies",
+        "en:milks-liquid-and-powder",
+        "en:milks"
+      ],
+      "code": "6223001878018",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/187/8018/front_en.5.400.jpg",
+      "product_name": "المراعي كامل الدسم",
+      "product_name_ar": "",
+      "product_name_en": "المراعي كامل الدسم",
+      "quantity": "1.5 L"
+    }
+  },
+  "6223001878308": {
+    "en": "Al marai 0% fat milk",
+    "ar": "لبن المراعى خالى دسم",
+    "quantity": "",
+    "product": {
+      "code": "6223001878308",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/187/8308/front_en.5.400.jpg",
+      "product_name": "Al marai 0% fat milk",
+      "product_name_ar": "لبن المراعى خالى دسم",
+      "product_name_en": "Al marai 0% fat milk"
+    }
+  },
+  "6223001878643": {
+    "en": "Almarai Yo Go Strawberry Yogurt Drink",
+    "ar": "Almarai Yo Go Strawberry Yogurt Drink",
+    "quantity": "",
+    "product": {
+      "brands": "Almarai",
+      "code": "6223001878643",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/187/8643/front_en.4.400.jpg",
+      "product_name": "Yo Go Strawberry Yogurt Drink",
+      "product_name_en": "Yo Go Strawberry Yogurt Drink"
+    }
+  },
+  "6223001930044": {
+    "en": "تلةنم ماء",
+    "ar": "تلةنم ماء",
+    "quantity": "‏٢لتر",
+    "product": {
+      "brands": "تلةنم",
+      "categories": "Waters",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:waters"
+      ],
+      "code": "6223001930044",
+      "ecoscore_tags": [
+        "not-applicable"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/193/0044/front_xx.11.400.jpg",
+      "product_name": "ماء",
+      "product_name_en": "",
+      "quantity": "‏٢لتر"
+    }
+  },
+  "6223001930501": {
+    "en": "Nestlé Nestle Pure Life",
+    "ar": ".",
+    "quantity": "1.5L",
+    "product": {
+      "brands": "Nestlé",
+      "categories": "Waters",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:waters"
+      ],
+      "code": "6223001930501",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/193/0501/front_en.6.400.jpg",
+      "product_name": "Nestle Pure Life",
+      "product_name_ar": ".",
+      "product_name_en": "Nestle Pure Life",
+      "quantity": "1.5L"
+    }
+  },
+  "6223001930549": {
+    "en": "Nestlé Pure life water",
+    "ar": "Nestlé Pure life water",
+    "quantity": "600ml",
+    "product": {
+      "brands": "Nestlé",
+      "categories": "Mineral waters",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:waters",
+        "en:spring-waters",
+        "en:mineral-waters"
+      ],
+      "code": "6223001930549",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/193/0549/front_en.6.400.jpg",
+      "product_name": "Pure life water",
+      "product_name_en": "Pure life water",
+      "quantity": "600ml"
+    }
+  },
+  "6223002380169": {
+    "en": "Danone Greek Yogurt Mixed Berries",
+    "ar": "Danone Greek Yogurt Mixed Berries",
+    "quantity": "",
+    "product": {
+      "brands": "Danone",
+      "categories": "Greek-style yogurts",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:desserts",
+        "en:fermented-milk-products",
+        "en:dairy-desserts",
+        "en:fermented-dairy-desserts",
+        "en:yogurts",
+        "en:greek-style-yogurts"
+      ],
+      "code": "6223002380169",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/238/0169/front_en.6.400.jpg",
+      "product_name": "Greek Yogurt Mixed Berries",
+      "product_name_en": "Greek Yogurt Mixed Berries"
+    }
+  },
+  "6223002380695": {
+    "en": "Danone Greek Yogurt",
+    "ar": "Danone Greek Yogurt",
+    "quantity": "",
+    "product": {
+      "brands": "Danone",
+      "code": "6223002380695",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/238/0695/front_en.3.400.jpg",
+      "product_name": "Greek Yogurt",
+      "product_name_en": "Greek Yogurt"
+    }
+  },
+  "6223002383375": {
+    "en": "Danone Strawberry Concentrated Yogurt Drink low fat",
+    "ar": "Hipro strawberry",
+    "quantity": "260g",
+    "product": {
+      "brands": "Danone",
+      "categories": "",
+      "categories_tags": [],
+      "code": "6223002383375",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/238/3375/front_fr.15.400.jpg",
+      "product_name": "Hipro strawberry",
+      "product_name_en": "Strawberry Concentrated Yogurt Drink low fat",
+      "quantity": "260g"
+    }
+  },
+  "6223002389636": {
+    "en": "Dan GoPro Hipro Cookies And Cream, Concentrated Yogurt, Drink",
+    "ar": "Hipro cookies& cream",
+    "quantity": "260ml",
+    "product": {
+      "brands": "Dan GoPro Hipro",
+      "categories": "Yogurts",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:desserts",
+        "en:fermented-milk-products",
+        "en:dairy-desserts",
+        "en:fermented-dairy-desserts",
+        "en:yogurts"
+      ],
+      "code": "6223002389636",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/238/9636/front_en.9.400.jpg",
+      "product_name": "Hipro cookies& cream",
+      "product_name_en": "Cookies And Cream, Concentrated Yogurt, Drink",
+      "quantity": "260ml"
+    }
+  },
+  "6223003114008": {
+    "en": "Mom’s food tomato pasta sauce",
+    "ar": "Mom’s food tomato pasta sauce",
+    "quantity": "375 gm",
+    "product": {
+      "brands": "Mom’s food",
+      "categories": "Pasta sauces, Tomato pastes, Groceries",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:fruits-and-vegetables-based-foods",
+        "en:vegetable-based-foods-and-beverages",
+        "en:canned-foods",
+        "en:condiments",
+        "en:vegetables-based-foods",
+        "en:canned-plant-based-foods",
+        "en:tomatoes-and-their-products",
+        "en:canned-tomato-products",
+        "en:sauces",
+        "en:pasta-sauces",
+        "en:tomato-pastes",
+        "en:Groceries"
+      ],
+      "code": "6223003114008",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/311/4008/front_en.8.400.jpg",
+      "product_name": "Mom’s food tomato pasta sauce",
+      "product_name_en": "Mom’s food tomato pasta sauce",
+      "quantity": "375 gm"
+    }
+  },
+  "6223003192020": {
+    "en": "Rich bake Whole wheat sugar-free toast",
+    "ar": "Rich bake Whole wheat sugar-free toast",
+    "quantity": "500g",
+    "product": {
+      "brands": "Rich bake",
+      "categories": "Toasts",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:cereals-and-potatoes",
+        "en:cereals-and-their-products",
+        "en:breads",
+        "en:toasts"
+      ],
+      "code": "6223003192020",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/319/2020/front_en.36.400.jpg",
+      "product_name": "Whole wheat sugar-free toast",
+      "product_name_en": "Whole wheat sugar-free toast",
+      "quantity": "500g"
+    }
+  },
+  "6223003803308": {
+    "en": "Ülker Finger biscuits",
+    "ar": "Ülker Finger biscuits",
+    "quantity": "",
+    "product": {
+      "brands": "Ülker",
+      "code": "6223003803308",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/380/3308/front_fr.3.400.jpg",
+      "product_name": "Finger biscuits"
+    }
+  },
+  "6223003803759": {
+    "en": "Ulker Date Biscuits",
+    "ar": "Ulker Date Biscuits",
+    "quantity": "112 g",
+    "product": {
+      "brands": "Ulker",
+      "categories": "Filled biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits",
+        "en:filled-biscuits"
+      ],
+      "code": "6223003803759",
+      "ecoscore_tags": [
+        "c"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/380/3759/front_en.4.400.jpg",
+      "product_name": "Ulker Date Biscuits",
+      "product_name_en": "Ulker Date Biscuits",
+      "quantity": "112 g"
+    }
+  },
+  "6223003803827": {
+    "en": "McVitie's Golden Oat",
+    "ar": "McVitie's Golden Oat",
+    "quantity": "",
+    "product": {
+      "brands": "McVitie's",
+      "categories": "Oatmeal biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits",
+        "en:oatmeal-biscuits"
+      ],
+      "code": "6223003803827",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/380/3827/front_fr.3.400.jpg",
+      "product_name": "Golden Oat",
+      "quantity": ""
+    }
+  },
+  "6223003803834": {
+    "en": "McVitie's Golden oat",
+    "ar": "McVitie's Golden oat",
+    "quantity": "",
+    "product": {
+      "brands": "McVitie's",
+      "categories": "Biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits"
+      ],
+      "code": "6223003803834",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/380/3834/front_en.14.400.jpg",
+      "product_name": "Golden oat",
+      "product_name_en": "Golden oat"
+    }
+  },
+  "6223003804602": {
+    "en": "Mc vities Digestive",
+    "ar": "Mc vities Digestive",
+    "quantity": "400g",
+    "product": {
+      "brands": "Mc vities",
+      "categories": "Biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits"
+      ],
+      "code": "6223003804602",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/380/4602/front_fr.7.400.jpg",
+      "product_name": "Digestive",
+      "quantity": "400g"
+    }
+  },
+  "6223003804664": {
+    "en": "McVitie's Digestives milk chocolate",
+    "ar": "McVitie's Digestives milk chocolate",
+    "quantity": "200 g",
+    "product": {
+      "brands": "McVitie's",
+      "categories": "Digestives covered with chocolate",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits",
+        "en:chocolate-biscuits",
+        "en:chocolate-covered-biscuits",
+        "en:digestives-covered-with-chocolate"
+      ],
+      "code": "6223003804664",
+      "ecoscore_tags": [
+        "d"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/380/4664/front_fr.3.400.jpg",
+      "product_name": "Digestives milk chocolate",
+      "quantity": "200 g"
+    }
+  },
+  "6223003806552": {
+    "en": "Mcvities Mc Vitie’s",
+    "ar": "Mcvities Mc Vitie’s",
+    "quantity": "",
+    "product": {
+      "brands": "Mcvities",
+      "categories": "Biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits"
+      ],
+      "code": "6223003806552",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/380/6552/front_en.6.400.jpg",
+      "product_name": "Mc Vitie’s",
+      "product_name_en": "Mc Vitie’s"
+    }
+  },
+  "6223003806569": {
+    "en": "McVities digestive minis",
+    "ar": "McVities digestive minis",
+    "quantity": "60 g",
+    "product": {
+      "brands": "McVities",
+      "categories": "Biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits"
+      ],
+      "code": "6223003806569",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/380/6569/front_en.4.400.jpg",
+      "product_name": "digestive minis",
+      "product_name_en": "digestive minis",
+      "quantity": "60 g"
+    }
+  },
+  "6223003940270": {
+    "en": "Dream Jelly",
+    "ar": "Dream Jelly",
+    "quantity": "",
+    "product": {
+      "brands": "Dream",
+      "code": "6223003940270",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/394/0270/front_en.4.400.jpg",
+      "product_name": "Jelly",
+      "product_name_en": "Jelly"
+    }
+  },
+  "6223006210035": {
+    "en": "Hinto Butter bites",
+    "ar": "Hinto Butter bites",
+    "quantity": "",
+    "product": {
+      "brands": "Hinto",
+      "categories": "Biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits"
+      ],
+      "code": "6223006210035",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/621/0035/front_en.3.400.jpg",
+      "product_name": "Butter bites",
+      "product_name_en": "Butter bites"
+    }
+  },
+  "6223006310759": {
+    "en": "Abuauf Sahara Delights",
+    "ar": "Abuauf Sahara Delights",
+    "quantity": "",
+    "product": {
+      "brands": "Abuauf",
+      "categories": "Chocolate candies",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:cocoa-and-its-products",
+        "en:confectioneries",
+        "en:chocolate-candies"
+      ],
+      "code": "6223006310759",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/631/0759/front_en.18.400.jpg",
+      "product_name": "Sahara Delights",
+      "product_name_en": "Sahara Delights"
+    }
+  },
+  "6223006312388": {
+    "en": "Abu Auf - Coffe & chocolate Protein bar",
+    "ar": "Abu Auf - Coffe & chocolate Protein bar",
+    "quantity": "",
+    "product": {
+      "brands": "Abu Auf - Coffe & chocolate",
+      "code": "6223006312388",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/631/2388/front_en.13.400.jpg",
+      "product_name": "Protein bar",
+      "product_name_en": "Protein bar"
+    }
+  },
+  "6223006520639": {
+    "en": "OBOUR LAND Orange drink",
+    "ar": "مشروب برتقال",
+    "quantity": "20 cl",
+    "product": {
+      "brands": "OBOUR LAND",
+      "categories": "Still fruit soft drink with sugar and with 10-50% of fruit juice",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:fruit-based-foods-and-beverages",
+        "en:non-alcoholic-beverages",
+        "en:plant-based-beverages",
+        "en:fruit-based-beverages",
+        "en:soft-drinks",
+        "en:fruit-soft-drinks",
+        "en:still-soft-drinks",
+        "en:still-fruit-soft-drinks",
+        "en:still-fruit-soft-drink-with-sugar-and-with-10-50-of-fruit-juice"
+      ],
+      "code": "6223006520639",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/652/0639/front_en.4.400.jpg",
+      "product_name": "",
+      "product_name_ar": "مشروب برتقال",
+      "product_name_en": "Orange drink",
+      "quantity": "20 cl"
+    }
+  },
+  "6223006880047": {
+    "en": "Coconut flour",
+    "ar": "Coconut flour",
+    "quantity": "400 g",
+    "product": {
+      "code": "6223006880047",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/688/0047/front_fr.3.400.jpg",
+      "product_name": "Coconut flour",
+      "quantity": "400 g"
+    }
+  },
+  "6223006881822": {
+    "en": "Dobella Rice crackers",
+    "ar": "Dobella Rice crackers",
+    "quantity": "",
+    "product": {
+      "brands": "Dobella",
+      "code": "6223006881822",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/688/1822/front_en.3.400.jpg",
+      "product_name": "Rice crackers",
+      "product_name_en": "Rice crackers"
+    }
+  },
+  "6223007290050": {
+    "en": "Bredawy brown bread",
+    "ar": "Bredawy brown bread",
+    "quantity": "",
+    "product": {
+      "brands": "Bredawy",
+      "code": "6223007290050",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/729/0050/front_en.5.400.jpg",
+      "product_name": "Bredawy brown bread",
+      "product_name_en": "Bredawy brown bread"
+    }
+  },
+  "6223007375122": {
+    "en": "Max Melloo",
+    "ar": "Max Melloo",
+    "quantity": "",
+    "product": {
+      "categories": "Confectioneries",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:confectioneries"
+      ],
+      "code": "6223007375122",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/737/5122/front_fr.3.400.jpg",
+      "product_name": "Max Melloo"
+    }
+  },
+  "6223007430531": {
+    "en": "El Rashid El Mizan Molasses",
+    "ar": "El Rashid El Mizan Molasses",
+    "quantity": "700g",
+    "product": {
+      "brands": "El Rashid El Mizan",
+      "categories": "Molasses",
+      "categories_tags": [
+        "en:sweeteners",
+        "en:syrups",
+        "en:simple-syrups",
+        "en:molasses"
+      ],
+      "code": "6223007430531",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/743/0531/front_en.19.400.jpg",
+      "product_name": "Molasses",
+      "product_name_en": "Molasses",
+      "quantity": "700g"
+    }
+  },
+  "6223009440279": {
+    "en": "Potato chips",
+    "ar": "Potato chips",
+    "quantity": "",
+    "product": {
+      "code": "6223009440279",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/300/944/0279/front_fr.3.400.jpg",
+      "product_name": "Potato chips"
+    }
+  },
+  "6223011330018": {
+    "en": "MARSHZONE MARSHMALLOW",
+    "ar": "MARSHZONE MARSHMALLOW",
+    "quantity": "",
+    "product": {
+      "brands": "",
+      "categories": "",
+      "categories_tags": [],
+      "code": "6223011330018",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/301/133/0018/front_en.3.400.jpg",
+      "product_name": "MARSHZONE MARSHMALLOW",
+      "product_name_en": "MARSHZONE MARSHMALLOW",
+      "quantity": ""
+    }
+  },
+  "6223011431166": {
+    "en": "Abu Auf Seven spices",
+    "ar": "Abu Auf Seven spices",
+    "quantity": "",
+    "product": {
+      "brands": "Abu Auf",
+      "categories": "Spice blends",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:condiments",
+        "en:herbs-and-spices",
+        "en:spices",
+        "en:spice-blends"
+      ],
+      "code": "6223011431166",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/301/143/1166/front_en.4.400.jpg",
+      "product_name": "Seven spices",
+      "product_name_en": "Seven spices"
+    }
+  },
+  "6223011811210": {
+    "en": "Lino Protein Bar Oats And Peanut Butter",
+    "ar": "Lino Protein Bar Oats And Peanut Butter",
+    "quantity": "",
+    "product": {
+      "brands": "Lino",
+      "categories": "Protein bars",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:bars",
+        "en:protein-bars"
+      ],
+      "code": "6223011811210",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/301/181/1210/front_en.3.400.jpg",
+      "product_name": "Protein Bar Oats And Peanut Butter",
+      "product_name_en": "Protein Bar Oats And Peanut Butter"
+    }
+  },
+  "6223011811227": {
+    "en": "Lino Oats and Brownies",
+    "ar": "Lino Oats and Brownies",
+    "quantity": "",
+    "product": {
+      "brands": "Lino",
+      "code": "6223011811227",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/301/181/1227/front_en.4.400.jpg",
+      "product_name": "Oats and Brownies",
+      "product_name_en": "Oats and Brownies"
+    }
+  },
+  "6223012520012": {
+    "en": "The Good Habits Boost Protein Bar",
+    "ar": "The Good Habits Boost Protein Bar",
+    "quantity": "60 g",
+    "product": {
+      "brands": "The Good Habits",
+      "code": "6223012520012",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/301/252/0012/front_en.10.400.jpg",
+      "product_name": "Boost Protein Bar",
+      "product_name_en": "Boost Protein Bar",
+      "quantity": "60 g"
+    }
+  },
+  "6223013132405": {
+    "en": "Chocolate Sama Cream",
+    "ar": "Chocolate Sama Cream",
+    "quantity": "1 kg",
+    "product": {
+      "brands": "Sama",
+      "code": "6223013132405",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/301/313/2405/front_en.3.400.jpg",
+      "product_name": "Chocolate Sama Cream",
+      "product_name_en": "Chocolate Sama Cream",
+      "quantity": "1 kg"
+    }
+  },
+  "6224000036027": {
+    "en": "TEAMA TRIANGLE CHEESE 8 PORTIONS 120G",
+    "ar": "TEAMA TRIANGLE CHEESE 8 PORTIONS 120G",
+    "quantity": "120 g",
+    "product": {
+      "brands": "Teama",
+      "categories": "Cheeses, Processed cheeses",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses",
+        "en:cheese-preparations",
+        "en:processed-cheeses"
+      ],
+      "code": "6224000036027",
+      "ecoscore_tags": [
+        "d"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/003/6027/front_en.13.400.jpg",
+      "product_name": "TEAMA TRIANGLE CHEESE 8 PORTIONS 120G",
+      "product_name_ar": "TEAMA TRIANGLE CHEESE 8 PORTIONS 120G",
+      "product_name_en": "TEAMA TRIANGLE CHEESE 8 PORTIONS 120G",
+      "quantity": "120 g"
+    }
+  },
+  "6224000124199": {
+    "en": "Egypt Trade March",
+    "ar": "Egypt Trade March",
+    "quantity": "24 g",
+    "product": {
+      "brands": "Egypt Trade",
+      "categories": "Biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits"
+      ],
+      "code": "6224000124199",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/012/4199/front_en.3.400.jpg",
+      "product_name": "March",
+      "product_name_en": "March",
+      "quantity": "24 g"
+    }
+  },
+  "6224000147143": {
+    "en": "Obour land, عبور لاند جبنه فيتا",
+    "ar": "Obour land, عبور لاند جبنه فيتا",
+    "quantity": "250",
+    "product": {
+      "brands": "Obour land, عبور لاند",
+      "categories": "Cheeses",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses"
+      ],
+      "code": "6224000147143",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/014/7143/front_ar.17.400.jpg",
+      "product_name": "جبنه فيتا",
+      "product_name_ar": "جبنه فيتا",
+      "quantity": "250"
+    }
+  },
+  "6224000432003": {
+    "en": "Dina Farms Fresh Milk Full Cream",
+    "ar": "Dina Farms Fresh Milk Full Cream",
+    "quantity": "",
+    "product": {
+      "brands": "Dina Farms",
+      "code": "6224000432003",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/043/2003/front_en.8.400.jpg",
+      "product_name": "Fresh Milk Full Cream",
+      "product_name_en": "Fresh Milk Full Cream"
+    }
+  },
+  "6224000432096": {
+    "en": "Dina farms chocolate milk",
+    "ar": "مزارع دينا حليب بالشيكولاتة 0.9لتر",
+    "quantity": "850 ml",
+    "product": {
+      "brands": "Dina Farms",
+      "categories": "Milks, Chocolate milks",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:dairies",
+        "en:dairy-drinks",
+        "en:milks-liquid-and-powder",
+        "en:milks",
+        "en:flavoured-milks",
+        "en:chocolate-milks"
+      ],
+      "code": "6224000432096",
+      "ecoscore_tags": [
+        "d"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/043/2096/front_en.28.400.jpg",
+      "product_name": "Dina farms chocolate milk",
+      "product_name_ar": "مزارع دينا حليب بالشيكولاتة 0.9لتر",
+      "product_name_en": "Dina farms chocolate milk",
+      "quantity": "850 ml"
+    }
+  },
+  "6224000432836": {
+    "en": "Dina farms",
+    "ar": "Dina farms",
+    "quantity": "",
+    "product": {
+      "categories": "Fruit juices",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:fruit-based-foods-and-beverages",
+        "en:plant-based-beverages",
+        "en:fruit-based-beverages",
+        "en:juices-and-nectars",
+        "en:fruit-juices"
+      ],
+      "code": "6224000432836",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/043/2836/front_fr.3.400.jpg",
+      "product_name": "Dina farms"
+    }
+  },
+  "6224000529024": {
+    "en": "Dolphin Tuna Solid",
+    "ar": "Dolphin Tuna Solid",
+    "quantity": "",
+    "product": {
+      "brands": "Dolphin",
+      "categories": "Tunas in oil",
+      "categories_tags": [
+        "en:seafood",
+        "en:fishes-and-their-products",
+        "en:canned-foods",
+        "en:fishes",
+        "en:fatty-fishes",
+        "en:canned-fishes",
+        "en:tunas",
+        "en:canned-tunas",
+        "en:tunas-in-oil"
+      ],
+      "code": "6224000529024",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/052/9024/front_en.5.400.jpg",
+      "product_name": "Dolphin Tuna Solid",
+      "product_name_en": "Dolphin Tuna Solid"
+    }
+  },
+  "6224000582197": {
+    "en": "Chill out Oat chips",
+    "ar": "Chill out Oat chips",
+    "quantity": "",
+    "product": {
+      "brands": "Chill out",
+      "categories": "Crisps",
+      "categories_tags": [
+        "en:snacks",
+        "en:salty-snacks",
+        "en:appetizers",
+        "en:chips-and-fries",
+        "en:crisps"
+      ],
+      "code": "6224000582197",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/058/2197/front_en.3.400.jpg",
+      "product_name": "Oat chips",
+      "product_name_en": "Oat chips"
+    }
+  },
+  "6224000698799": {
+    "en": "Dixie Mills Light Mayonnaise",
+    "ar": "Dixie Mills Light Mayonnaise",
+    "quantity": "",
+    "product": {
+      "brands": "Dixie Mills",
+      "categories": "Mayonnaises",
+      "categories_tags": [
+        "en:condiments",
+        "en:sauces",
+        "en:mayonnaises"
+      ],
+      "code": "6224000698799",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/069/8799/front_fr.7.400.jpg",
+      "product_name": "Light Mayonnaise"
+    }
+  },
+  "6224000702878": {
+    "en": "Shanda for foodstuffs Oat Choco",
+    "ar": "Shanda for foodstuffs Oat Choco",
+    "quantity": "1",
+    "product": {
+      "brands": "Shanda for foodstuffs",
+      "categories": "Sweet snacks",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks"
+      ],
+      "code": "6224000702878",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/070/2878/front_en.8.400.jpg",
+      "product_name": "Oat Choco",
+      "product_name_ar": "",
+      "product_name_en": "Oat Choco",
+      "quantity": "1"
+    }
+  },
+  "6224000799496": {
+    "en": "Bran crackers",
+    "ar": "Bran crackers",
+    "quantity": "",
+    "product": {
+      "brands": "",
+      "categories": "ar:Bran crackers",
+      "categories_tags": [
+        "ar:Bran crackers"
+      ],
+      "code": "6224000799496",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/079/9496/front_ar.3.400.jpg",
+      "product_name": "",
+      "product_name_ar": "",
+      "product_name_en": "Bran crackers",
+      "quantity": ""
+    }
+  },
+  "6224000839482": {
+    "en": "عصير جوافه",
+    "ar": "عصير جوافه",
+    "quantity": "",
+    "product": {
+      "categories": "Orange jams",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:breakfasts",
+        "en:fruit-based-foods-and-beverages",
+        "en:fruits-and-vegetables-based-foods",
+        "en:spreads",
+        "en:fruit-based-foods",
+        "en:plant-based-spreads",
+        "en:sweet-spreads",
+        "en:fruit-and-vegetable-preserves",
+        "en:fruit-preserves",
+        "en:jams",
+        "en:fruit-jams",
+        "en:citrus-jams",
+        "en:marmalades",
+        "en:orange-jams"
+      ],
+      "code": "6224000839482",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/083/9482/front_ar.4.400.jpg",
+      "product_name": "عصير جوافه",
+      "product_name_ar": "عصير جوافه"
+    }
+  },
+  "6224000920371": {
+    "en": "Bostany Tuna - Light meat",
+    "ar": "Bostany Tuna - Light meat",
+    "quantity": "140g",
+    "product": {
+      "brands": "Bostany",
+      "categories": "Canned tunas",
+      "categories_tags": [
+        "en:seafood",
+        "en:fishes-and-their-products",
+        "en:canned-foods",
+        "en:fishes",
+        "en:canned-seafood",
+        "en:fatty-fishes",
+        "en:canned-fishes",
+        "en:tunas",
+        "en:canned-tunas"
+      ],
+      "code": "6224000920371",
+      "ecoscore_tags": [
+        "e"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/092/0371/front_en.4.400.jpg",
+      "product_name": "Bostany Tuna - Light meat",
+      "product_name_en": "Bostany Tuna - Light meat",
+      "quantity": "140g"
+    }
+  },
+  "6224000992910": {
+    "en": "Couverture Chocolate",
+    "ar": "Couverture Chocolate",
+    "quantity": "",
+    "product": {
+      "code": "6224000992910",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/099/2910/front_fr.3.400.jpg",
+      "product_name": "Couverture Chocolate"
+    }
+  },
+  "6224001032271": {
+    "en": "Oats drink",
+    "ar": "Oats drink",
+    "quantity": "",
+    "product": {
+      "code": "6224001032271",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/103/2271/front_en.3.400.jpg",
+      "product_name": "Oats drink",
+      "product_name_en": "Oats drink"
+    }
+  },
+  "6224001071867": {
+    "en": "www.bonjornocafe.com Caramel Cafe",
+    "ar": "www.bonjornocafe.com Caramel Cafe",
+    "quantity": "18g",
+    "product": {
+      "brands": "www.bonjornocafe.com",
+      "categories": "Beverages, Breakfasts, Coffees, Instant coffees, Caramel flavor",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:plant-based-foods",
+        "en:breakfasts",
+        "en:beverage-preparations",
+        "en:instant-beverages",
+        "en:coffees",
+        "en:instant-coffees",
+        "en:Caramel flavor"
+      ],
+      "code": "6224001071867",
+      "ecoscore_tags": [
+        "f"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/107/1867/front_ar.18.400.jpg",
+      "product_name": "Caramel Cafe",
+      "product_name_en": "Caramel Cafe",
+      "quantity": "18g"
+    }
+  },
+  "6224001105005": {
+    "en": "Lamar Full cream milk",
+    "ar": "لمار لتر",
+    "quantity": "1 liter",
+    "product": {
+      "brands": "Lamar",
+      "categories": "Whole milks",
+      "categories_tags": [
+        "en:dairies",
+        "en:milks-liquid-and-powder",
+        "en:milks",
+        "en:whole-milks"
+      ],
+      "code": "6224001105005",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/110/5005/front_en.7.400.jpg",
+      "product_name": "Full cream milk",
+      "product_name_ar": "لمار لتر",
+      "product_name_en": "Full cream milk",
+      "quantity": "1 liter"
+    }
+  },
+  "6224001105838": {
+    "en": "Lamar Lemon drink",
+    "ar": "Lamar Lemon drink",
+    "quantity": "1L",
+    "product": {
+      "brands": "Lamar",
+      "categories": "Lemon juice",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:fruit-based-foods-and-beverages",
+        "en:plant-based-beverages",
+        "en:fruit-based-beverages",
+        "en:juices-and-nectars",
+        "en:fruit-juices",
+        "en:lemon-juice"
+      ],
+      "code": "6224001105838",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/110/5838/front_en.21.400.jpg",
+      "product_name": "Lemon drink",
+      "product_name_en": "Lemon drink",
+      "quantity": "1L"
+    }
+  },
+  "6224001167423": {
+    "en": "Suntop orange",
+    "ar": "Suntop orange",
+    "quantity": "250 ml",
+    "product": {
+      "brands": "SUNTOP",
+      "categories": "Beverages, Orange drink",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:Orange drink"
+      ],
+      "code": "6224001167423",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/116/7423/front_en.32.400.jpg",
+      "product_name": "Suntop orange",
+      "product_name_en": "Suntop orange",
+      "quantity": "250 ml"
+    }
+  },
+  "6224003311121": {
+    "en": "Twist energy drink coconut berry",
+    "ar": "Twist energy drink coconut berry",
+    "quantity": "",
+    "product": {
+      "brands": "Twist",
+      "code": "6224003311121",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/331/1121/front_en.3.400.jpg",
+      "product_name": "Twist energy drink coconut berry",
+      "product_name_en": "Twist energy drink coconut berry"
+    }
+  },
+  "6224003479067": {
+    "en": "Mega Caramel And Chocolate Biscuits",
+    "ar": "Mega Caramel And Chocolate Biscuits",
+    "quantity": "",
+    "product": {
+      "brands": "Mega",
+      "categories": "Chocolate candies",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:cocoa-and-its-products",
+        "en:confectioneries",
+        "en:chocolate-candies"
+      ],
+      "code": "6224003479067",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/347/9067/front_en.6.400.jpg",
+      "product_name": "Caramel And Chocolate Biscuits"
+    }
+  },
+  "6224003517042": {
+    "en": "ten Vanilla Cherry Cola",
+    "ar": "ten Vanilla Cherry Cola",
+    "quantity": "",
+    "product": {
+      "brands": "ten",
+      "categories": "Colas",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:non-alcoholic-beverages",
+        "en:soft-drinks",
+        "en:carbonated-drinks",
+        "en:flavoured-soft-drinks",
+        "en:sodas",
+        "en:colas"
+      ],
+      "code": "6224003517042",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/351/7042/front_fr.3.400.jpg",
+      "product_name": "Vanilla Cherry Cola",
+      "product_name_en": "Vanilla Cherry Cola"
+    }
+  },
+  "6224007250020": {
+    "en": "نور ملح",
+    "ar": "نور ملح",
+    "quantity": "dfs",
+    "product": {
+      "brands": "نور",
+      "categories": "Sea salts",
+      "categories_tags": [
+        "en:condiments",
+        "en:salts",
+        "en:sea-salts"
+      ],
+      "code": "6224007250020",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/725/0020/front_ar.8.400.jpg",
+      "product_name": "ملح",
+      "product_name_ar": "ملح",
+      "quantity": "dfs"
+    }
+  },
+  "6224008098584": {
+    "en": "bab elsham Egyptian liver spices",
+    "ar": "bab elsham Egyptian liver spices",
+    "quantity": "35g",
+    "product": {
+      "brands": "bab elsham",
+      "categories": "Spice blends",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:condiments",
+        "en:herbs-and-spices",
+        "en:spices",
+        "en:spice-blends"
+      ],
+      "code": "6224008098584",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/809/8584/front_en.15.400.jpg",
+      "product_name": "Egyptian liver spices",
+      "product_name_en": "Egyptian liver spices",
+      "quantity": "35g"
+    }
+  },
+  "6224008203230": {
+    "en": "Prego Feta cheese",
+    "ar": "Prego Feta cheese",
+    "quantity": "80 g",
+    "product": {
+      "brands": "Prego",
+      "categories": "Pasteurized cheeses, Feta-type cheese from cow's milk",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses",
+        "en:cow-cheeses",
+        "en:pasteurised-products",
+        "en:feta-type-cheese",
+        "en:pasteurized-cheeses",
+        "en:feta-type-cheese-from-cow-s-milk"
+      ],
+      "code": "6224008203230",
+      "ecoscore_tags": [
+        "d"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/820/3230/front_en.4.400.jpg",
+      "product_name": "Feta cheese",
+      "product_name_en": "Feta cheese",
+      "quantity": "80 g"
+    }
+  },
+  "6224008245063": {
+    "en": "Lino Muesli",
+    "ar": "Lino Muesli",
+    "quantity": "",
+    "product": {
+      "code": "6224008245063",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/824/5063/front_en.3.400.jpg",
+      "product_name": "Lino Muesli",
+      "product_name_en": "Lino Muesli"
+    }
+  },
+  "6224008245124": {
+    "en": "Lino Granola bar fruits",
+    "ar": "Lino Granola bar fruits",
+    "quantity": "",
+    "product": {
+      "brands": "Lino",
+      "code": "6224008245124",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/824/5124/front_en.3.400.jpg",
+      "product_name": "Granola bar fruits",
+      "product_name_en": "Granola bar fruits"
+    }
+  },
+  "6224008245261": {
+    "en": "Lino peanut butter creamy",
+    "ar": "Lino peanut butter creamy",
+    "quantity": "",
+    "product": {
+      "brands": "Lino",
+      "categories": "Nut butters, Peanut butters",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:legumes-and-their-products",
+        "en:spreads",
+        "en:plant-based-spreads",
+        "en:nuts-and-their-products",
+        "en:oilseed-purees",
+        "en:legume-butters",
+        "en:nut-butters",
+        "en:peanut-butters"
+      ],
+      "code": "6224008245261",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/824/5261/front_en.3.400.jpg",
+      "product_name": "peanut butter creamy",
+      "product_name_en": "peanut butter creamy",
+      "quantity": ""
+    }
+  },
+  "6224008245490": {
+    "en": "Lino Oat biscuits",
+    "ar": "Lino Oat biscuits",
+    "quantity": "",
+    "product": {
+      "brands": "Lino",
+      "code": "6224008245490",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/824/5490/front_en.4.400.jpg",
+      "product_name": "Oat biscuits",
+      "product_name_en": "Oat biscuits"
+    }
+  },
+  "6224008264347": {
+    "en": "Eljoker dessert Jola",
+    "ar": "Eljoker dessert Jola",
+    "quantity": "20g",
+    "product": {
+      "brands": "Eljoker dessert",
+      "categories": "Candy chocolate bars, Chocolate covered peanuts",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:cocoa-and-its-products",
+        "en:confectioneries",
+        "en:nuts-and-their-products",
+        "en:chocolate-candies",
+        "en:bars",
+        "en:bonbons",
+        "en:chocolate-covered-nuts-and-fruits",
+        "en:nut-confectioneries",
+        "en:candy-chocolate-bars",
+        "en:chocolate-covered-nuts",
+        "en:chocolate-covered-peanuts"
+      ],
+      "code": "6224008264347",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/826/4347/front_en.3.400.jpg",
+      "product_name": "Jola",
+      "product_name_en": "Jola",
+      "quantity": "20g"
+    }
+  },
+  "6224008265931": {
+    "en": "Foodprint Nino oats",
+    "ar": "Foodprint Nino oats",
+    "quantity": "",
+    "product": {
+      "brands": "Foodprint",
+      "categories": "Breakfast cereals, Oat",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:breakfasts",
+        "en:seeds",
+        "en:cereals-and-potatoes",
+        "en:cereals-and-their-products",
+        "en:breakfast-cereals",
+        "en:cereal-grains",
+        "en:oat"
+      ],
+      "code": "6224008265931",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/826/5931/front_en.23.400.jpg",
+      "product_name": "Nino oats",
+      "product_name_en": "Nino oats",
+      "quantity": ""
+    }
+  },
+  "6224008323570": {
+    "en": "Royal Herbs Lighten herbal tea bags",
+    "ar": "Royal Herbs Lighten herbal tea bags",
+    "quantity": "40g",
+    "product": {
+      "brands": "Royal Herbs",
+      "categories": "Teas, Herbal teas in tea bags, Tea leaves, tea-bags",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:plant-based-foods-and-beverages",
+        "en:beverages",
+        "en:hot-beverages",
+        "en:plant-based-beverages",
+        "en:beverage-preparations",
+        "en:teas",
+        "en:herbal-teas",
+        "en:herbal-teas-in-tea-bags",
+        "en:tea-leaves",
+        "en:tea-bags"
+      ],
+      "code": "6224008323570",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/832/3570/front_en.3.400.jpg",
+      "product_name": "Lighten herbal tea bags",
+      "product_name_en": "Lighten herbal tea bags",
+      "quantity": "40g"
+    }
+  },
+  "6224008526162": {
+    "en": "Aqua Delta Natural drinking water",
+    "ar": "Aqua Delta Natural drinking water",
+    "quantity": "600 ml",
+    "product": {
+      "brands": "Aqua Delta",
+      "categories": "Natural mineral waters",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:waters",
+        "en:spring-waters",
+        "en:mineral-waters",
+        "en:natural-mineral-waters"
+      ],
+      "code": "6224008526162",
+      "ecoscore_tags": [
+        "not-applicable"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/852/6162/front_en.3.400.jpg",
+      "product_name": "Natural drinking water",
+      "product_name_en": "Natural drinking water",
+      "quantity": "600 ml"
+    }
+  },
+  "6224008526506": {
+    "en": "Maxi, Maxi Cola Maxi Cola",
+    "ar": "Maxi, Maxi Cola Maxi Cola",
+    "quantity": "يتوفر بأحجام مختلفة، منها: 400 مل، 1 لتر",
+    "product": {
+      "brands": "Maxi, Maxi Cola",
+      "categories": "Colas, ar:كولا, ar:مشروبات غازية،, ar:مشروبات محلاة،",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:non-alcoholic-beverages",
+        "en:carbonated-drinks",
+        "en:soft-drinks",
+        "en:sodas",
+        "en:colas",
+        "ar:كولا",
+        "ar:مشروبات غازية،",
+        "ar:مشروبات محلاة،"
+      ],
+      "code": "6224008526506",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/852/6506/front_en.4.400.jpg",
+      "product_name": "Maxi Cola",
+      "product_name_en": "Maxi Cola",
+      "quantity": "يتوفر بأحجام مختلفة، منها: 400 مل، 1 لتر"
+    }
+  },
+  "6224008526520": {
+    "en": "Maxi",
+    "ar": "Maxi",
+    "quantity": "",
+    "product": {
+      "brands": "Maxi",
+      "categories": "Sodas",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:non-alcoholic-beverages",
+        "en:carbonated-drinks",
+        "en:soft-drinks",
+        "en:sodas"
+      ],
+      "code": "6224008526520",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/852/6520/front_en.3.400.jpg",
+      "product_name": "Maxi",
+      "product_name_en": "Maxi"
+    }
+  },
+  "6224008575153": {
+    "en": "Solo mix berries",
+    "ar": "Solo mix berries",
+    "quantity": "1250 g",
+    "product": {
+      "brands": "Solo",
+      "categories": "Sauces, Syrups, Sweetened beverages, Groceries, Sugary",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:condiments",
+        "en:sauces",
+        "en:syrups",
+        "en:sweetened-beverages",
+        "en:Groceries",
+        "en:Sugary"
+      ],
+      "code": "6224008575153",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/857/5153/front_en.6.400.jpg",
+      "product_name": "Solo mix berries",
+      "product_name_en": "Solo mix berries",
+      "quantity": "1250 g"
+    }
+  },
+  "6224008575535": {
+    "en": "Hot chocolate",
+    "ar": "Hot chocolate",
+    "quantity": "",
+    "product": {
+      "code": "6224008575535",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/857/5535/front_fr.3.400.jpg",
+      "product_name": "Hot chocolate"
+    }
+  },
+  "6224008603559": {
+    "en": "Sardines in vegetable oil",
+    "ar": "Sardines in vegetable oil",
+    "quantity": "125 g",
+    "product": {
+      "categories": "Sardines in oil",
+      "categories_tags": [
+        "en:seafood",
+        "en:fishes-and-their-products",
+        "en:canned-foods",
+        "en:fishes",
+        "en:fatty-fishes",
+        "en:canned-fishes",
+        "en:sardines",
+        "en:canned-sardines",
+        "en:sardines-in-oil"
+      ],
+      "code": "6224008603559",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/860/3559/front_fr.3.400.jpg",
+      "product_name": "Sardines in vegetable oil",
+      "quantity": "125 g"
+    }
+  },
+  "6224008845775": {
+    "en": "Golden Breeze Spicy Mac And Cheese",
+    "ar": "Golden Breeze Spicy Mac And Cheese",
+    "quantity": "",
+    "product": {
+      "brands": "Golden Breeze",
+      "code": "6224008845775",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/884/5775/front_en.3.400.jpg",
+      "product_name": "Spicy Mac And Cheese",
+      "product_name_en": "Spicy Mac And Cheese"
+    }
+  },
+  "6224008913931": {
+    "en": "lychee granola chocolat",
+    "ar": "lychee granola chocolat",
+    "quantity": "",
+    "product": {
+      "code": "6224008913931",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/891/3931/front_en.3.400.jpg",
+      "product_name": "lychee granola chocolat",
+      "product_name_en": "lychee granola chocolat"
+    }
+  },
+  "6224009010059": {
+    "en": "Sweet Life, سويت لايف Sweet life garlic mayo",
+    "ar": "مايونيز بالثوم",
+    "quantity": "250 ml",
+    "product": {
+      "brands": "Sweet Life, سويت لايف",
+      "categories": "Mayonnaises, groceries",
+      "categories_tags": [
+        "en:condiments",
+        "en:sauces",
+        "en:emulsified-sauces",
+        "en:mayonnaises",
+        "en:groceries"
+      ],
+      "code": "6224009010059",
+      "ecoscore_tags": [
+        "d"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/901/0059/front_en.7.400.jpg",
+      "product_name": "مايونيز بالثوم",
+      "product_name_ar": "مايونيز بالثوم",
+      "product_name_en": "Sweet life garlic mayo",
+      "quantity": "250 ml"
+    }
+  },
+  "6224009042333": {
+    "en": "pick ronesca",
+    "ar": "pick ronesca",
+    "quantity": "",
+    "product": {
+      "categories": "Biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits"
+      ],
+      "code": "6224009042333",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/904/2333/front_fr.3.400.jpg",
+      "product_name": "pick ronesca"
+    }
+  },
+  "6224009169030": {
+    "en": "Puvana Purified Water",
+    "ar": "Puvana Purified Water",
+    "quantity": "",
+    "product": {
+      "brands": "Puvana",
+      "categories": "Waters",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:waters"
+      ],
+      "code": "6224009169030",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/916/9030/front_en.3.400.jpg",
+      "product_name": "Purified Water",
+      "product_name_en": "Purified Water"
+    }
+  },
+  "6224009265152": {
+    "en": "Tots popcorn",
+    "ar": "Tots popcorn",
+    "quantity": "",
+    "product": {
+      "code": "6224009265152",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/926/5152/front_fr.3.400.jpg",
+      "product_name": "Tots popcorn"
+    }
+  },
+  "6224009377022": {
+    "en": "Nile Garden Extra Virgin Olive Oil",
+    "ar": "Nile Garden Extra Virgin Olive Oil",
+    "quantity": "",
+    "product": {
+      "brands": "Nile Garden",
+      "categories": "Olive oils",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:fats",
+        "en:olive-tree-products",
+        "en:vegetable-fats",
+        "en:vegetable-oils",
+        "en:olive-oils"
+      ],
+      "code": "6224009377022",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/937/7022/front_ar.3.400.jpg",
+      "product_name": "Extra Virgin Olive Oil",
+      "product_name_en": "Extra Virgin Olive Oil"
+    }
+  },
+  "6224009577293": {
+    "en": "مكرونة المصريين",
+    "ar": "مكرونة المصريين",
+    "quantity": "100 جرام",
+    "product": {
+      "brands": "مكرونة المصريين",
+      "categories": "Pastas, ar:مكرونة",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:pastas",
+        "ar:مكرونة"
+      ],
+      "code": "6224009577293",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/957/7293/front_ar.10.400.jpg",
+      "product_name": "مكرونة المصريين",
+      "product_name_ar": "مكرونة المصريين",
+      "quantity": "100 جرام"
+    }
+  },
+  "6224009689019": {
+    "en": "Proteen - whey protein bar",
+    "ar": "Proteen - whey protein bar",
+    "quantity": "",
+    "product": {
+      "code": "6224009689019",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/400/968/9019/front_fr.3.400.jpg",
+      "product_name": "Proteen - whey protein bar"
+    }
+  },
+  "6224010103047": {
+    "en": "Zero Iso whey protien bar",
+    "ar": "Zero Iso whey protien bar",
+    "quantity": "",
+    "product": {
+      "brands": "Zero",
+      "code": "6224010103047",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/401/010/3047/front_en.3.400.jpg",
+      "product_name": "Iso whey protien bar",
+      "product_name_en": "Iso whey protien bar"
+    }
+  },
+  "6224010124127": {
+    "en": "Scrunch Almond, Cashew, And Coconut",
+    "ar": "SCRUNCH",
+    "quantity": "",
+    "product": {
+      "brands": "Scrunch",
+      "code": "6224010124127",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/401/012/4127/front_en.8.400.jpg",
+      "product_name": "SCRUNCH",
+      "product_name_en": "Almond, Cashew, And Coconut"
+    }
+  },
+  "6224010433021": {
+    "en": "Good France Texas Burger Sauce",
+    "ar": "Texas burger sauce",
+    "quantity": "",
+    "product": {
+      "brands": "Good France",
+      "code": "6224010433021",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/401/043/3021/front_fr.3.400.jpg",
+      "product_name": "Texas burger sauce",
+      "product_name_en": "Texas Burger Sauce"
+    }
+  },
+  "6224010439283": {
+    "en": "Healthy Spread Vegan Chocolate Spread",
+    "ar": "Healthy Spread Vegan Chocolate Spread",
+    "quantity": "",
+    "product": {
+      "brands": "Healthy Spread",
+      "code": "6224010439283",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/401/043/9283/front_en.3.400.jpg",
+      "product_name": "Vegan Chocolate Spread",
+      "product_name_en": "Vegan Chocolate Spread"
+    }
+  },
+  "6224010623729": {
+    "en": "Yopolis Cream Cheese",
+    "ar": "Yopolis Cream Cheese",
+    "quantity": "",
+    "product": {
+      "brands": "Yopolis",
+      "categories": "Cheeses",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses"
+      ],
+      "code": "6224010623729",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/401/062/3729/front_en.3.400.jpg",
+      "product_name": "Cream Cheese",
+      "product_name_en": "Cream Cheese"
+    }
+  },
+  "6224010887657": {
+    "en": "A. M. R. Canned hummus with tahini",
+    "ar": "A. M. R. Canned hummus with tahini",
+    "quantity": "400g",
+    "product": {
+      "brands": "A. M. R.",
+      "categories": "Hummus, Canned-hummus",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:spreads",
+        "en:condiments",
+        "en:plant-based-spreads",
+        "en:salted-spreads",
+        "en:sauces",
+        "en:dips",
+        "en:hummus",
+        "en:Canned-hummus"
+      ],
+      "code": "6224010887657",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/401/088/7657/front_en.3.400.jpg",
+      "product_name": "Canned hummus with tahini",
+      "product_name_en": "Canned hummus with tahini",
+      "quantity": "400g"
+    }
+  },
+  "6224011241069": {
+    "en": "Vitamin sparkling drink",
+    "ar": "Vitamin sparkling drink",
+    "quantity": "",
+    "product": {
+      "code": "6224011241069",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/401/124/1069/front_fr.3.400.jpg",
+      "product_name": "Vitamin sparkling drink"
+    }
+  },
+  "6224011241366": {
+    "en": "V7 Cola",
+    "ar": "V7 Cola",
+    "quantity": "",
+    "product": {
+      "brands": "V7",
+      "categories": "ar:e",
+      "categories_tags": [
+        "ar:e"
+      ],
+      "code": "6224011241366",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/401/124/1366/front_en.9.400.jpg",
+      "product_name": "Cola",
+      "product_name_en": "Cola"
+    }
+  },
+  "6224011241427": {
+    "en": "V7 V Super Soda Diet Cola",
+    "ar": "V7 V Super Soda Diet Cola",
+    "quantity": "300 ml",
+    "product": {
+      "brands": "V7",
+      "categories": "Colas, Diet sodas",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:non-alcoholic-beverages",
+        "en:artificially-sweetened-beverages",
+        "en:carbonated-drinks",
+        "en:soft-drinks",
+        "en:diet-beverages",
+        "en:sodas",
+        "en:colas",
+        "en:diet-sodas"
+      ],
+      "code": "6224011241427",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/401/124/1427/front_es.5.400.jpg",
+      "product_name": "V Super Soda Diet Cola",
+      "product_name_en": "V Super Soda Diet Cola",
+      "quantity": "300 ml"
+    }
+  },
+  "6224011241564": {
+    "en": "Pink Lemonade Vitamin Sparkling Drink",
+    "ar": "V pink lemonade",
+    "quantity": "",
+    "product": {
+      "brands": "v",
+      "code": "6224011241564",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/401/124/1564/front_en.6.400.jpg",
+      "product_name": "V pink lemonade",
+      "product_name_en": "Pink Lemonade Vitamin Sparkling Drink"
+    }
+  },
+  "6224011439107": {
+    "en": "Dina Farms Labneh",
+    "ar": "لبنة",
+    "quantity": "250 gr",
+    "product": {
+      "brands": "Dina Farms",
+      "categories": "Cheeses, Processed cheeses",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:cheeses",
+        "en:cheese-preparations",
+        "en:processed-cheeses"
+      ],
+      "code": "6224011439107",
+      "ecoscore_tags": [
+        "e"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/401/143/9107/front_ar.5.400.jpg",
+      "product_name": "لبنة",
+      "product_name_ar": "لبنة",
+      "product_name_en": "Dina Farms Labneh",
+      "quantity": "250 gr"
+    }
+  },
+  "6224011536349": {
+    "en": "the Milkman GREEK AUTHENTIC YOGURT",
+    "ar": "the Milkman GREEK AUTHENTIC YOGURT",
+    "quantity": "",
+    "product": {
+      "brands": "the Milkman",
+      "categories": "Yogurts",
+      "categories_tags": [
+        "en:dairies",
+        "en:fermented-foods",
+        "en:fermented-milk-products",
+        "en:desserts",
+        "en:dairy-desserts",
+        "en:fermented-dairy-desserts",
+        "en:yogurts"
+      ],
+      "code": "6224011536349",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/401/153/6349/front_en.6.400.jpg",
+      "product_name": "GREEK AUTHENTIC YOGURT",
+      "product_name_en": "GREEK AUTHENTIC YOGURT"
+    }
+  },
+  "6225000047716": {
+    "en": "Zero calorie sweetener",
+    "ar": "Zero calorie sweetener",
+    "quantity": "",
+    "product": {
+      "categories": "Sugars",
+      "categories_tags": [
+        "en:sweeteners",
+        "en:sugars"
+      ],
+      "code": "6225000047716",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/500/004/7716/front_fr.3.400.jpg",
+      "product_name": "Zero calorie sweetener"
+    }
+  },
+  "6225000266391": {
+    "en": "Top value coca spread cream with hazelnut",
+    "ar": "Top value coca spread cream with hazelnut",
+    "quantity": "",
+    "product": {
+      "code": "6225000266391",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/500/026/6391/front_fr.3.400.jpg",
+      "product_name": "Top value coca spread cream with hazelnut"
+    }
+  },
+  "6225000332928": {
+    "en": "Nestle sparking water",
+    "ar": "Nestle sparking water",
+    "quantity": "240ml",
+    "product": {
+      "brands": "",
+      "categories": "Spring waters",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:waters",
+        "en:spring-waters"
+      ],
+      "code": "6225000332928",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/500/033/2928/front_en.8.400.jpg",
+      "product_name": "Nestle sparking water",
+      "product_name_en": "Nestle sparking water",
+      "quantity": "240ml"
+    }
+  },
+  "6225000434318": {
+    "en": "Organic Sugar free peant butter",
+    "ar": "Organic Sugar free peant butter",
+    "quantity": "",
+    "product": {
+      "brands": "Organic",
+      "code": "6225000434318",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/500/043/4318/front_en.3.400.jpg",
+      "product_name": "Sugar free peant butter",
+      "product_name_en": "Sugar free peant butter"
+    }
+  },
+  "6229920003432": {
+    "en": "Arshia Singh Protein Bread",
+    "ar": "Arshia Singh Protein Bread",
+    "quantity": "",
+    "product": {
+      "brands": "Arshia Singh",
+      "categories": "Breads, Be",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:cereals-and-potatoes",
+        "en:cereals-and-their-products",
+        "en:breads",
+        "en:Be"
+      ],
+      "code": "6229920003432",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/622/992/000/3432/front_en.15.400.jpg",
+      "product_name": "Protein Bread",
+      "product_name_en": "Protein Bread"
+    }
+  },
+  "6253505461300": {
+    "en": "Alkabous tea",
+    "ar": "Alkabous tea",
+    "quantity": "",
+    "product": {
+      "code": "6253505461300",
+      "ecoscore_tags": [
+        "unknown"
+      ],
+      "image_front_url": "https://images.openfoodfacts.org/images/products/625/350/546/1300/front_fr.3.400.jpg",
+      "product_name": "Alkabous tea"
+    }
+  },
+  "7622210616074": {
+    "en": "Hot cocoa 3 in1",
+    "ar": "Hot cocoa 3 in1",
+    "quantity": "",
+    "product": {
+      "code": "7622210616074",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/762/221/061/6074/front_en.4.400.jpg",
+      "product_name": "Hot cocoa 3 in1",
+      "product_name_en": "Hot cocoa 3 in1"
+    }
+  },
+  "7622210796844": {
+    "en": "kent Jelibon Karpuz",
+    "ar": "kent Jelibon Karpuz",
+    "quantity": "",
+    "product": {
+      "brands": "kent",
+      "categories": "Candies",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:confectioneries",
+        "en:candies"
+      ],
+      "code": "7622210796844",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/762/221/079/6844/front_en.9.400.jpg",
+      "product_name": "Jelibon Karpuz",
+      "product_name_en": "Jelibon Karpuz",
+      "quantity": ""
+    }
+  },
+  "7622210940735": {
+    "en": "Clorets",
+    "ar": "Clorets",
+    "quantity": "2.9g",
+    "product": {
+      "brands": "Clorets",
+      "categories": "Sugar-free chewing gum",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:confectioneries",
+        "en:chewing-gums",
+        "en:sugar-free-chewing-gum"
+      ],
+      "code": "7622210940735",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/762/221/094/0735/front_en.5.400.jpg",
+      "product_name": "Clorets",
+      "product_name_en": "Clorets",
+      "quantity": "2.9g"
+    }
+  },
+  "7622300876760": {
+    "en": "Tuc Original",
+    "ar": "Tuc Original",
+    "quantity": "",
+    "product": {
+      "brands": "Tuc",
+      "categories": "Biscuits",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits"
+      ],
+      "code": "7622300876760",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/762/230/087/6760/front_en.6.400.jpg",
+      "product_name": "Original",
+      "product_name_en": "Original"
+    }
+  },
+  "8850124080202": {
+    "en": "Nestlé Coffee Mate Smooth Creamy 450GR",
+    "ar": "Nestlé Coffee Mate Smooth Creamy 450GR",
+    "quantity": "450g",
+    "product": {
+      "brands": "Nestlé",
+      "categories": "Coffees",
+      "categories_tags": [
+        "en:plant-based-foods-and-beverages",
+        "en:plant-based-foods",
+        "en:coffees"
+      ],
+      "code": "8850124080202",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/885/012/408/0202/front_en.29.400.jpg",
+      "product_name": "Coffee Mate Smooth Creamy 450GR",
+      "product_name_ar": "Coffee Mate Smooth Creamy 450GR",
+      "quantity": "450g"
+    }
+  },
+  "90162602": {
+    "en": "Red Bull Energy Drink",
+    "ar": "Red Bull Energy Drink",
+    "quantity": "250 ml",
+    "product": {
+      "brands": "Red Bull",
+      "categories": "Sodas, Energy drinks, Sweetened beverages, Carbonated Sodas",
+      "categories_tags": [
+        "en:beverages-and-beverages-preparations",
+        "en:beverages",
+        "en:non-alcoholic-beverages",
+        "en:soft-drinks",
+        "en:carbonated-drinks",
+        "en:flavoured-soft-drinks",
+        "en:sodas",
+        "en:functional-drinks",
+        "en:energy-drinks",
+        "en:sweetened-beverages",
+        "en:Carbonated Sodas"
+      ],
+      "code": "90162602",
+      "image_front_url": "https://images.openfoodfacts.org/images/products/000/009/016/2602/front_en.151.400.jpg",
+      "product_name": "Red Bull Energy Drink",
+      "product_name_en": "Red Bull Energy Drink",
+      "quantity": "250 ml"
+    }
+  }
+}

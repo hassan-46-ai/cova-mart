@@ -18,12 +18,17 @@ import '../../core/widgets/round_icon_button.dart';
 import '../../core/widgets/section_header.dart';
 import '../../core/widgets/snack.dart';
 import '../../data/models/product.dart';
+import '../../data/models/product_query.dart';
+import '../catalog/catalog_providers.dart';
 import '../cart/cart_controller.dart';
 
 class ProductScreen extends ConsumerStatefulWidget {
-  const ProductScreen({super.key, required this.productId});
+  const ProductScreen({super.key, required this.productId, this.initial});
 
   final String productId;
+
+  /// Passed from the list the user tapped (instant open). Null on deep links / app resume: fetched by id.
+  final Product? initial;
 
   @override
   ConsumerState<ProductScreen> createState() => _ProductScreenState();
@@ -34,7 +39,7 @@ class _ProductScreenState extends ConsumerState<ProductScreen> {
   bool _added = false;
 
   void _addToCart(Product product) {
-    ref.read(cartProvider.notifier).add(product.id, qty: _qty);
+    ref.read(cartProvider.notifier).add(product.id as Product, qty: _qty);
     HapticFeedback.mediumImpact();
     setState(() => _added = true);
     showCovaSnack(
@@ -49,27 +54,47 @@ class _ProductScreenState extends ConsumerState<ProductScreen> {
   }
 
   void _buyNow(Product product) {
-    ref.read(cartProvider.notifier).add(product.id, qty: _qty);
+    ref.read(cartProvider.notifier).add(product.id as Product, qty: _qty);
     context.push('/checkout');
   }
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
+    final initial = widget.initial;
+    if (initial != null) return _content(context, initial);
+
+    return ref.watch(productProvider(widget.productId)).when(
+          loading: () => const Scaffold(body: Center(child: CircularProgressIndicator())),
+          error: (_, __) => Scaffold(
+            appBar: AppBar(leading: const Padding(padding: EdgeInsets.all(8), child: AppBackButton())),
+            body: EmptyState(
+              icon: Icons.cloud_off_rounded,
+              title: l10n.loadError,
+              subtitle: '',
+              actionLabel: l10n.retry,
+              onAction: () => ref.invalidate(productProvider(widget.productId)),
+            ),
+          ),
+          data: (product) => product == null
+              ? Scaffold(
+                  appBar: AppBar(leading: const Padding(padding: EdgeInsets.all(8), child: AppBackButton())),
+                  body: EmptyState(icon: Icons.search_off_rounded, title: l10n.productNotFound, subtitle: ''),
+                )
+              : _content(context, product),
+        );
+  }
+
+  Widget _content(BuildContext context, Product product) {
+    final l10n = context.l10n;
     final c = context.colors;
     final lang = context.lang;
-    final catalog = ref.watch(catalogProvider);
-    final product = catalog.product(widget.productId);
-
-    if (product == null) {
-      return Scaffold(
-        appBar: AppBar(leading: const Padding(padding: EdgeInsets.all(8), child: AppBackButton())),
-        body: EmptyState(icon: Icons.search_off_rounded, title: l10n.productNotFound, subtitle: ''),
-      );
-    }
-
-    final category = catalog.category(product.categoryId);
-    final related = catalog.related(product);
+    final category = ref.watch(categoryProvider(product.categoryId));
+    final relatedAsync = ref.watch(productsRailProvider(ProductQuery(category: product.categoryId, sub: product.subId)));
+    final related = [
+      for (final p in relatedAsync.valueOrNull ?? const <Product>[])
+        if (p.id != product.id && p.inStock) p,
+    ].take(8).toList();
     final text = Theme.of(context).textTheme;
 
     return Scaffold(
@@ -121,7 +146,7 @@ class _ProductScreenState extends ConsumerState<ProductScreen> {
                   PositionedDirectional(
                     bottom: 44,
                     end: 20,
-                    child: FavoriteButton(productId: product.id, size: 46),
+                    child: FavoriteButton(product: product, size: 46),
                   ),
                 ],
               ),
@@ -185,7 +210,7 @@ class _ProductScreenState extends ConsumerState<ProductScreen> {
                     const SizedBox(height: 22),
                     Text(l10n.details, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
                     const SizedBox(height: 8),
-                    Text(product.description(lang), style: TextStyle(color: c.muted, height: 1.6)),
+                    Text(category?.description(lang, product.name(lang)) ?? '', style: TextStyle(color: c.muted, height: 1.6)),
                     const SizedBox(height: 12),
                     _Accordion(
                       title: l10n.productInfo,

@@ -1,21 +1,31 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../core/l10n/app_localizations.dart';
-import '../../core/providers/app_providers.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/utils/formatters.dart';
 import '../../core/widgets/cova_chip.dart';
 import '../../core/widgets/empty_state.dart';
 import '../../core/widgets/entrance.dart';
+import '../../core/widgets/page_bar.dart';
 import '../../core/widgets/pressable.dart';
 import '../../core/widgets/product_card.dart';
 import '../../core/widgets/product_image.dart';
 import '../../core/widgets/round_icon_button.dart';
 import '../../data/models/product.dart';
+import '../../data/models/product_query.dart';
+import '../catalog/catalog_providers.dart';
 import 'search_controller.dart';
 
+const _popular = {
+  'en': ['Milk', 'Bread', 'Eggs', 'Coffee', 'Rice', 'Cheese', 'Chicken', 'Juice'],
+  'ar': ['لبن', 'عيش', 'بيض', 'قهوة', 'أرز', 'جبنة', 'فراخ', 'عصير'],
+};
+
+/// Search: results come from the server one page (20) at a time, 350 ms after you stop typing.
 class SearchScreen extends ConsumerStatefulWidget {
   const SearchScreen({super.key});
 
@@ -24,32 +34,48 @@ class SearchScreen extends ConsumerStatefulWidget {
 }
 
 class _SearchScreenState extends ConsumerState<SearchScreen> {
+  static const _pageSize = 20;
+
   final _controller = TextEditingController();
+  final _scroll = ScrollController();
+  Timer? _debounce;
+  String _typed = '';
   String _query = '';
 
   @override
   void dispose() {
+    _debounce?.cancel();
     _controller.dispose();
+    _scroll.dispose();
     super.dispose();
   }
 
+  void _onChanged(String v) {
+    setState(() => _typed = v);
+    _debounce?.cancel();
+    _debounce = Timer(const Duration(milliseconds: 350), () {
+      if (mounted) setState(() => _query = v.trim());
+    });
+  }
+
   void _setQuery(String q) {
+    _debounce?.cancel();
     _controller.text = q;
     _controller.selection = TextSelection.collapsed(offset: q.length);
-    setState(() => _query = q);
+    setState(() {
+      _typed = q;
+      _query = q.trim();
+    });
   }
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final c = context.colors;
-    final catalog = ref.watch(catalogProvider);
     final recents = ref.watch(recentSearchesProvider);
-    final results = catalog.search(_query);
-    final suggestions = catalog.recommended(limit: 8).map((p) => p.name(context.lang)).toList();
 
     Widget body;
-    if (_query.trim().isEmpty) {
+    if (_query.isEmpty) {
       body = ListView(
         padding: const EdgeInsets.all(20),
         children: [
@@ -76,25 +102,69 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
             spacing: 8,
             runSpacing: 10,
             children: [
-              for (final s in suggestions) CovaChip(label: s, selected: false, onTap: () => _setQuery(s)),
+              for (final s in _popular[context.lang] ?? _popular['en']!)
+                CovaChip(label: s, selected: false, onTap: () => _setQuery(s)),
             ],
           ),
         ],
       );
-    } else if (results.isEmpty) {
-      body = EmptyState(icon: Icons.search_off_rounded, title: l10n.noResults, subtitle: l10n.noResultsSearch);
     } else {
-      body = ListView.separated(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
-        itemCount: results.length,
-        separatorBuilder: (_, __) => const SizedBox(height: 12),
-        itemBuilder: (context, i) => _ResultTile(
-          product: results[i],
-          onOpen: () {
-            ref.read(recentSearchesProvider.notifier).add(_query);
-            context.push('/product/${results[i].id}');
-          },
-        ).entrance(index: i),
+      final args = (ProductQuery(q: _query), _pageSize);
+      final paged = ref.watch(pagedProductsProvider(args));
+      final pager = ref.read(pagedProductsProvider(args).notifier);
+
+      body = CustomScrollView(
+        key: ValueKey(_query),
+        controller: _scroll,
+        slivers: [
+          if (paged.loading)
+            const SliverFillRemaining(hasScrollBody: false, child: Center(child: CircularProgressIndicator()))
+          else if (paged.error != null)
+            SliverFillRemaining(
+              hasScrollBody: false,
+              child: EmptyState(
+                icon: Icons.cloud_off_rounded,
+                title: l10n.loadError,
+                subtitle: '',
+                actionLabel: l10n.retry,
+                onAction: pager.retry,
+              ),
+            )
+          else if (paged.items.isEmpty)
+            SliverFillRemaining(
+              hasScrollBody: false,
+              child: EmptyState(icon: Icons.search_off_rounded, title: l10n.noResults, subtitle: l10n.noResultsSearch),
+            )
+          else
+            SliverPadding(
+              padding: const EdgeInsets.fromLTRB(20, 8, 20, 8),
+              sliver: SliverList.separated(
+                itemCount: paged.items.length,
+                separatorBuilder: (_, __) => const SizedBox(height: 12),
+                itemBuilder: (context, i) {
+                  final p = paged.items[i];
+                  return _ResultTile(
+                    product: p,
+                    onOpen: () {
+                      ref.read(recentSearchesProvider.notifier).add(_query);
+                      context.push('/product/${p.id}', extra: p);
+                    },
+                  ).entrance(index: i < 6 ? i : 0);
+                },
+              ),
+            ),
+          SliverToBoxAdapter(
+            child: PageBar(
+              page: paged.page,
+              totalPages: paged.totalPages,
+              busy: paged.loading,
+              onPage: (n) {
+                pager.goTo(n);
+                if (_scroll.hasClients) _scroll.jumpTo(0);
+              },
+            ),
+          ),
+        ],
       );
     }
 
@@ -113,12 +183,15 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
                       controller: _controller,
                       autofocus: true,
                       textInputAction: TextInputAction.search,
-                      onChanged: (v) => setState(() => _query = v),
-                      onSubmitted: (v) => ref.read(recentSearchesProvider.notifier).add(v),
+                      onChanged: _onChanged,
+                      onSubmitted: (v) {
+                        _setQuery(v);
+                        ref.read(recentSearchesProvider.notifier).add(v);
+                      },
                       decoration: InputDecoration(
                         hintText: l10n.searchHint,
                         prefixIcon: Icon(Icons.search_rounded, color: c.muted),
-                        suffixIcon: _query.isEmpty
+                        suffixIcon: _typed.isEmpty
                             ? null
                             : IconButton(icon: Icon(Icons.close_rounded, color: c.muted), onPressed: () => _setQuery('')),
                         contentPadding: const EdgeInsets.symmetric(vertical: 14),
