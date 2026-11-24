@@ -24,9 +24,18 @@ def normalize(text: str) -> str:
     return t.replace("ى", "ي").replace("ة", "ه")
 
 
+def ensure_schema(c: sqlite3.Connection) -> None:
+    """Older databases get the `is_dup` column (0 = real product, 1 = test duplicate) automatically."""
+    cols = {r[1] for r in c.execute("PRAGMA table_info(products)")}
+    if cols and "is_dup" not in cols:
+        c.execute("ALTER TABLE products ADD COLUMN is_dup INTEGER DEFAULT 0")
+        c.commit()
+
+
 def connect(path: str | None = None) -> sqlite3.Connection:
     c = sqlite3.connect(path or DB_PATH)
     c.row_factory = sqlite3.Row
+    ensure_schema(c)
     return c
 
 
@@ -62,7 +71,7 @@ def by_ids(c, ids: str, base: str) -> dict:
 
 
 def query_products(c, base, category=None, sub=None, q=None, featured=None, sort="popular", offers=0,
-                   min_price=None, max_price=None, min_rating=0.0, page=1, page_size=24) -> dict:
+                   min_price=None, max_price=None, min_rating=0.0, page=1, page_size=24, real_only=0) -> dict:
     page, page_size = max(1, page), max(1, min(page_size, MAX_PAGE_SIZE))
     where, args = [], []
     if category:
@@ -76,6 +85,8 @@ def query_products(c, base, category=None, sub=None, q=None, featured=None, sort
         where.append("old_price > price AND in_stock = 1")
     elif featured == "recommended":
         where.append("in_stock = 1")
+    if featured or real_only:  # curated lists and home rows never show test duplicates
+        where.append("is_dup = 0")
     if offers:
         where.append("old_price > price")
     if min_rating:
@@ -99,7 +110,7 @@ def query_products(c, base, category=None, sub=None, q=None, featured=None, sort
     else:
         order = SORTS.get(sort, SORTS["popular"])
     rows = c.execute(
-        f"SELECT * FROM products WHERE {full} ORDER BY {order}, id LIMIT ? OFFSET ?",
+        f"SELECT * FROM products WHERE {full} ORDER BY is_dup ASC, {order}, id LIMIT ? OFFSET ?",  # real products always first
         args + price_args + [page_size, (page - 1) * page_size],
     ).fetchall()
     return {

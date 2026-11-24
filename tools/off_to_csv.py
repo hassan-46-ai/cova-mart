@@ -13,6 +13,13 @@
 * PRICES are not in either database. `price` is empty, or ESTIMATED with --estimate-prices. Put your real prices in
   (match on `barcode`) before going live. Rows without a price are skipped by server/load_data.py.
 * --download saves each photo to server/images/<barcode>.jpg so your server serves them itself.
+* BEST QUALITY, FULLY AUTOMATIC (no photos or barcodes needed from you):
+      python3 tools/off_to_csv.py --country egypt,saudi-arabia,united-arab-emirates --limit 1500 --cutout --estimate-prices --fresh
+  It downloads the FULL-RESOLUTION original of each front photo (not the 400 px preview), REJECTS tiny / blurry / odd
+  photos (those products are dropped, so only good-looking ones stay), removes the background with AI and saves a clean
+  800x800 transparent WebP per product. Needs:  pip install "rembg[cpu]" pillow requests   (a ~170 MB model downloads once).
+  About 3-6 seconds per product on a normal PC: 1500 products take a couple of hours - leave it running; Ctrl+C or a
+  network drop is safe, run the same command again to continue.
 * Arabic names are rarely available: `name_ar` copies the English name when missing - translate that column.
 * Categories come from the database's tags first, then from words in the product name (--no-name-rules turns that off).
   Skim the CSV: remove wrong rows. Credit "Open Food Facts contributors" is in the app's About dialog.
@@ -20,6 +27,7 @@
 """
 import argparse
 import csv
+import io
 import json
 import re
 import sys
@@ -28,8 +36,10 @@ from collections import Counter
 from pathlib import Path
 
 import requests
+from PIL import Image, ImageFilter, ImageOps, ImageStat
 
 from catalog_meta import ROOT, h, money_round
+from make_packshots import trim_and_center
 
 SOURCES = {"food": "https://world.openfoodfacts.org", "beauty": "https://world.openbeautyfacts.org"}
 BASE = SOURCES["food"]
@@ -245,6 +255,78 @@ def download(url, code):
     return url
 
 
+def fetch_bytes(url, tries=4):
+    """Image bytes, None if the file does not exist. Network trouble is retried, then raised (progress is saved)."""
+    for attempt in range(tries):
+        try:
+            r = requests.get(url, headers=UA, timeout=60)
+            if r.status_code == 404:
+                return None
+            r.raise_for_status()
+            return r.content
+        except requests.RequestException as e:
+            if attempt == tries - 1:
+                raise NetworkDown(str(e))
+            time.sleep(5 * (attempt + 1))
+    return None
+
+
+_LAPLACIAN = ImageFilter.Kernel((3, 3), [0, 1, 0, 1, -4, 1, 0, 1, 0], scale=1, offset=128)
+
+
+def photo_problem(img, min_side, min_sharp):
+    """Why this photo is not good enough (None = good)."""
+    w, h_ = img.size
+    if min(w, h_) < min_side:
+        return "small"
+    if max(w, h_) / min(w, h_) > 3:
+        return "odd-shape"
+    g = img.convert("L").resize((512, 512), Image.LANCZOS)
+    sharp = ImageStat.Stat(g.filter(_LAPLACIAN)).var[0]  # fine-detail energy: blur makes it collapse
+    return "blurry" if sharp < min_sharp else None
+
+
+def make_photo(url, code, args, session, stats):
+    """Full-resolution original -> quality gate -> background removed -> 800x800 transparent WebP. Returns file name."""
+    target = IMAGES / (f"{code}.webp" if args.cutout else f"{code}.jpg")
+    if target.exists():
+        return target.name
+    full = re.sub(r"\.(?:100|200|400)\.jpg$", ".full.jpg", url)  # OFF keeps the original upload as ".full.jpg"
+    data = None
+    for candidate in dict.fromkeys([full, url]):
+        data = fetch_bytes(candidate)
+        if data:
+            break
+    if not data:
+        stats["no photo file"] += 1
+        return None
+    try:
+        img = ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert("RGB")
+    except Exception:
+        stats["unreadable"] += 1
+        return None
+    problem = photo_problem(img, args.min_side, args.min_sharp)
+    if problem and not args.keep_low_quality:
+        stats[problem] += 1
+        return None
+    IMAGES.mkdir(parents=True, exist_ok=True)
+    if not args.cutout:
+        img.thumbnail((1000, 1000))
+        img.save(target, quality=88)
+        return target.name
+    img.thumbnail((1600, 1600))
+    from rembg import remove
+    cut = remove(img, session=session)
+    alpha = cut.getchannel("A").point(lambda a: 255 if a > 16 else 0)
+    if sum(alpha.getdata()) / 255 < 0.10 * cut.width * cut.height:  # the AI removed (almost) everything
+        stats["cut-out failed"] += 1
+        return None
+    result = trim_and_center(cut, 800)
+    result.save(target, "WEBP", quality=88, method=6)
+    time.sleep(0.2)
+    return target.name
+
+
 COLS = ["sku", "category", "sub", "name_en", "name_ar", "price", "old_price", "unit", "barcode", "brand", "image", "in_stock"]
 
 
@@ -265,6 +347,11 @@ def main():
     ap.add_argument("--cap", type=int, default=0, help="max products per Cova category (0 = no cap)")
     ap.add_argument("--download", action="store_true", help="save photos to server/images/ (recommended)")
     ap.add_argument("--estimate-prices", action="store_true", help="fill ESTIMATED prices (EGP) - replace before launch")
+    ap.add_argument("--cutout", action="store_true", help="BEST: full-res photo + quality filter + background removal -> <barcode>.webp")
+    ap.add_argument("--hires", action="store_true", help="full-resolution originals (implied by --cutout)")
+    ap.add_argument("--min-side", type=int, default=500, help="reject photos smaller than this many pixels (default 500)")
+    ap.add_argument("--min-sharp", type=float, default=100, help="reject blurry photos: sharp photos score ~300-600+, blurry ones <100 (lower = more permissive, 0 = off)")
+    ap.add_argument("--keep-low-quality", action="store_true", help="keep products whose photo failed the quality check")
     ap.add_argument("--no-name-rules", action="store_true", help="map categories from database tags only")
     ap.add_argument("--fresh", action="store_true", help="ignore a previous run and start over")
     ap.add_argument("--out", default="products_off.csv")
@@ -273,14 +360,23 @@ def main():
 
     out = Path(args.out)
     state_file = Path(str(out) + ".state.json")
-    rows, state = [], {"pages": {}, "done": []}
+    rows, state = [], {"pages": {}, "done": [], "rejected": []}
     if out.exists() and not args.fresh:
         with open(out, encoding="utf-8-sig", newline="") as f:
             rows = list(csv.DictReader(f))
         if state_file.exists():
             state = json.loads(state_file.read_text(encoding="utf-8"))
         print(f"Resuming: {len(rows)} products already in {out}")
-    seen = {r["sku"] for r in rows}
+    state.setdefault("rejected", [])
+    seen = {r["sku"] for r in rows} | set(state["rejected"])
+    stats = Counter()
+    session = None
+    if args.cutout:
+        try:
+            from rembg import new_session
+        except ImportError:
+            sys.exit('Install the background remover first:  pip install "rembg[cpu]" pillow requests')
+        session = new_session("isnet-general-use")
     per_cat = Counter(r["category"] for r in rows)
     unmapped, skipped = Counter(), 0
 
@@ -319,7 +415,18 @@ def main():
                     cat, sub = mapped
                     if args.cap and per_cat[cat] >= args.cap:
                         continue
-                    if args.download:
+                    if args.cutout or args.hires:
+                        try:
+                            image = make_photo(image, code, args, session, stats)
+                        except NetworkDown as e:
+                            save(out, rows, state)
+                            sys.exit(f"\\nNo internet connection ({e}).\\nSaved {len(rows)} products. Run the SAME command again to continue.")
+                        if not image:
+                            state["rejected"].append(code)
+                            seen.add(code)
+                            skipped += 1
+                            continue
+                    elif args.download:
                         image = download(image, code)
                         if not image:
                             skipped += 1
@@ -349,6 +456,8 @@ def main():
 
     save(out, rows, state)
     print(f"\n{len(rows)} products -> {out}   per category: {dict(per_cat)}")
+    if stats:
+        print("Photos rejected / failed:", dict(stats), "(those products were left out; use --keep-low-quality to keep them)")
     if unmapped:
         print("Frequent categories I could not map (add them to RULES in this file to get more products):")
         for tag, n in unmapped.most_common(10):

@@ -1,11 +1,11 @@
 import 'dart:convert';
 
-import 'package:cova_mart/data/models/product_filter.dart';
 import 'package:http/http.dart' as http;
 
 import '../../core/config/app_config.dart';
 import '../models/page_result.dart';
 import '../models/product.dart';
+import '../models/product_filter.dart';
 import '../models/product_query.dart';
 import 'product_repository.dart';
 
@@ -45,6 +45,7 @@ class ApiProductRepository implements ProductRepository {
       if (query.sub != null) 'sub': query.sub!,
       if (text.isNotEmpty) 'q': text,
       if (query.featured != null) 'featured': query.featured!.name,
+      if (query.realOnly) 'real_only': '1',
       if (f.onlyOffers) 'offers': '1',
       if (f.minRating > 0) 'min_rating': '${f.minRating}',
       if (f.priceRange != null) 'min_price': '${f.priceRange!.start}',

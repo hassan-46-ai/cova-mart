@@ -22,7 +22,7 @@ DROP TABLE IF EXISTS products;
 CREATE TABLE products (
   id TEXT PRIMARY KEY, category TEXT, sub TEXT, name_en TEXT, name_ar TEXT,
   price REAL, old_price REAL, discount_pct REAL, unit TEXT, rating REAL, reviews INTEGER,
-  in_stock INTEGER, image_url TEXT, barcode TEXT, brand TEXT, search_text TEXT
+  in_stock INTEGER, image_url TEXT, barcode TEXT, brand TEXT, search_text TEXT, is_dup INTEGER DEFAULT 0
 );
 CREATE INDEX ix_cat ON products(category, sub);
 CREATE INDEX ix_price ON products(price);
@@ -83,7 +83,8 @@ def main():
     db = sqlite3.connect(DB_PATH)
     db.executescript(SCHEMA)
     db.executemany(
-        "INSERT INTO products VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+        "INSERT INTO products (id, category, sub, name_en, name_ar, price, old_price, discount_pct, unit, rating, reviews,"
+        " in_stock, image_url, barcode, brand, search_text) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
         [(r["id"], r["cat"], r["sub"], r["en"], r["ar"], r["price"], r.get("old") or 0,
           ((r["old"] - r["price"]) / r["old"] * 100) if r.get("old") else 0, r["unit"], r["rating"], r["reviews"],
           1 if r.get("stock", True) else 0, r.get("image") or None, r.get("barcode", ""), r.get("brand", ""),

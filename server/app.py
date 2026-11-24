@@ -34,8 +34,17 @@ def _base(request: Request) -> str:
 
 
 @app.get("/health")
-def health():
-    return {"ok": True}
+def health(request: Request):
+    """Open http://<server>:8000/health in a browser to check the server, the database and the photos."""
+    with common.connect() as c:
+        total = c.execute("SELECT COUNT(*) FROM products").fetchone()[0]
+        dups = c.execute("SELECT COUNT(*) FROM products WHERE is_dup = 1").fetchone()[0]
+        sample = c.execute("SELECT image_url FROM products WHERE image_url IS NOT NULL AND is_dup = 0 LIMIT 1").fetchone()
+    files = len([f for f in IMAGES.iterdir() if f.is_file() and f.name != ".gitkeep"])
+    return {
+        "ok": True, "products": total, "test_duplicates": dups, "image_files_on_disk": files,
+        "sample_image": common.image_url(sample[0], _base(request)) if sample else None,
+    }
 
 
 @app.get("/counts")
@@ -60,11 +69,12 @@ def products(
     featured: str | None = None, sort: str = "popular", offers: int = 0,
     min_price: float | None = None, max_price: float | None = None, min_rating: float = 0,
     page: int = Query(1, ge=1), page_size: int = Query(24, ge=1, le=common.MAX_PAGE_SIZE),
-    ids: str | None = None,
+    ids: str | None = None, real_only: int = 0,
 ):
     with common.connect() as c:
         if ids:
             return common.by_ids(c, ids, _base(request))
         return common.query_products(
             c, _base(request), category=category, sub=sub, q=q, featured=featured, sort=sort, offers=offers,
-            min_price=min_price, max_price=max_price, min_rating=min_rating, page=page, page_size=page_size)
+            min_price=min_price, max_price=max_price, min_rating=min_rating, page=page, page_size=page_size,
+            real_only=real_only)

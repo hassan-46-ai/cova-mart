@@ -18,6 +18,9 @@ final productRepositoryProvider = Provider<ProductRepository>(
   (ref) => throw UnimplementedError('productRepositoryProvider must be overridden'),
 );
 
+/// True when the app runs on the bundled demo (no product server found).
+final demoModeProvider = Provider<bool>((ref) => false);
+
 final categoriesProvider = Provider<List<Category>>(
   (ref) => throw UnimplementedError('categoriesProvider must be overridden'),
 );

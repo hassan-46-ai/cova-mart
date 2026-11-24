@@ -6,7 +6,14 @@ enum Featured { recommended, deals }
 /// What to show: a category / sub-category / search text / curated list, plus sort & filters.
 /// Value-equal, so it can key a provider: a different query = a new, empty page 1.
 class ProductQuery {
-  const ProductQuery({this.category, this.sub, this.q, this.featured, this.filter = const ProductFilter()});
+  const ProductQuery({
+    this.category,
+    this.sub,
+    this.q,
+    this.featured,
+    this.filter = const ProductFilter(),
+    this.realOnly = false,
+  });
 
   /// Screen ids from the UI: a real category id, or `deals`, `recommended`, `all`.
   factory ProductQuery.forScreen(String id, {String? sub, ProductFilter filter = const ProductFilter()}) {
@@ -22,8 +29,8 @@ class ProductQuery {
     }
   }
 
-  static const recommended = ProductQuery(featured: Featured.recommended);
-  static const deals = ProductQuery(featured: Featured.deals);
+  static const recommended = ProductQuery(featured: Featured.recommended, realOnly: true);
+  static const deals = ProductQuery(featured: Featured.deals, realOnly: true);
 
   final String? category;
   final String? sub;
@@ -31,8 +38,13 @@ class ProductQuery {
   final Featured? featured;
   final ProductFilter filter;
 
-  ProductQuery withFilter(ProductFilter f) => ProductQuery(category: category, sub: sub, q: q, featured: featured, filter: f);
-  ProductQuery withSub(String? s) => ProductQuery(category: category, sub: s, q: q, featured: featured, filter: filter);
+  /// Skip test duplicates (used by Home rows). The server lists real products first anyway.
+  final bool realOnly;
+
+  ProductQuery withFilter(ProductFilter f) =>
+      ProductQuery(category: category, sub: sub, q: q, featured: featured, filter: f, realOnly: realOnly);
+  ProductQuery withSub(String? s) =>
+      ProductQuery(category: category, sub: s, q: q, featured: featured, filter: filter, realOnly: realOnly);
 
   @override
   bool operator ==(Object other) =>
@@ -41,8 +53,9 @@ class ProductQuery {
       other.sub == sub &&
       other.q == q &&
       other.featured == featured &&
-      other.filter == filter;
+      other.filter == filter &&
+      other.realOnly == realOnly;
 
   @override
-  int get hashCode => Object.hash(category, sub, q, featured, filter);
+  int get hashCode => Object.hash(category, sub, q, featured, filter, realOnly);
 }

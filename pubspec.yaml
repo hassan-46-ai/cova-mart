@@ -1,8 +1,7 @@
 name: cova_mart
 description: Cova Mart - your neighbourhood mart, delivered.
 publish_to: 'none'
-version: 1.0.0+1
-
+version: 2.0.0+2
 environment:
   sdk: '>=3.4.0 <4.0.0'
 
@@ -38,6 +37,7 @@ flutter:
     - assets/images/
     - assets/data/
     - assets/categories/
+    - assets/products/
 
 flutter_launcher_icons:
   android: true

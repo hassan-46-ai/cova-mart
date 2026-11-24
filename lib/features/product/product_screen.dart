@@ -39,7 +39,7 @@ class _ProductScreenState extends ConsumerState<ProductScreen> {
   bool _added = false;
 
   void _addToCart(Product product) {
-    ref.read(cartProvider.notifier).add(product.id as Product, qty: _qty);
+    ref.read(cartProvider.notifier).add(product, qty: _qty);
     HapticFeedback.mediumImpact();
     setState(() => _added = true);
     showCovaSnack(
@@ -54,7 +54,7 @@ class _ProductScreenState extends ConsumerState<ProductScreen> {
   }
 
   void _buyNow(Product product) {
-    ref.read(cartProvider.notifier).add(product.id as Product, qty: _qty);
+    ref.read(cartProvider.notifier).add(product, qty: _qty);
     context.push('/checkout');
   }
 

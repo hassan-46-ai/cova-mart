@@ -75,6 +75,7 @@ class Product {
         rating: (r[8] as num) / 10,
         reviews: (r[9] as num).toInt(),
         inStock: r[10] == 1,
+        imageUrl: r.length > 11 ? r[11] as String? : null,
       );
 
   final String id;
@@ -90,13 +91,31 @@ class Product {
   final bool inStock;
   final String? imageUrl;
 
-  /// Photo URL from the product server ('' when the product has no photo yet).
-  String get image => imageUrl ?? '';
+  /// Bundled asset path for offline photos (or a URL for optional API mode).
+  String get image {
+    final savedPath = imageUrl?.trim() ?? '';
 
+    if (savedPath.isNotEmpty) {
+      return savedPath;
+    }
+
+    return 'assets/products/$id.jpg';
+  }
+  bool get hasImage {
+    final savedPath = imageUrl?.trim() ?? '';
+
+    if (savedPath.isNotEmpty) {
+      return true;
+    }
+
+    return id.startsWith('tb') ||
+        id == 'p00236' ||
+        id == 'p00246';
+  }
   bool get hasDiscount => oldPrice != null && oldPrice! > price;
   int get discountPercent => hasDiscount ? (((oldPrice! - price) / oldPrice!) * 100).round() : 0;
 
   String get unitAr => localizeUnit(unitEn);
-  String name(String lang) => lang == 'ar' ? nameAr : nameEn;
+  String name(String lang) => lang == 'ar' && nameAr.trim().isNotEmpty ? nameAr : nameEn;
   String unit(String lang) => lang == 'ar' ? unitAr : unitEn;
 }

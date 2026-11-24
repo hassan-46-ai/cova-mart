@@ -70,14 +70,14 @@ class HomeScreen extends ConsumerWidget {
             SliverToBoxAdapter(
               child: AsyncProductRail(
                 title: l10n.coffeeCorner,
-                query: const ProductQuery(category: 'coffee'),
+                query: const ProductQuery(category: 'coffee', realOnly: true),
                 onSeeAll: () => context.push('/category/coffee'),
               ),
             ),
             SliverToBoxAdapter(
               child: AsyncProductRail(
                 title: l10n.freshToday,
-                query: const ProductQuery(category: 'produce'),
+                query: const ProductQuery(category: 'produce', realOnly: true),
                 onSeeAll: () => context.push('/category/produce'),
               ),
             ),

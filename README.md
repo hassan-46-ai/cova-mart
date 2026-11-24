@@ -28,21 +28,92 @@ flutter run
 <string>Cova Mart uses your location to set the delivery address.</string>
 ```
 
-## Product photos (200 products)
-Photos are **not bundled** (they must be downloaded on a computer with internet). Until they exist each
-product shows a neutral tile. Then:
+## Products: fetched page by page from a server
+The app **never loads the whole catalogue**. Lists (category, search, deals, "all products") show **24 products per page**
+with a page bar (‹ 1 … 4 5 6 … 25 ›); opening another page fetches it and **drops the previous one** (nothing piles up in
+memory). The home screen loads each row (recommended, deals, coffee, produce) by itself with a small request, the
+product page loads by id when needed, and the cart / favourites keep their own copy of the products so they open
+instantly and work offline (prices are refreshed from the server when you open the cart and before placing an order).
 
+* **No server configured** → the app runs on a small bundled demo (400 products) so you can try it right away.
+* **Server configured** (`--dart-define=API_BASE_URL=https://api.yourdomain.com`) → everything comes from your server.
+
+### The server (`server/`)
+FastAPI + SQLite, one small file each: `app.py` (API), `common.py` (queries), `load_data.py` (CSV -> database).
 ```bash
-pip install requests pillow
-python3 tools/fetch_product_images.py        # no account/key needed (Wikimedia Commons)
+cd server
+pip install -r requirements.txt
+python load_data.py --demo 5000        # generic demo data, to test paging with 5000 products
+# or with YOUR data:  python load_data.py my_products.csv
+uvicorn app:app --host 0.0.0.0 --port 8000      # http://localhost:8000/docs shows the API
 ```
-For nicer stock photos, get a free key at https://www.pexels.com/api/new/ and run
-`PEXELS_API_KEY=your_key python3 tools/fetch_product_images.py` (PowerShell: `$env:PEXELS_API_KEY="your_key"`).
-Photos are saved as `assets/products/p001.jpg` … `p200.jpg`. **Review them**: search can pick a wrong item.
-Fix one by adding `"p042": "better search words"` to `tools/image_overrides.json`, deleting that jpg and
-re-running, or drop your own 600×600 photo in with the same name. Credits/licences: `tools/image_credits.csv`.
-Fully restart the app after adding photos (hot reload does not see new assets).
-Prices are placeholders (EGP): edit `tools/build_catalog.py` and run it again.
+Run the app against it: `flutter run --dart-define=API_BASE_URL=http://10.0.2.2:8000` (Android emulator),
+`http://localhost:8000` (Chrome), or `http://<your-PC-ip>:8000` (real phone, same Wi-Fi).
+Plain `http` is blocked on Android by default: for development add `android:usesCleartextTraffic="true"` to the
+`<application>` tag in AndroidManifest.xml; in production use `https`.
+Deploy anywhere that runs Python or Docker (Render, Railway, Fly.io, a VPS): upload `app.py`, `common.py`,
+`cova.db`, `images/` (a `Dockerfile` is included).
+
+### Where the real products and photos come from
+Talabat / Spinneys / other shops' catalogues and photos belong to them and to the brands: don't scrape or copy them.
+Legitimate sources that give you **products and photos together**:
+1. **Your suppliers / distributors**: they give retailers a price list with barcodes + a packshot library. Best option.
+2. **Open Food Facts + Open Beauty Facts** (open databases with real front-of-pack photos, free with credit; the credit is
+   already in the app's About dialog). Run on your PC (needs internet; takes a while because they allow ~10 requests/minute):
+   ```bash
+   pip install requests
+   python tools/off_to_csv.py --country egypt,saudi-arabia,united-arab-emirates,jordan,lebanon,kuwait --limit 4000 --download --estimate-prices --out products_off.csv
+   python tools/off_to_csv.py --source beauty --country egypt,saudi-arabia,united-arab-emirates --download --estimate-prices --out products_off.csv
+   python server/load_data.py products_off.csv
+   ```
+   * **Resumable**: progress is saved after every page. If the internet drops, run the SAME command again and it continues
+     (it waits and retries by itself first). `--fresh` starts over (photos already downloaded are reused).
+   * The second command adds **Personal Care** (shampoo, soap, toothpaste...) into the same CSV. Nothing open exists for
+     cleaning products: categories with no products are hidden in the app automatically (and empty sub-categories too).
+   * Egypt alone has only about 1,000 products in Open Food Facts, and not all have a photo; neighbouring countries add the
+     same regional brands. `--cap 400` limits products per category.
+   * Categories come from the database tags, then from words in the product name. Skim the CSV and delete wrong rows.
+   * `--download` saves photos to `server/images/<barcode>.jpg`; if a photo download keeps failing the row keeps OFF's photo
+     URL instead (the app shows both).
+   * **Prices are not in these databases.** `--estimate-prices` fills made-up placeholders to test; before launch put your
+     real prices in the `price` column (match on `barcode`). Rows without a price are skipped by the loader.
+   * Arabic names are rarely available: `name_ar` copies the English name when missing: translate that column.
+   * It prints the categories it could not map; add them to `RULES` / `NAME_RULES` in the script to get more products.
+   * `tools/sample_off_products.csv` is one real record in the exact format.
+3. **Your own photos** (phone + white sheet) in `server/images/`, file name in the CSV `image` column.
+
+CSV format: `tools/products_template.csv` (`image` = https URL or a file name inside `server/images/`).
+
+## Packshots: good, background-free product photos
+The app shows each product whole, centred on a clean light tile, so **transparent packshots** look best.
+`tools/make_packshots.py` turns any photo into one (background removed, centred, 800 px WebP, ~30 KB):
+```bash
+pip install "rembg[cpu]" pillow
+python tools/make_packshots.py photos/ --update-csv products_off.csv --preview
+```
+Photos must be named by barcode/SKU (`6223000123456.jpg`). Photos come from (1) your **suppliers/brands** (they give
+retailers packshot folders: best quality), (2) your **own photos** (phone on a stand, product on a white sheet, daylight,
+straight-on, ~15 s per product), (3) Open Food Facts as a stop-gap (only 400 px, so cut-outs stay soft).
+`--update-csv` points the CSV's `image` column at the new files; copy nothing else: the server already serves
+`server/images/`. See the header of the script for the shooting tips.
+
+## Run the app with photos (check this first if photos do not show)
+1. Start the server: `cd server`, `uvicorn app:app --host 0.0.0.0 --port 8000`. Open **http://localhost:8000/health** in a
+   browser: it must show your product count and `image_file_on_disk`; open the `sample_image` link, you must see a photo.
+2. Run the app. In a **debug run** (green Run button in Android Studio) the app finds the server by itself
+   (`localhost:8000`, or `10.0.2.2:8000` on the Android emulator). If it cannot, a red **DEMO · NO SERVER** corner banner
+   appears: that is the bundled demo, which has **no photos**. On a real phone use
+   `--dart-define=API_BASE_URL=http://<your-PC-ip>:8000` (Android Studio: Run > Edit Configurations > Additional run args).
+3. A photo that fails to load is logged in the console as `Cova: photo failed to load: <url> -> <error>`.
+
+## Testing with a big catalogue (test duplicates)
+```bash
+cd server
+python pad_test_products.py --count 1000      # +1000 look-alike products (name slightly changed, same photo)
+python pad_test_products.py --remove          # delete them when real data is ready
+```
+The server always lists **real products first** in every category, search and filter, and never shows duplicates in Home
+rows or Recommended / Hot deals. Safe to run again.
 
 ## Order notifications (setup required once)
 The app schedules "preparing", "on the way" and "delivered" notifications when an order is placed (they also
@@ -122,7 +193,8 @@ lib/
   data/        models, services (OSM geocoding, GPS, storage), repositories
   features/    splash, onboarding, auth, home, categories (+filters), product, search,
                favorites, cart, checkout, orders (+tracking), map (picker + addresses), profile, shell
-tools/         catalogue generator, photo downloader, localisation generator
+server/        product API (FastAPI + SQLite) + data loader
+tools/         demo catalogue, Open Food Facts -> CSV, category art, localisation generator
 ```
 State: Riverpod · Navigation: go_router · Storage: shared_preferences.
 
