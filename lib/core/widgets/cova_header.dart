@@ -11,21 +11,20 @@ class CovaHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final c = context.colors;
     final top = MediaQuery.paddingOf(context).top;
     return Container(
       width: double.infinity,
       padding: EdgeInsets.fromLTRB(20, top + 14, 20, bottomPadding),
       decoration: BoxDecoration(
         borderRadius: const BorderRadius.vertical(bottom: Radius.circular(34)),
-        gradient: RadialGradient(
-          center: const AlignmentDirectional(0.95, -1.1),
-          radius: 1.3,
-          colors: [AppColors.cyan.withAlpha(55), c.header],
+        gradient: LinearGradient(
+          begin: AlignmentDirectional.topStart,
+          end: AlignmentDirectional.bottomEnd,
+          colors: const [AppColors.teal, Color(0xFF0A0C0C)],
         ),
       ),
       child: DefaultTextStyle.merge(
-        style: TextStyle(color: c.onHeader),
+        style: const TextStyle(color: Colors.white),
         child: child,
       ),
     );

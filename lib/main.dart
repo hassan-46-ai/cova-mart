@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app.dart';
+import 'core/lifecycle/session_marker.dart';
 import 'core/notifications/notification_service.dart';
 import 'core/providers/app_providers.dart';
 import 'data/models/catalog.dart';
@@ -14,15 +15,24 @@ import 'data/repositories/local_product_repository.dart';
 /// No localhost, API server, or network connection is needed for products.
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
 
-  final prefs = await SharedPreferences.getInstance();
-  final categories = await loadCategories();
-  final catalog = await Catalog.load();
-  final repository = LocalProductRepository(catalog);
+  // Smaller decoded-image cache (default 100 MB / 1000 images): less memory
+  // means Android is less likely to kill the app while it is in the background.
+  final imageCache = PaintingBinding.instance.imageCache;
+  imageCache.maximumSizeBytes = 64 << 20;
+  imageCache.maximumSize = 400;
 
+  // Cold start: these are independent, so run them at the same time instead of
+  // one after another (startup now costs the slowest one, not the sum).
   final notifications = NotificationService();
-  await notifications.init();
+  final (_, prefs, categories, catalog, _) = await (
+    SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]),
+    SharedPreferences.getInstance(),
+    loadCategories(),
+    Catalog.load(),
+    notifications.init(),
+  ).wait;
+  final repository = LocalProductRepository(catalog);
 
   runApp(
     ProviderScope(
@@ -36,4 +46,7 @@ Future<void> main() async {
       child: const CovaApp(),
     ),
   );
+
+  // Not needed for the first frame.
+  SessionMarker.init();
 }

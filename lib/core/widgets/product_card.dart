@@ -58,7 +58,7 @@ class DiscountBadge extends StatelessWidget {
       decoration: BoxDecoration(color: AppColors.cyan, borderRadius: BorderRadius.circular(999)),
       child: Text(
         '-$percent%',
-        style: TextStyle(color: AppColors.black, fontWeight: FontWeight.w800, fontSize: large ? 13 : 11),
+        style: TextStyle(color: AppColors.onCyan, fontWeight: FontWeight.w800, fontSize: large ? 13 : 11),
       ),
     );
   }
@@ -82,7 +82,7 @@ class FavoriteButton extends ConsumerWidget {
       child: Container(
         width: size,
         height: size,
-        decoration: BoxDecoration(shape: BoxShape.circle, color: c.card.withAlpha(225)),
+        decoration: const BoxDecoration(shape: BoxShape.circle, color: Color(0xFF2C3030)),
         child: AnimatedSwitcher(
           duration: const Duration(milliseconds: 220),
           transitionBuilder: (child, anim) => ScaleTransition(scale: anim, child: child),
@@ -90,7 +90,7 @@ class FavoriteButton extends ConsumerWidget {
             fav ? Icons.favorite_rounded : Icons.favorite_border_rounded,
             key: ValueKey(fav),
             size: size * 0.55,
-            color: fav ? AppColors.danger : c.text,
+            color: fav ? AppColors.danger : Colors.white,
           ),
         ),
       ),
@@ -205,8 +205,8 @@ class ProductCard extends ConsumerWidget {
                       ),
                     ),
                   if (product.hasDiscount)
-                    PositionedDirectional(top: 10, start: 10, child: DiscountBadge(percent: product.discountPercent)),
-                  PositionedDirectional(top: 8, end: 8, child: FavoriteButton(product: product)),
+                    PositionedDirectional(top: 10, end: 10, child: DiscountBadge(percent: product.discountPercent)),
+                  PositionedDirectional(top: 8, start: 8, child: FavoriteButton(product: product)),
                 ],
               ),
             ),

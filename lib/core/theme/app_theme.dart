@@ -15,9 +15,9 @@ abstract final class AppTheme {
     final scheme = ColorScheme(
       brightness: brightness,
       primary: isLight ? AppColors.black : AppColors.cyan,
-      onPrimary: isLight ? AppColors.white : AppColors.black,
+      onPrimary: isLight ? AppColors.white : AppColors.onCyan,
       secondary: AppColors.cyan,
-      onSecondary: AppColors.black,
+      onSecondary: AppColors.onCyan,
       error: AppColors.danger,
       onError: AppColors.white,
       surface: c.card,
@@ -30,7 +30,7 @@ abstract final class AppTheme {
         : GoogleFonts.manropeTextTheme(base.textTheme);
     final textTheme = fontTheme.apply(bodyColor: c.text, displayColor: c.text);
 
-    final buttonShape = RoundedRectangleBorder(borderRadius: BorderRadius.circular(18));
+    final buttonShape = RoundedRectangleBorder(borderRadius: BorderRadius.circular(16));
     final buttonText = textTheme.titleMedium!.copyWith(fontWeight: FontWeight.w700);
 
     return base.copyWith(

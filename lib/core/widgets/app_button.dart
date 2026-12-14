@@ -62,7 +62,7 @@ class AppButton extends StatelessWidget {
         : FilledButton(
             onPressed: handler,
             style: onDark
-                ? FilledButton.styleFrom(backgroundColor: AppColors.cyan, foregroundColor: AppColors.black)
+                ? FilledButton.styleFrom(backgroundColor: AppColors.cyan, foregroundColor: AppColors.onCyan)
                 : null,
             child: child,
           );

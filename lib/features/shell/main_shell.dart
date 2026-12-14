@@ -52,7 +52,7 @@ class CovaBottomBar extends StatelessWidget {
               color: c.card,
               borderRadius: BorderRadius.circular(30),
               border: Border.all(color: c.line),
-              boxShadow: [BoxShadow(color: Colors.black.withAlpha(20), blurRadius: 24, offset: const Offset(0, 8))],
+              boxShadow: [BoxShadow(color: Colors.black.withAlpha(20), blurRadius: 12, offset: const Offset(0, 4))],
             ),
             child: Row(
               children: [
@@ -128,7 +128,7 @@ class _NavItem extends StatelessWidget {
                   shape: BoxShape.circle,
                   color: c.fab,
                   border: Border.all(color: c.card, width: 5),
-                  boxShadow: [BoxShadow(color: AppColors.cyan.withAlpha(70), blurRadius: 20, offset: const Offset(0, 6))],
+                  boxShadow: [BoxShadow(color: AppColors.cyan.withAlpha(70), blurRadius: 12, offset: const Offset(0, 4))],
                 ),
                 child: Icon(activeIcon, size: 25, color: c.onFab),
               ),

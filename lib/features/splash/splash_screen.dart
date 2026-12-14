@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../core/l10n/app_localizations.dart';
+import '../../core/lifecycle/session_marker.dart';
 import '../../core/providers/app_providers.dart';
 import '../../core/providers/settings_controller.dart';
 import '../../core/router/route_memory.dart';
@@ -21,12 +22,26 @@ class SplashScreen extends ConsumerStatefulWidget {
 }
 
 class _SplashScreenState extends ConsumerState<SplashScreen> {
-  static const _duration = Duration(milliseconds: 2400);
+  // Was 2400 ms. The data is already loaded before this screen appears, so the
+  // rest of the time was pure waiting.
+  static const _duration = Duration(milliseconds: 1500);
 
   @override
   void initState() {
     super.initState();
-    Future<void>.delayed(_duration, _goNext);
+    _start();
+  }
+
+  Future<void> _start() async {
+    final clock = Stopwatch()..start();
+    // After Android destroyed the app in the background there is nothing to
+    // introduce: go straight back to where the user was.
+    final restored = await SessionMarker.wasRestored;
+    if (!restored) {
+      final left = _duration - clock.elapsed;
+      if (!left.isNegative) await Future<void>.delayed(left);
+    }
+    _goNext();
   }
 
   void _goNext() {

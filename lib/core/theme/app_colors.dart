@@ -2,7 +2,12 @@ import 'package:flutter/material.dart';
 
 /// Cova brand palette: electric cyan on black.
 abstract final class AppColors {
-  static const cyan = Color(0xFF38FFF8);
+  static const cyan = Color(0xFF2CF0F0); // website accent
+  static const teal = Color(0xFF113C3E); // website header gradient start
+  static const heroDeep = Color(0xFF163F4B); // website hero gradient
+  static const heroMid = Color(0xFF0C6268);
+  static const heroBright = Color(0xFF1FBFB7);
+  static const onCyan = Color(0xFF062B2F); // text on cyan buttons
   static const black = Color(0xFF000000);
   static const white = Color(0xFFFFFFFF);
   static const star = Color(0xFFFFC83D);
@@ -46,9 +51,9 @@ class CovaColors extends ThemeExtension<CovaColors> {
     background: Color(0xFFF6F8F9),
     card: Color(0xFFFFFFFF),
     cardAlt: Color(0xFFEFF2F4),
-    header: Color(0xFF000000),
+    header: Color(0xFF0A0C0C),
     onHeader: Color(0xFFFFFFFF),
-    text: Color(0xFF0A0B0C),
+    text: Color(0xFF0A0C0C),
     muted: Color(0xFF737B84),
     line: Color(0xFFE3E7EA),
     accent: AppColors.cyan,
@@ -58,18 +63,18 @@ class CovaColors extends ThemeExtension<CovaColors> {
   );
 
   static const dark = CovaColors(
-    background: Color(0xFF080909),
-    card: Color(0xFF141617),
-    cardAlt: Color(0xFF1D2022),
-    header: Color(0xFF000000),
+    background: Color(0xFF0A0C0C),
+    card: Color(0xFF151719),
+    cardAlt: Color(0xFF1A1F20),
+    header: Color(0xFF0A0C0C),
     onHeader: Color(0xFFFFFFFF),
     text: Color(0xFFF4F7F8),
     muted: Color(0xFF8B949C),
-    line: Color(0xFF272B2E),
+    line: Color(0xFF292D30),
     accent: AppColors.cyan,
-    onAccent: AppColors.black,
+    onAccent: AppColors.onCyan,
     fab: AppColors.cyan,
-    onFab: AppColors.black,
+    onFab: AppColors.onCyan,
   );
 
   @override

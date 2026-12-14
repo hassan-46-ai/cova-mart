@@ -26,6 +26,7 @@ import '../../features/search/search_screen.dart';
 import '../../features/shell/main_shell.dart';
 import '../../features/splash/splash_screen.dart';
 import '../providers/app_providers.dart';
+import 'fade_indexed_stack.dart';
 import 'route_memory.dart';
 
 CustomTransitionPage<void> _page(GoRouterState state, Widget child) {
@@ -62,8 +63,10 @@ final routerProvider = Provider<GoRouter>((ref) {
       _route('/onboarding', (_) => const OnboardingScreen()),
       _route('/login', (_) => const LoginScreen()),
       _route('/signup', (_) => const SignupScreen()),
-      StatefulShellRoute.indexedStack(
+      StatefulShellRoute(
         builder: (context, state, shell) => MainShell(shell: shell),
+        navigatorContainerBuilder: (context, shell, children) =>
+            FadeIndexedStack(index: shell.currentIndex, children: children),
         branches: [
           StatefulShellBranch(routes: [GoRoute(path: '/home', builder: (_, __) => const HomeScreen())]),
           StatefulShellBranch(routes: [GoRoute(path: '/categories', builder: (_, __) => const CategoriesScreen())]),

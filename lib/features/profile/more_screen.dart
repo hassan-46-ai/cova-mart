@@ -155,6 +155,19 @@ class MoreScreen extends ConsumerWidget {
         ),
       ),
       _Tile(
+        icon: Icons.notification_add_outlined,
+        title: l10n.notifTestTitle,
+        subtitle: l10n.notifTestSubtitle,
+        onTap: () async {
+          final service = ref.read(notificationServiceProvider);
+          if (await service.requestPermission()) {
+            await service.scheduleTest(settings.locale);
+          } else if (context.mounted) {
+            showCovaSnack(context, l10n.notifPermissionDenied, actionLabel: l10n.openSettings, onAction: service.openSettings);
+          }
+        },
+      ),
+      _Tile(
         icon: Icons.info_outline_rounded,
         title: l10n.about,
         onTap: () => showAboutDialog(

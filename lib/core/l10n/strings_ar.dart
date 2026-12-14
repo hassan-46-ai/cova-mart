@@ -213,4 +213,6 @@ const Map<String, String> stringsAr = {
   'notificationsTitle': 'إشعارات الطلبات',
   'notificationsSubtitle': 'نبّهني عند تغيّر حالة طلبي',
   'notifPermissionDenied': 'الإشعارات محظورة. فعّلها من إعدادات التطبيق.',
+  'notifTestTitle': 'إرسال إشعار تجريبي',
+  'notifTestSubtitle': 'يصل بعد ١٠ ثوانٍ - أغلق التطبيق للاختبار',
 };

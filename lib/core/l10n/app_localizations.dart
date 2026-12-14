@@ -236,6 +236,8 @@ class AppLocalizations {
   String get notificationsTitle => _t('notificationsTitle');
   String get notificationsSubtitle => _t('notificationsSubtitle');
   String get notifPermissionDenied => _t('notifPermissionDenied');
+  String get notifTestTitle => _t('notifTestTitle');
+  String get notifTestSubtitle => _t('notifTestSubtitle');
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

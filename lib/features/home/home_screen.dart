@@ -223,8 +223,8 @@ class _PromoCarouselState extends State<_PromoCarousel> {
     final l10n = context.l10n;
     final banners = [
       _Banner(
-        colors: const [AppColors.cyan, Color(0xFF14CFC7)],
-        foreground: AppColors.black,
+        colors: const [AppColors.heroDeep, AppColors.heroMid, AppColors.heroBright],
+        foreground: Colors.white,
         icon: Icons.local_offer_rounded,
         big: '25%',
         title: l10n.promoOff,
@@ -233,7 +233,7 @@ class _PromoCarouselState extends State<_PromoCarousel> {
         onTap: () => context.push('/cart'),
       ),
       _Banner(
-        colors: const [Color(0xFF111314), Color(0xFF000000)],
+        colors: const [Color(0xFF151719), Color(0xFF0A0C0C)],
         foreground: Colors.white,
         icon: Icons.delivery_dining_rounded,
         title: l10n.promoFreeDelivery,
@@ -241,7 +241,7 @@ class _PromoCarouselState extends State<_PromoCarousel> {
         onTap: () => context.go('/categories'),
       ),
       _Banner(
-        colors: const [Color(0xFF3A281C), Color(0xFF120B07)],
+        colors: const [AppColors.teal, Color(0xFF0A0C0C)],
         foreground: Colors.white,
         accent: AppColors.cyan,
         icon: Icons.coffee_rounded,
@@ -357,10 +357,10 @@ class _Banner extends StatelessWidget {
                   const SizedBox(height: 10),
                   Container(
                     padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
-                    decoration: BoxDecoration(color: foreground, borderRadius: BorderRadius.circular(999)),
+                    decoration: BoxDecoration(color: AppColors.cyan, borderRadius: BorderRadius.circular(999)),
                     child: Text(
                       code!,
-                      style: TextStyle(color: colors.first, fontWeight: FontWeight.w900, letterSpacing: 1, fontSize: 12.5),
+                      style: TextStyle(color: AppColors.onCyan, fontWeight: FontWeight.w900, letterSpacing: 1, fontSize: 12.5),
                     ),
                   ),
                 ],
@@ -396,7 +396,7 @@ class _CategoryRow extends StatelessWidget {
               width: 80,
               child: Column(
                 children: [
-                  SizedBox(width: 78, height: 78, child: CategoryArt(id: cat.id, cacheWidth: 240)),
+                  SizedBox(width: 78, height: 78, child: CategoryArt(id: cat.id, cacheWidth: 240, circle: true)),
                   const SizedBox(height: 6),
                   Text(
                     cat.name(lang),

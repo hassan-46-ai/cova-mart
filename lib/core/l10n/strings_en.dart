@@ -213,4 +213,6 @@ const Map<String, String> stringsEn = {
   'notificationsTitle': 'Order notifications',
   'notificationsSubtitle': 'Alert me when my order status changes',
   'notifPermissionDenied': 'Notifications are blocked. Enable them in the app settings.',
+  'notifTestTitle': 'Send test notification',
+  'notifTestSubtitle': 'Arrives in 10 seconds - close the app to test',
 };

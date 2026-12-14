@@ -27,14 +27,17 @@ class CovaApp extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final settings = ref.watch(settingsProvider);
+    // select(): toggling an unrelated setting (e.g. notifications) no longer
+    // rebuilds the theme and the whole app.
+    final locale = ref.watch(settingsProvider.select((s) => s.locale));
+    final themeMode = ref.watch(settingsProvider.select((s) => s.themeMode));
     final router = ref.watch(routerProvider);
 
     return MaterialApp.router(
       title: 'Cova Mart',
       debugShowCheckedModeBanner: false,
       routerConfig: router,
-      locale: settings.locale,
+      locale: locale,
       supportedLocales: AppLocalizations.supportedLocales,
       localizationsDelegates: const [
         AppLocalizations.delegate,
@@ -42,9 +45,9 @@ class CovaApp extends ConsumerWidget {
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
-      theme: AppTheme.light(settings.locale),
-      darkTheme: AppTheme.dark(settings.locale),
-      themeMode: settings.themeMode,
+      theme: AppTheme.light(locale),
+      darkTheme: AppTheme.dark(locale),
+      themeMode: themeMode,
       builder: (context, child) => (kDebugMode && ref.watch(demoModeProvider))
           ? Banner(message: 'DEMO · NO SERVER', location: BannerLocation.topStart, child: child!)
           : child!,

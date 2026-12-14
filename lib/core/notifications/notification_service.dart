@@ -4,7 +4,7 @@ import 'package:flutter/services.dart' show PlatformException;
 import 'package:flutter/widgets.dart' show Locale;
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:geolocator/geolocator.dart' show Geolocator;
-import 'package:timezone/data/latest.dart' as tzdata;
+import 'package:timezone/data/latest_10y.dart' as tzdata;
 import 'package:timezone/timezone.dart' as tz;
 
 import '../../data/models/order.dart';
@@ -48,6 +48,16 @@ class NotificationService {
           if (payload != null) onOpen?.call(payload);
         },
       );
+      // Create the channel up-front (Android 8+) with high importance so
+      // notifications pop up as heads-up alerts.
+      await _plugin
+          .resolvePlatformSpecificImplementation<AndroidFlutterLocalNotificationsPlugin>()
+          ?.createNotificationChannel(const AndroidNotificationChannel(
+            _channelId,
+            'Order updates',
+            description: 'Status updates for your Cova Mart orders',
+            importance: Importance.high,
+          ));
       final launch = await _plugin.getNotificationAppLaunchDetails();
       if (launch?.didNotificationLaunchApp ?? false) {
         _launchPayload = launch!.notificationResponse?.payload;
@@ -70,7 +80,19 @@ class NotificationService {
     if (!_ready) return false;
     try {
       final android = _plugin.resolvePlatformSpecificImplementation<AndroidFlutterLocalNotificationsPlugin>();
-      if (android != null) return await android.requestNotificationsPermission() ?? false;
+      if (android != null) {
+        final allowed = await android.requestNotificationsPermission() ?? false;
+        if (allowed) {
+          // Android 12+: exact alarms make the notification arrive on time
+          // even when the app is closed / the phone is idle.
+          try {
+            if (!(await android.canScheduleExactNotifications() ?? true)) {
+              await android.requestExactAlarmsPermission();
+            }
+          } catch (_) {}
+        }
+        return allowed;
+      }
       final ios = _plugin.resolvePlatformSpecificImplementation<IOSFlutterLocalNotificationsPlugin>();
       if (ios != null) return await ios.requestPermissions(alert: true, badge: true, sound: true) ?? false;
       return true;
@@ -105,6 +127,21 @@ class NotificationService {
         l10n: l10n,
       );
     }
+  }
+
+  /// TESTING: schedules one notification [seconds] from now. Close the app
+  /// right after tapping it to verify delivery while the app is not running.
+  Future<void> scheduleTest(Locale locale, {int seconds = 10}) async {
+    if (!_ready) return;
+    final l10n = AppLocalizations(locale);
+    await _schedule(
+      id: 999999999,
+      title: l10n.notifOrderTitle('TEST'),
+      body: l10n.notifOnTheWayBody,
+      when: tz.TZDateTime.from(DateTime.now().add(Duration(seconds: seconds)), tz.UTC),
+      payload: '/orders',
+      l10n: l10n,
+    );
   }
 
   Future<void> cancelOrder(String orderId) async {
